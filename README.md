@@ -27,12 +27,13 @@ Automated testing of a real Unity game (**Chop Chop**, Unity Open Project #1) dr
 ## Results so far (29 Nov 2026)
 
 - **Test ledger:** 95 records: 60 pass, 12 fail, 17 observations, 6 other (not run, blocked, not implemented, replaced, not applicable). The 12 fails point to about 7 distinct bugs.
-- **Bugs:** 17 new bugs filed in Jira: 14 found by automated runs, 2 found by reading the project files (not yet seen on screen), 1 by the owner. Severity is proposed by the AI and not confirmed by a human. Examples:
+- **Bugs:** 18 new bugs filed in Jira: 15 found by automated runs, 2 found by reading the project files (not yet seen on screen), 1 by the owner. Severity is proposed by the AI and not confirmed by a human. Examples:
   - A location exit points to a location asset that does not exist: loading never finishes until Play is restarted (reached by teleport).
   - After returning to the main menu, quest rewards and item costs multiply.
   - A combat state can stay on after leaving the area, and the inventory stops opening.
   - Walking off the sea-bed edge on the beach gives an endless fall with no respawn.
   - French and Italian: large parts of the text have no translation.
+  - Enemies start with 0 health because the config files keep the value in a field the code no longer reads.
 - **Known upstream bugs** (10 chosen issues): 2 reproduced, 2 partly, 1 weakly (1 of 3), 4 not reproduced, 1 not checked.
 - **Speed:** a dialogue, recipe and cooking chain runs in 7 min 34 s by script (by hand about 15 minutes, an estimate).
 - **Independent review:** a second model reviewed the runs; blind severity agreement between two models: 64% exact, 82% within one level (11 bugs). There is no human blind rating.
