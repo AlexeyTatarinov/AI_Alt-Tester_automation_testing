@@ -4,7 +4,7 @@ Automated testing of a real Unity game (**Chop Chop**, Unity Open Project #1) dr
 
 > **Status: work in progress** (month-long project started 16 Nov 2026, last update 29 Nov 2026). Working logs and most reports are written in Russian by the project owner's choice; this README, the bug tickets and the case study draft are in English.
 >
-> The game itself is **not included**. Chop Chop belongs to Unity Technologies ([open-project-1](https://github.com/UnityTechnologies/open-project-1)); nothing in the game or its Unity project was modified by these tests.
+> The game itself is **not included**. Chop Chop belongs to Unity Technologies ([open-project-1](https://github.com/UnityTechnologies/open-project-1)). The tests do not edit game code, but the project they run against is not the original: it was upgraded to Unity 6000.3 and instrumented with AltTester ([test fork](https://github.com/AlexeyTatarinov/chopchop-TEST-fork)). Some local setup changes (the SDK package line, scene changes, and since 29 Nov a few test-only C# files) are not in the fork.
 
 ## What is in this repository
 
