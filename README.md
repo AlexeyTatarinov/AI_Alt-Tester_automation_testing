@@ -2,7 +2,7 @@
 
 Automated testing of a real Unity game (**Chop Chop**, Unity Open Project #1) driven by AI models through **AltTester** (Python SDK). The work is a portfolio project: can an AI model do the routine part of game testing reliably, report honestly, assign severity and priority, and file bugs, while a human keeps the decisions?
 
-> **Status: work in progress** (month-long project started 16 Nov 2026, last update 29 Nov 2026). Working logs and most reports are written in Russian by the project owner's choice; this README, the bug tickets and the case study draft are in English.
+> **Status: Chop Chop part finished** (16 Nov - 7 Dec 2026; a second project is in progress and will be added later). Working logs and most reports are written in Russian by the project owner's choice; this README, the bug tickets and the case study draft are in English.
 >
 > The game itself is **not included**. Chop Chop belongs to Unity Technologies ([open-project-1](https://github.com/UnityTechnologies/open-project-1)). The tests do not edit game code, but the project they run against is not the original: it was upgraded to Unity 6000.3 and instrumented with AltTester ([test fork](https://github.com/AlexeyTatarinov/chopchop-TEST-fork)). Some local setup changes (the SDK package line, scene changes, and since 29 Nov a few test-only C# files) are not in the fork.
 
@@ -24,21 +24,21 @@ Automated testing of a real Unity game (**Chop Chop**, Unity Open Project #1) dr
 4. The game save is restored from a hash-checked backup after every run.
 5. Verdicts are decided by numbers in scripts (Passed / Failed / Not confirmed), not by the model's opinion. Bugs are filed in Jira after human approval, with severity S1-S5 and priority P1-P4 from a written scale.
 
-## Results so far (29 Nov 2026)
+## Results (Chop Chop, 7 Dec 2026)
 
-- **Test ledger:** 104 records: 63 pass, 18 fail, 17 observations, 6 other (not run, blocked, not implemented, replaced, not applicable). The 18 fails point to about 12 distinct bugs, 3 of them known upstream bugs.
-- **Bugs:** 18 new bugs filed in Jira: 15 found by automated runs, 2 found by reading the project files (on 29 Nov one was seen on screen, the other turned out not to show on screen and needs revising), 1 by the owner. Severity is proposed by the AI and not confirmed by a human. Examples:
-  - A location exit points to a location asset that does not exist: loading never finishes until Play is restarted (reached by teleport).
-  - After returning to the main menu, quest rewards and item costs multiply.
-  - A combat state can stay on after leaving the area, and the inventory stops opening.
+- **Test ledger:** 104 checks: 68 pass, 27 fail, 9 other (3 not run, 3 replaced by other checks, 1 blocked, 1 not implemented in the game, 1 not applicable). Every former "observation" now has a verdict from a human. The 27 fails point to 17 Jira tickets (3 of them known upstream bugs); some bugs were caught by several checks.
+- **Bugs:** 21 new bugs filed in Jira by the AI agent, each confirmed by a human. Examples:
+  - A location exit points to a location asset that does not exist: loading never finishes until Play is restarted.
+  - After Back to menu -> New Game, the first dialogue can no longer be closed.
+  - Enemies start with 0 health because the config files keep the value in a field the code no longer reads; one enemy cannot be killed at all, another does not attack a player standing next to it.
   - Walking off the sea-bed edge on the beach gives an endless fall with no respawn.
+  - Master volume is lost if the Language tab is opened before Save.
   - French and Italian: large parts of the text have no translation.
-  - Enemies start with 0 health because the config files keep the value in a field the code no longer reads.
-- **Known upstream bugs** (10 chosen issues): 2 reproduced, 3 not settled (on 29 Nov: #483 3 of 3 with the on-screen prompt not checked, #262 3 of 3 after New Game and 0 of 3 after a cheat-menu load, #416 1 of 3), 4 not reproduced, 1 not checked.
+- **Known upstream bugs** (10 chosen issues): 2 reproduced, 3 not settled, 4 not reproduced, 1 not checked.
+- **From bug to merged fix (2 Dec):** one script took four bugs through an AI fix, an AltTester check and a pull request in the test fork; three fixes were kept, one was reverted because it broke a working dialogue.
+- **Tool trials:** a 9-test C# regression set run from the AltTester Editor window passed 9 of 9 twice in a row; the AltTester CLI AI Skills produced a plan and 5 Robot Framework tests that passed after one fix; a first Windows player build with AltTester connected and passed 4 of 5 Robot tests.
 - **Speed:** a dialogue, recipe and cooking chain runs in 7 min 34 s by script (by hand about 15 minutes, an estimate).
-- **Independent review:** a second model reviewed the runs; blind severity agreement between two models: 64% exact, 82% within one level (11 bugs). There is no human blind rating.
-- **29 Nov, not yet in this repository:** a 9-test C# regression set started from the AltTester Editor window passed 9 of 9 twice in a row; a trial of the AltTester CLI `robot` skill gave 5 of 5 three times through `python -m robot` after one fix, while its `run-tests` command executed no test.
-- **All runs are in the Unity Editor**, not in a player build.
+- **Field report for the AltTester team** (tool problems found, workarounds, questions) was written in English and Russian; it is shared with the vendor, not published here.
 - The case study draft in `docs/case_study_draft_20261124.md` is an older version with the numbers of 24 Nov.
 
 ## What went wrong (kept on purpose)

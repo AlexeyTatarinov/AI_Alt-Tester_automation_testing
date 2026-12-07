@@ -327,7 +327,7 @@
   },
   {
    "id": "BND-01",
-   "verdict": "OBSERVATION",
+   "verdict": "FAIL",
    "date": "2026-11-22",
    "run": "run1 + run2 block A",
    "source": "run1_fast_20261122.md BND-01; run2_fast_20261122.md block A attempt 2",
@@ -338,13 +338,13 @@
    ],
    "do_not_repeat_until": "kill zone added in Beach",
    "jira": "CC-82",
-   "notes": "west rim reachable on foot by bot (37 s), fall to y -2622. Owner decision = S2.",
+   "notes": "Owner 2026-12-07: confirmed as FAIL (CC-82). Earlier: west rim reachable on foot by bot (37 s), fall to y -2622. Owner decision = S2.",
    "module": "M06",
    "level": "L1"
   },
   {
    "id": "BND-02",
-   "verdict": "OBSERVATION",
+   "verdict": "FAIL",
    "date": "2026-11-22",
    "run": "run1 + run2 block A",
    "source": "run1 BND-02; run2 block A east attempt 2",
@@ -355,13 +355,13 @@
    ],
    "do_not_repeat_until": "kill zone added in Beach",
    "jira": "CC-82",
-   "notes": "east rim reachable on foot to 1.99 m",
+   "notes": "Owner 2026-12-07: confirmed as FAIL (CC-82). Earlier: east rim reachable on foot to 1.99 m",
    "module": "M06",
    "level": "L1"
   },
   {
    "id": "BND-03",
-   "verdict": "OBSERVATION",
+   "verdict": "FAIL",
    "date": "2026-11-23",
    "run": "run1 + run6 (BND-05b)",
    "source": "run1 BND-03; run6_new4_20261123/new4_fast_20261123.md BND-05b",
@@ -372,7 +372,7 @@
    ],
    "do_not_repeat_until": "kill zone added in Beach",
    "jira": "CC-82",
-   "notes": "south rim reached on foot along sea bed in run6 (39 steps), fall to y -589. CC-82 text still says 'south not determined': outdated.",
+   "notes": "Owner 2026-12-07: confirmed as FAIL (CC-82). Earlier: south rim reached on foot along sea bed in run6 (39 steps), fall to y -589. CC-82 text still says 'south not determined': outdated.",
    "module": "M06",
    "level": "L1"
   },
@@ -598,7 +598,7 @@
   },
   {
    "id": "SET-01",
-   "verdict": "OBSERVATION",
+   "verdict": "PASS",
    "date": "2026-11-23",
    "run": "run3",
    "source": "new1_fast_20261123.md bug-candidate 6",
@@ -607,7 +607,7 @@
    "depends_on": [],
    "do_not_repeat_until": "never needed",
    "jira": null,
-   "notes": "Save in Settings changes save.chop at once: BC-7 refuted. Not a bug.",
+   "notes": "Owner 2026-12-07: confirmed as PASS. Earlier: Save in Settings changes save.chop at once: BC-7 refuted. Not a bug.",
    "module": "M17",
    "level": "L1"
   },
@@ -821,7 +821,7 @@
   },
   {
    "id": "M01-02",
-   "verdict": "OBSERVATION",
+   "verdict": "PASS",
    "date": "2026-11-25",
    "run": "modules_stage1",
    "source": "Reports_2026-11-21/results/modules_stage1_20261125/report.md",
@@ -830,7 +830,7 @@
    "depends_on": [],
    "do_not_repeat_until": "never needed",
    "jira": null,
-   "notes": "3 transitions: SceneLoader/AudioManager/EventSystem/PigChef = 1 each time; AudioListener objects 2 (Field_Hill, Town_Market) / 5 (Beach), active always 1. See report.",
+   "notes": "Owner 2026-12-07: confirmed as PASS. Earlier: 3 transitions: SceneLoader/AudioManager/EventSystem/PigChef = 1 each time; AudioListener objects 2 (Field_Hill, Town_Market) / 5 (Beach), active always 1. See report.",
    "module": "M01",
    "level": "L1"
   },
@@ -851,7 +851,7 @@
   },
   {
    "id": "M08-01",
-   "verdict": "OBSERVATION",
+   "verdict": "NOT_RUN",
    "date": "2026-11-25",
    "run": "modules_stage1b",
    "source": "Reports_2026-11-21/results/modules_stage1b_20261125/report.md",
@@ -862,13 +862,13 @@
    ],
    "do_not_repeat_until": "owner decision on 2 BLOCKED exits (walk by hand)",
    "jira": "CC-67",
-   "notes": "14 of 16 ordinary exits PASS (player <=2 m from same-path entrance, load <=1.2 s, no CC-67); 2 BLOCKED (not reached trigger in 15 s: Town_Upper/ToInnerTown_Slope, Town_Inner/ToForest, stopped 0.65-0.7 m from center, no FAIL). Method: T1 teleport 3 m before trigger + walk (key hold 0.1 s). Beach<->Field_Hill skipped (LOC-01/02). JumpDown/Shaft/FallDown (10 exits) not teleported: manual table in m08_01.json / report.",
+   "notes": "Owner 2026-12-07: dropped; the 2 unreached exits will not be checked. Earlier: 14 of 16 ordinary exits PASS (player <=2 m from same-path entrance, load <=1.2 s, no CC-67); 2 BLOCKED (not reached trigger in 15 s: Town_Upper/ToInnerTown_Slope, Town_Inner/ToForest, stopped 0.65-0.7 m from center, no FAIL). Method: T1 teleport 3 m before trigger + walk (key hold 0.1 s). Beach<->Field_Hill skipped (LOC-01/02). JumpDown/Shaft/FallDown (10 exits) not teleported: manual table in m08_01.json / report.",
    "module": "M08",
    "level": "L1"
   },
   {
    "id": "M10-01",
-   "verdict": "OBSERVATION",
+   "verdict": "FAIL",
    "date": "2026-11-25",
    "run": "modules_stage1b",
    "source": "Reports_2026-11-21/results/modules_stage1b_20261125/report.md",
@@ -876,14 +876,14 @@
    "needs_clean_play": false,
    "depends_on": [],
    "do_not_repeat_until": "owner decision; Gluecose needs story event",
-   "jira": null,
-   "notes": "Klipper (Mountain_Cave): ENM-01 тревога 0,4 с PASS; ENM-02 снята 0,1 с, но дистанция только 12,8 м (< 40 м, дальней точки нет); ENM-03 PASS (IsDead, выпал CollectableItem 0->1), игрок при этом получил урон 50->5 и возродился. Klipper_TerraRequest (Field_Farms): ENM-01 0,3 с PASS, ENM-02 208 м PASS, ENM-03 не подтверждён: за 2 прогона 16-24 ударов F, IsDead/GetHit не было, здоровье SO читается 0/0 (оракул не работает); враг ходит (NPCMovement) - вероятно удары не доходили; вердикт за владельцем. Gluecose_FarmAttack и CutGluecose_FarmAttack: BLOCKED (все объекты неактивны в иерархии без сюжетного события, update_object NotFound). RockCritter и др.: в Mountain_Path/Forest/Town_Upper/Town_Inner врагов 0. PlantCritter уже PASS ранее.",
+   "jira": "CC-108",
+   "notes": "Owner 2026-12-07: bug (Klipper_TerraRequest cannot be killed). Earlier: Klipper (Mountain_Cave): ENM-01 тревога 0,4 с PASS; ENM-02 снята 0,1 с, но дистанция только 12,8 м (< 40 м, дальней точки нет); ENM-03 PASS (IsDead, выпал CollectableItem 0->1), игрок при этом получил урон 50->5 и возродился. Klipper_TerraRequest (Field_Farms): ENM-01 0,3 с PASS, ENM-02 208 м PASS, ENM-03 не подтверждён: за 2 прогона 16-24 ударов F, IsDead/GetHit не было, здоровье SO читается 0/0 (оракул не работает); враг ходит (NPCMovement) - вероятно удары не доходили; вердикт за владельцем. Gluecose_FarmAttack и CutGluecose_FarmAttack: BLOCKED (все объекты неактивны в иерархии без сюжетного события, update_object NotFound). RockCritter и др.: в Mountain_Path/Forest/Town_Upper/Town_Inner врагов 0. PlantCritter уже PASS ранее.",
    "module": "M10",
    "level": "L1"
   },
   {
    "id": "M10-02",
-   "verdict": "OBSERVATION",
+   "verdict": "FAIL",
    "date": "2026-11-25",
    "run": "modules_stage1b",
    "source": "Reports_2026-11-21/results/modules_stage1b_20261125/report.md",
@@ -891,8 +891,8 @@
    "needs_clean_play": false,
    "depends_on": [],
    "do_not_repeat_until": "owner decision",
-   "jira": null,
-   "notes": "PlantCritter, 1.2 m, 20 s no hits: player hp 50 -> 50, enemy stays in alert zone but does not attack (OBSERVATION per criterion).",
+   "jira": "CC-109",
+   "notes": "Owner 2026-12-07: bug. Earlier: PlantCritter, 1.2 m, 20 s no hits: player hp 50 -> 50, enemy stays in alert zone but does not attack (OBSERVATION per criterion).",
    "module": "M09+M10",
    "level": "L1"
   },
@@ -913,7 +913,7 @@
   },
   {
    "id": "M03-01",
-   "verdict": "OBSERVATION",
+   "verdict": "PASS",
    "date": "2026-11-25",
    "run": "modules_stage1b",
    "source": "Reports_2026-11-21/results/modules_stage1b_20261125/report.md",
@@ -922,7 +922,7 @@
    "depends_on": [],
    "do_not_repeat_until": "owner review of table",
    "jira": null,
-   "notes": "State x key table (Gameplay/Pause/Inventory/Combat x W,Space,E,F,Q,Tab,Esc,C) in m07_m03.json, 0 exceptions, all states restored in <=2 presses. Pause/Inventory: W does not move; Combat: Tab/E open nothing; matches expectations. Side finding: Combat state does not reset (see M03-02).",
+   "notes": "Owner 2026-12-07: confirmed as PASS. Earlier: State x key table (Gameplay/Pause/Inventory/Combat x W,Space,E,F,Q,Tab,Esc,C) in m07_m03.json, 0 exceptions, all states restored in <=2 presses. Pause/Inventory: W does not move; Combat: Tab/E open nothing; matches expectations. Side finding: Combat state does not reset (see M03-02).",
    "module": "M03",
    "level": "L1"
   },
@@ -943,7 +943,7 @@
   },
   {
    "id": "M16-01",
-   "verdict": "OBSERVATION",
+   "verdict": "FAIL",
    "date": "2026-11-25",
    "run": "modules_stage1b",
    "source": "Reports_2026-11-21/results/modules_stage1b_20261125/report.md",
@@ -951,14 +951,14 @@
    "needs_clean_play": false,
    "depends_on": [],
    "do_not_repeat_until": "CC-85 fixed",
-   "jira": null,
-   "notes": "After New Game 40 s: state only Gameplay, cutscene director None, no Cutscene state, no PLACEHOLDER; control available. Intro does not run (CC-85). Script auto-verdict PASS overridden to OBSERVATION per task rule.",
+   "jira": "CC-85",
+   "notes": "Owner 2026-12-07: confirmed as FAIL (CC-85). Earlier: After New Game 40 s: state only Gameplay, cutscene director None, no Cutscene state, no PLACEHOLDER; control available. Intro does not run (CC-85). Script auto-verdict PASS overridden to OBSERVATION per task rule.",
    "module": "M16",
    "level": "L1"
   },
   {
    "id": "M06-01",
-   "verdict": "OBSERVATION",
+   "verdict": "FAIL",
    "date": "2026-11-25",
    "run": "modules_stage1b",
    "source": "Reports_2026-11-21/results/modules_stage1b_20261125/report.md",
@@ -966,14 +966,14 @@
    "needs_clean_play": false,
    "depends_on": [],
    "do_not_repeat_until": "owner decision (CC-82 family)",
-   "jira": null,
-   "notes": "рамка пола и зонд края (4 стороны, отступы 2/5/10/20 м): {'Field_Hill': ('OBSERVATION', ['N'], ['E', 'S'], {'x0': -87.1, 'x1': 209.5, 'z0': -325.6, 'z1': 21.7, 'ytop': 16.2, 'floor': 'Farms_Landmass'}), 'Field_Farms': ('PASS', [], ['E'], {'x0': -87.1, 'x1': 209.5, 'z0': -325.6, 'z1': 21.7, 'ytop': 16.2, 'floor': 'Farms_Landmass'})}; падение без респавна — OBSERVATION (как CC-82); исключений 0",
+   "jira": "CC-82",
+   "notes": "Owner 2026-12-07: confirmed as FAIL (CC-82). Earlier: рамка пола и зонд края (4 стороны, отступы 2/5/10/20 м): {'Field_Hill': ('OBSERVATION', ['N'], ['E', 'S'], {'x0': -87.1, 'x1': 209.5, 'z0': -325.6, 'z1': 21.7, 'ytop': 16.2, 'floor': 'Farms_Landmass'}), 'Field_Farms': ('PASS', [], ['E'], {'x0': -87.1, 'x1': 209.5, 'z0': -325.6, 'z1': 21.7, 'ytop': 16.2, 'floor': 'Farms_Landmass'})}; падение без респавна — OBSERVATION (как CC-82); исключений 0",
    "module": "M06",
    "level": "L1"
   },
   {
    "id": "M08-01-JD",
-   "verdict": "OBSERVATION",
+   "verdict": "PASS",
    "date": "2026-11-25",
    "run": "modules_stage1b",
    "source": "Reports_2026-11-21/results/modules_stage1b_20261125/report.md",
@@ -984,7 +984,7 @@
    ],
    "do_not_repeat_until": "manual check by owner",
    "jira": null,
-   "notes": "Field_Hill LocationExit_ToBeach_JumpDown: method T1 into the trigger; Beach loaded in 0.9 s, then PigChef not found / hang. Method T1 into trigger, manual check needed (player jumping down in Field_Hill). Not a confirmed game defect. Extra data 25.11 (accidental teleport by my debug script, not a planned check): T1 into the JumpDown trigger at (-71.0,-6.28,-300.7) -> Beach loaded, PigChef present, no hang, so the stage1 hang did not repeat (1 sample).",
+   "notes": "Owner 2026-12-07: not a bug, the hang was most likely caused by the owner stopping the session. Earlier: Field_Hill LocationExit_ToBeach_JumpDown: method T1 into the trigger; Beach loaded in 0.9 s, then PigChef not found / hang. Method T1 into trigger, manual check needed (player jumping down in Field_Hill). Not a confirmed game defect. Extra data 25.11 (accidental teleport by my debug script, not a planned check): T1 into the JumpDown trigger at (-71.0,-6.28,-300.7) -> Beach loaded, PigChef present, no hang, so the stage1 hang did not repeat (1 sample).",
    "module": "M08",
    "level": "L1"
   },
@@ -1048,7 +1048,7 @@
   },
   {
    "id": "IT-02",
-   "verdict": "OBSERVATION",
+   "verdict": "FAIL",
    "date": "2026-11-25",
    "run": "modules_stage2_retry",
    "source": "Reports_2026-11-21/results/modules_stage2_20261125/report.md",
@@ -1056,11 +1056,12 @@
    "needs_clean_play": true,
    "module": "M02",
    "level": "L2",
-   "notes": "CC-90 в форме NRE QuestManagerSO.cs:235 НЕ воспроизведён: Back to menu→New Game сбросил квест (0,0) и инвентарь, 0 исключений. Но повторный первый разговор: 18 реплик, диалог не закрылся за 45 Space (завис на последней реплике), Seed 20→18, шаг 0→1. Та же картина, что в run8_d01 (1 выборка там, 1 здесь).",
+   "notes": "Owner 2026-12-07: bug. Dialogue does not close after Back to menu -> New Game. Earlier: CC-90 в форме NRE QuestManagerSO.cs:235 НЕ воспроизведён: Back to menu→New Game сбросил квест (0,0) и инвентарь, 0 исключений. Но повторный первый разговор: 18 реплик, диалог не закрылся за 45 Space (завис на последней реплике), Seed 20→18, шаг 0→1. Та же картина, что в run8_d01 (1 выборка там, 1 здесь).",
    "depends_on": [
     "IT-03"
    ],
-   "alias": "CC-90"
+   "alias": "CC-90",
+   "jira": "CC-107"
   },
   {
    "id": "IT-02c",
@@ -1098,11 +1099,11 @@
    "module": "IT/E2E",
    "level": "IT",
    "method": "alttester",
-   "verdict": "OBSERVATION",
+   "verdict": "FAIL",
    "date": "2026-11-25",
    "run": "modules_stage3",
    "source": "Reports_2026-11-21/results/modules_stage3_20261125/report.md",
-   "notes": "Stage3 п.3.2 (Play A, грязный). Попытка 1 как в задании (Master Previous, язык Next, один Save на вкладке Language): язык сохранился (English→français, save _currentLocale изменился, меню по-французски и после Continue), а громкость нет: GetGroupVolume 0.9 до Save, после Save 1.0, save _masterVolume 1.0. Попытка 2 (Save на вкладке Audio до перехода к языку): Master 0.9, save _masterVolume 0.8999999761581421, после Back to menu→Continue громкость 0.9 и язык français те же. Наблюдение: изменение громкости теряется, если сменить вкладку на Language до Save. Пункт 4 (вернуть English и сверить save с копией) выполнен только в попытке 1 (громкость 1.0, English); в попытке 2 Play оборвался (перезапуск редактора). save.chop равен копии не мог быть: Play грязный, в save есть шаги квеста. Решение о баге за владельцем.",
+   "notes": "Owner 2026-12-07: confirmed as FAIL (CC-93). Earlier: Stage3 п.3.2 (Play A, грязный). Попытка 1 как в задании (Master Previous, язык Next, один Save на вкладке Language): язык сохранился (English→français, save _currentLocale изменился, меню по-французски и после Continue), а громкость нет: GetGroupVolume 0.9 до Save, после Save 1.0, save _masterVolume 1.0. Попытка 2 (Save на вкладке Audio до перехода к языку): Master 0.9, save _masterVolume 0.8999999761581421, после Back to menu→Continue громкость 0.9 и язык français те же. Наблюдение: изменение громкости теряется, если сменить вкладку на Language до Save. Пункт 4 (вернуть English и сверить save с копией) выполнен только в попытке 1 (громкость 1.0, English); в попытке 2 Play оборвался (перезапуск редактора). save.chop равен копии не мог быть: Play грязный, в save есть шаги квеста. Решение о баге за владельцем.",
    "needs_clean_play": false,
    "jira": "CC-93"
   },
@@ -1159,11 +1160,11 @@
    "module": "IT/E2E",
    "level": "IT",
    "method": "alttester",
-   "verdict": "OBSERVATION",
+   "verdict": "SUPERSEDED",
    "date": "2026-11-25",
    "run": "modules_stage3",
    "source": "Reports_2026-11-21/results/modules_stage3_20261125/report.md",
-   "notes": "Составной вердикт без прогона (stage3 п.5): M08-01 OBSERVATION, M18-01 PASS, M07-01 PASS, LOC-01 PASS, LOC-02 PASS. Отдельной цепочки не запускали.",
+   "notes": "Owner 2026-12-07: confirmed as SUPERSEDED. Earlier: Составной вердикт без прогона (stage3 п.5): M08-01 OBSERVATION, M18-01 PASS, M07-01 PASS, LOC-01 PASS, LOC-02 PASS. Отдельной цепочки не запускали.",
    "needs_clean_play": false
   },
   {
@@ -1171,11 +1172,11 @@
    "module": "IT/E2E",
    "level": "IT",
    "method": "alttester",
-   "verdict": "OBSERVATION",
+   "verdict": "SUPERSEDED",
    "date": "2026-11-25",
    "run": "modules_stage3",
    "source": "Reports_2026-11-21/results/modules_stage3_20261125/report.md",
-   "notes": "Закрыт ссылкой на M03-01 (OBSERVATION, таблица состояние×ввод). Отдельной цепочки не запускали.",
+   "notes": "Owner 2026-12-07: confirmed as SUPERSEDED. Earlier: Закрыт ссылкой на M03-01 (OBSERVATION, таблица состояние×ввод). Отдельной цепочки не запускали.",
    "needs_clean_play": false
   },
   {
@@ -1227,7 +1228,7 @@
   },
   {
    "id": "M19-01",
-   "verdict": "OBSERVATION",
+   "verdict": "PASS",
    "date": "2026-11-26",
    "run": "modules_stage5",
    "source": "Reports_2026-11-21/results/modules_stage5_20261126/report.md",
@@ -1236,7 +1237,7 @@
    "depends_on": [],
    "do_not_repeat_until": "ответ владельца или изменения NPC",
    "jira": null,
-   "notes": "Town_Market: 0 из 18 сдвинулись; npcState Idle у всех; NavMeshAgent.isOnNavMesh False у всех. По коду в Walk переводят только финальные катсцены; стоит ли это по замыслу, решает владелец.",
+   "notes": "Owner 2026-12-07: not a bug, NPCs standing still is by design. Earlier: Town_Market: 0 из 18 сдвинулись; npcState Idle у всех; NavMeshAgent.isOnNavMesh False у всех. По коду в Walk переводят только финальные катсцены; стоит ли это по замыслу, решает владелец.",
    "module": "M19",
    "level": "L1"
   },
