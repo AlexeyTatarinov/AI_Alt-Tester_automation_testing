@@ -1,0 +1,229 @@
+{
+ "keys": [
+  {
+   "key": "L",
+   "hold_s": 1.0,
+   "before": {
+    "x": 0.0,
+    "y": 0.5,
+    "in_x": 0.0,
+    "yaw": 206.22,
+    "pitch": 3.72
+   },
+   "after": {
+    "x": 0.0,
+    "y": 0.5,
+    "in_x": 0.0,
+    "yaw": 59.61,
+    "pitch": 3.63
+   },
+   "delta": {
+    "dyaw": -146.61,
+    "dpitch": -0.09,
+    "dx": 0.0,
+    "dy": 0.0
+   }
+  },
+  {
+   "key": "J",
+   "hold_s": 1.0,
+   "before": {
+    "x": 0.0,
+    "y": 0.5,
+    "in_x": 0.0,
+    "yaw": 59.62,
+    "pitch": 3.63
+   },
+   "after": {
+    "x": 0.0,
+    "y": 0.5,
+    "in_x": 0.0,
+    "yaw": 21.01,
+    "pitch": 3.84
+   },
+   "delta": {
+    "dyaw": -38.61,
+    "dpitch": 0.21,
+    "dx": 0.0,
+    "dy": 0.0
+   }
+  },
+  {
+   "key": "I",
+   "hold_s": 1.0,
+   "before": {
+    "x": 0.0,
+    "y": 0.5,
+    "in_x": 0.0,
+    "yaw": 21.01,
+    "pitch": 3.85
+   },
+   "after": {
+    "x": 0.0,
+    "y": 0.0,
+    "in_x": 0.0,
+    "yaw": 21.0,
+    "pitch": 350.06
+   },
+   "delta": {
+    "dyaw": -0.01,
+    "dpitch": -13.79,
+    "dx": 0.0,
+    "dy": -0.5
+   }
+  },
+  {
+   "key": "K",
+   "hold_s": 1.0,
+   "before": {
+    "x": 0.0,
+    "y": 0.0,
+    "in_x": 0.0,
+    "yaw": 21.01,
+    "pitch": 350.06
+   },
+   "after": {
+    "x": 0.0,
+    "y": 1.0,
+    "in_x": 0.0,
+    "yaw": 20.85,
+    "pitch": 60.91
+   },
+   "delta": {
+    "dyaw": -0.16,
+    "dpitch": 70.85,
+    "dx": 0.0,
+    "dy": 1.0
+   }
+  }
+ ],
+ "mouse_no_rmb": [
+  {
+   "n": 1,
+   "to_x": 600,
+   "delta": {
+    "dyaw": 62.36,
+    "dpitch": -1.19,
+    "dx": 0.0,
+    "dy": -0.01
+   },
+   "in_x_after": 0.0
+  },
+  {
+   "n": 2,
+   "to_x": 300,
+   "delta": {
+    "dyaw": -58.81,
+    "dpitch": -11.42,
+    "dx": 0.0,
+    "dy": -0.0998
+   },
+   "in_x_after": 0.0
+  },
+  {
+   "n": 3,
+   "to_x": 600,
+   "delta": {
+    "dyaw": 71.6,
+    "dpitch": -12.94,
+    "dx": 0.0,
+    "dy": -0.1018
+   },
+   "in_x_after": 0.0
+  }
+ ],
+ "mouse_rmb": [
+  {
+   "n": 1,
+   "to_x": 600,
+   "delta": {
+    "dyaw": 78.11,
+    "dpitch": -7.95,
+    "dx": 0.0,
+    "dy": -0.0661
+   },
+   "in_x_after": 0.0
+  },
+  {
+   "n": 2,
+   "to_x": 300,
+   "delta": {
+    "dyaw": -122.7,
+    "dpitch": -3.08,
+    "dx": 0.0,
+    "dy": -0.0287
+   },
+   "in_x_after": 0.0
+  },
+  {
+   "n": 3,
+   "to_x": 600,
+   "delta": {
+    "dyaw": 55.06,
+    "dpitch": -1.52,
+    "dx": 0.0,
+    "dy": -0.0113
+   },
+   "in_x_after": 0.0
+  }
+ ],
+ "state": "Gameplay",
+ "start": {
+  "x": 0.0,
+  "y": 0.5,
+  "in_x": 0.0,
+  "yaw": 206.39,
+  "pitch": 3.8
+ },
+ "devices_before": {
+  "count": 7,
+  "names": [
+   "Keyboard",
+   "Mouse",
+   "AltKeyboard",
+   "AltMouse",
+   "AltGamepad",
+   "AltTouchscreen",
+   "AltAccelerometer"
+  ],
+  "Mouse.current.name": "AltMouse"
+ },
+ "idle_3s": {
+  "dyaw": -0.17,
+  "dpitch": -0.07,
+  "dx": 0.0,
+  "dy": 0.0
+ },
+ "devices_after_move": {
+  "count": 7,
+  "names": [
+   "Keyboard",
+   "Mouse",
+   "AltKeyboard",
+   "AltMouse",
+   "AltGamepad",
+   "AltTouchscreen",
+   "AltAccelerometer"
+  ],
+  "Mouse.current.name": "AltMouse"
+ },
+ "devices_end": {
+  "count": 7,
+  "names": [
+   "Keyboard",
+   "Mouse",
+   "AltKeyboard",
+   "AltMouse",
+   "AltGamepad",
+   "AltTouchscreen",
+   "AltAccelerometer"
+  ],
+  "Mouse.current.name": "AltMouse"
+ },
+ "state_end": "Gameplay",
+ "exc": {
+  "by_type": {},
+  "total": 0,
+  "first_stacks": {}
+ }
+}

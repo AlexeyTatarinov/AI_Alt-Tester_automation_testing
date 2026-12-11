@@ -1,0 +1,13 @@
+Rogue god mode on: True
+   Rogue god mode on: False
+B2 Rogue fainted (life 1)
+B2 Mage (client) starts to revive, Mage (client) starts to revive and leaves at once
+   B2: client scene PostGame, host scene PostGame, heroes {}
+Traceback (most recent call last):
+  File "Test_Ai\scripts\bossroom\edge_b.py", line 187, in <module>
+    scenario_b2()
+    ~~~~~~~~~~~^^
+  File "Test_Ai\scripts\bossroom\edge_b.py", line 140, in scenario_b2
+    rogue = chars(host)["PlayerAvatar0"]
+            ~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+KeyError: 'PlayerAvatar0'

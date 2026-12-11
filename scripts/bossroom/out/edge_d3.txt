@@ -1,0 +1,4 @@
+session 1: host ids [0, 1], client scene CharSelect
+host quit: host scene MainMenu, client scene MainMenu
+D3 roles swapped: BossClient hosts (ids [0, 1]), BossHost joined, scene CharSelect
+D3 both in the dungeon: heroes on the new host {'PlayerAvatar0': '(-2.0, 4.0) hp 1200 life 0', 'PlayerAvatar1': '(-1.0, 2.0) hp 1000 life 0'} | on the new client {'PlayerAvatar0': '(-2.0, 4.0) hp 1200 life 0', 'PlayerAvatar1': '(-1.0, 2.0) hp 1000 life 0'}

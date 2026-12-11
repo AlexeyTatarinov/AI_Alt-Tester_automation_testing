@@ -1,0 +1,246 @@
+{
+ "languages": {
+  "fr": {
+   "locale": "fr",
+   "pot_ok": true,
+   "hint_pot": {
+    "texts": [
+     {
+      "parent": "InventoryDisplay",
+      "name": "Text (TMP)",
+      "text": "/"
+     },
+     {
+      "parent": "InteractionDisplay",
+      "name": "Text (TMP)",
+      "text": "/"
+     },
+     {
+      "parent": "ButtonKeyboard",
+      "name": "Text (TMP)",
+      "text": "E"
+     }
+    ],
+    "no_translation": [],
+    "shot": "fr_hint_pot.png",
+    "hint_active": true
+   },
+   "hare_ok": true,
+   "hint_hare": {
+    "texts": [
+     {
+      "parent": "InventoryDisplay",
+      "name": "Text (TMP)",
+      "text": "/"
+     },
+     {
+      "parent": "InteractionDisplay",
+      "name": "Text (TMP)",
+      "text": "/"
+     },
+     {
+      "parent": "ButtonKeyboard",
+      "name": "Text (TMP)",
+      "text": "E"
+     }
+    ],
+    "no_translation": [],
+    "shot": "fr_hint_hare.png",
+    "hint_active": true
+   },
+   "dialog_opened": true,
+   "dialog_1": {
+    "texts": [
+     {
+      "parent": "InventoryDisplay",
+      "name": "Text (TMP)",
+      "text": "/"
+     },
+     {
+      "parent": "Dialogue_Panel",
+      "name": "DialogueLine",
+      "text": "No translation found for 'L1-D1-SD-S1-Q1-QL1' in Questline Dialogue"
+     },
+     {
+      "parent": "BG Name",
+      "name": "ActorName",
+      "text": "No translation found for 'BardHare' in Actors"
+     }
+    ],
+    "no_translation": [
+     {
+      "parent": "Dialogue_Panel",
+      "name": "DialogueLine",
+      "text": "No translation found for 'L1-D1-SD-S1-Q1-QL1' in Questline Dialogue"
+     },
+     {
+      "parent": "BG Name",
+      "name": "ActorName",
+      "text": "No translation found for 'BardHare' in Actors"
+     }
+    ],
+    "shot": "fr_dialog_1.png",
+    "hint_active": false
+   },
+   "dialog_2": {
+    "texts": [
+     {
+      "parent": "InventoryDisplay",
+      "name": "Text (TMP)",
+      "text": "/"
+     },
+     {
+      "parent": "Dialogue_Panel",
+      "name": "DialogueLine",
+      "text": "No translation found for 'L2-D1-SD-S1-Q1-QL1' in Questline Dialogue"
+     },
+     {
+      "parent": "BG Name",
+      "name": "ActorName",
+      "text": "No translation found for 'BardHare' in Actors"
+     }
+    ],
+    "no_translation": [
+     {
+      "parent": "Dialogue_Panel",
+      "name": "DialogueLine",
+      "text": "No translation found for 'L2-D1-SD-S1-Q1-QL1' in Questline Dialogue"
+     },
+     {
+      "parent": "BG Name",
+      "name": "ActorName",
+      "text": "No translation found for 'BardHare' in Actors"
+     }
+    ],
+    "shot": "fr_dialog_2.png",
+    "hint_active": false
+   },
+   "closed": true,
+   "state": "Gameplay"
+  },
+  "it": {
+   "locale": "it",
+   "pot_ok": true,
+   "hint_pot": {
+    "texts": [
+     {
+      "parent": "InventoryDisplay",
+      "name": "Text (TMP)",
+      "text": "/"
+     },
+     {
+      "parent": "InteractionDisplay",
+      "name": "Text (TMP)",
+      "text": "/"
+     },
+     {
+      "parent": "ButtonKeyboard",
+      "name": "Text (TMP)",
+      "text": "E"
+     }
+    ],
+    "no_translation": [],
+    "shot": "it_hint_pot.png",
+    "hint_active": true
+   },
+   "hare_ok": true,
+   "hint_hare": {
+    "texts": [
+     {
+      "parent": "InventoryDisplay",
+      "name": "Text (TMP)",
+      "text": "/"
+     },
+     {
+      "parent": "InteractionDisplay",
+      "name": "Text (TMP)",
+      "text": "/"
+     },
+     {
+      "parent": "ButtonKeyboard",
+      "name": "Text (TMP)",
+      "text": "E"
+     }
+    ],
+    "no_translation": [],
+    "shot": "it_hint_hare.png",
+    "hint_active": true
+   },
+   "dialog_opened": true,
+   "dialog_1": {
+    "texts": [
+     {
+      "parent": "InventoryDisplay",
+      "name": "Text (TMP)",
+      "text": "/"
+     },
+     {
+      "parent": "Dialogue_Panel",
+      "name": "DialogueLine",
+      "text": "No translation found for 'L1-D1-SD-S1-Q1-QL1' in Questline Dialogue"
+     },
+     {
+      "parent": "BG Name",
+      "name": "ActorName",
+      "text": "No translation found for 'BardHare' in Actors"
+     }
+    ],
+    "no_translation": [
+     {
+      "parent": "Dialogue_Panel",
+      "name": "DialogueLine",
+      "text": "No translation found for 'L1-D1-SD-S1-Q1-QL1' in Questline Dialogue"
+     },
+     {
+      "parent": "BG Name",
+      "name": "ActorName",
+      "text": "No translation found for 'BardHare' in Actors"
+     }
+    ],
+    "shot": "it_dialog_1.png",
+    "hint_active": false
+   },
+   "dialog_2": {
+    "texts": [
+     {
+      "parent": "InventoryDisplay",
+      "name": "Text (TMP)",
+      "text": "/"
+     },
+     {
+      "parent": "Dialogue_Panel",
+      "name": "DialogueLine",
+      "text": "No translation found for 'L2-D1-SD-S1-Q1-QL1' in Questline Dialogue"
+     },
+     {
+      "parent": "BG Name",
+      "name": "ActorName",
+      "text": "No translation found for 'BardHare' in Actors"
+     }
+    ],
+    "no_translation": [
+     {
+      "parent": "Dialogue_Panel",
+      "name": "DialogueLine",
+      "text": "No translation found for 'L2-D1-SD-S1-Q1-QL1' in Questline Dialogue"
+     },
+     {
+      "parent": "BG Name",
+      "name": "ActorName",
+      "text": "No translation found for 'BardHare' in Actors"
+     }
+    ],
+    "shot": "it_dialog_2.png",
+    "hint_active": false
+   },
+   "closed": false,
+   "state": "Gameplay"
+  }
+ },
+ "restored_locale": "en",
+ "exc": {
+  "by_type": {},
+  "total": 0,
+  "first_stacks": {}
+ }
+}

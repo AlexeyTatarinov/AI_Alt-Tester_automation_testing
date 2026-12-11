@@ -1,0 +1,103 @@
+21:11:24     1s navmesh: 802 triangles
+21:11:24     1s start: max hp {'PlayerAvatar0': 1000, 'PlayerAvatar1': 800}
+21:11:24     1s portal (43,-20) active
+21:11:25     1s go to crystal (36,-23), path 54 m
+21:11:25     2s walk to crystal | hp rogue 1000 mage 800
+21:11:33    10s fight (4 near) | hp rogue 1000 mage 800
+21:11:35    11s fight (6 near) | hp rogue 985 mage 800
+21:11:37    13s fight (5 near) | hp rogue 910 mage 800
+21:11:38    15s fight (4 near) | hp rogue 835 mage 800
+21:11:39    16s walk to crystal | hp rogue 805 mage 800
+21:11:43    20s crystal | hp rogue 775 mage 800
+21:11:46    22s fight (4 near) | hp rogue 745 mage 800
+21:11:47    24s crystal | hp rogue 700 mage 800
+21:11:48    24s crystal broken ('BreakableCrystal (2)', 36, -23)
+21:11:48    25s go to crystal (42,-17), path 23 m
+21:11:48    25s walk to crystal | hp rogue 655 mage 800
+21:11:50    26s fight (4 near) | hp rogue 655 mage 800
+21:11:54    30s walk to crystal | hp rogue 830 mage 770
+21:11:57    34s crystal | hp rogue 815 mage 725
+21:12:00    37s portal (43,-20) BROKEN
+21:12:00    37s crystal broken ('BreakableCrystal (1)', 42, -17)
+21:12:01    37s go to explore (43,-2), path 20 m
+21:12:01    38s walk to explore | hp rogue 785 mage 695
+21:12:02    39s fight (2 near) | hp rogue 785 mage 680
+21:12:03    40s fight (3 near) | hp rogue 770 mage 665
+21:12:07    44s fight (2 near) | hp rogue 740 mage 635
+21:12:12    49s fight (1 near) | hp rogue 590 mage 705
+21:12:21    58s walk to explore | hp rogue 690 mage 555
+21:12:25    62s fight (1 near) | hp rogue 690 mage 555
+21:12:28    65s fight (2 near) | hp rogue 660 mage 555
+21:12:31    67s door at (34, 13) closed: Mage to switch (42,4), Rogue to far switch (38,35)
+21:12:39    75s door: Rogue on far switch True
+21:12:46    83s door: Mage crossed True
+21:12:46    83s boss seen at (113,36): its zone of 15 m is now off limits
+21:12:46    83s portal (96,-20) active
+21:12:46    83s portal (138,22) active
+21:12:46    83s portal (88,96) active
+21:12:46    83s portal (138,61) active
+21:12:48    84s fight (7 near) | hp rogue 515 mage 555
+21:12:50    87s fight (6 near) | hp rogue 615 mage 555
+21:12:52    89s fight (5 near) | hp rogue 745 mage 555
+21:12:54    91s fight (4 near) | hp rogue 670 mage 555
+21:12:56    93s fight (3 near) | hp rogue 625 mage 555
+21:12:59    96s fight (2 near) | hp rogue 785 mage 555
+21:13:00    97s fight (1 near) | hp rogue 770 mage 555
+21:13:02    99s go to crystal (87,93), path 91 m
+21:13:02    99s walk to crystal | hp rogue 770 mage 555
+21:13:10   107s fight (4 near) | hp rogue 770 mage 555
+21:13:14   111s walk to crystal | hp rogue 635 mage 555
+21:13:42   139s STUCK: Rogue has not moved for 12 s at (71, 44) | goal crystal (86.87268, 93.3417053)
+21:13:43   140s go to crystal (87,93), path 56 m
+21:14:06   163s STUCK: Rogue has not moved for 12 s at (89, 78) | goal crystal (86.87268, 93.3417053)
+21:14:07   163s go to crystal (87,93), path 16 m
+21:14:11   167s crystal | hp rogue 790 mage 700
+21:14:13   170s crystal broken ('BreakableCrystal', 87, 93)
+21:14:14   170s go to crystal (95,93), path 13 m
+21:14:14   171s walk to crystal | hp rogue 790 mage 700
+21:14:16   173s crystal | hp rogue 790 mage 700
+21:14:20   176s portal (88,96) BROKEN
+21:14:20   176s crystal broken ('BreakableCrystal', 95, 93)
+21:14:20   177s go to crystal (135,62), path 63 m
+21:14:20   177s walk to crystal | hp rogue 745 mage 700
+21:14:39   195s crystal | hp rogue 845 mage 700
+21:14:42   199s crystal broken ('BreakableCrystal', 135, 62)
+21:14:42   199s go to crystal (135,53), path 12 m
+21:14:42   199s walk to crystal | hp rogue 845 mage 685
+21:14:45   201s crystal | hp rogue 830 mage 670
+21:14:47   204s portal (138,61) BROKEN
+21:14:48   204s crystal broken ('BreakableCrystal', 135, 53)
+21:14:48   205s go to crystal (135,23), path 33 m
+21:14:48   205s walk to crystal | hp rogue 800 mage 640
+21:15:04   221s crystal | hp rogue 800 mage 535
+21:15:07   224s crystal broken ('BreakableCrystal', 135, 23)
+21:15:07   224s go to crystal (135,14), path 9 m
+21:15:07   224s walk to crystal | hp rogue 785 mage 535
+21:15:10   227s crystal | hp rogue 785 mage 520
+21:15:11   228s portal (138,22) BROKEN
+21:15:12   228s crystal broken ('BreakableCrystal', 135, 14)
+21:15:12   229s go to crystal (97,-17), path 58 m
+21:15:12   229s walk to crystal | hp rogue 755 mage 520
+21:15:30   247s crystal | hp rogue 740 mage 520
+21:15:32   248s crystal broken ('BreakableCrystal', 97, -17)
+21:15:32   249s go to crystal (89,-17), path 11 m
+21:15:32   249s walk to crystal | hp rogue 740 mage 520
+21:15:35   252s crystal | hp rogue 725 mage 755
+21:15:36   253s portal (138,22) ACTIVE AGAIN
+21:15:36   253s portal (88,96) ACTIVE AGAIN
+21:15:36   253s portal (138,61) ACTIVE AGAIN
+21:15:37   254s crystal broken ('BreakableCrystal', 89, -17)
+21:15:38   255s fight (4 near) | hp rogue 650 mage 755
+21:15:40   257s go to crystal (97,-17), path 10 m
+21:15:40   257s walk to crystal | hp rogue 590 mage 740
+21:15:43   260s crystal | hp rogue 825 mage 710
+21:15:45   262s portal (96,-20) BROKEN
+21:15:45   262s go to crystal (135,14), path 58 m
+21:15:46   263s walk to crystal | hp rogue 765 mage 710
+21:15:52   268s fight (4 near) | hp rogue 750 mage 650
+21:15:53   270s fight (5 near) | hp rogue 720 mage 605
+21:15:55   272s fight (4 near) | hp rogue 705 mage 575
+21:15:56   273s walk to crystal | hp rogue 690 mage 575
+21:16:11   287s fight (5 near) | hp rogue 790 mage 705
+21:16:12   289s fight (4 near) | hp rogue 745 mage 675
+21:16:13   290s walk to crystal | hp rogue 715 mage 675

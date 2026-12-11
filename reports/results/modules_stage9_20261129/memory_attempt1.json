@@ -1,0 +1,52 @@
+{
+ "note": "редактор Unity; байты",
+ "series": {
+  "beach_hill": {
+   "cycles": []
+  }
+ },
+ "initial": {
+  "label": "MainMenu до New Game",
+  "t": "11:55:00",
+  "scenes": [
+   "MainMenu",
+   "PersistentManagers"
+  ],
+  "total_alloc": 539648132,
+  "total_reserved": 1087352832,
+  "mono_used": 786964480,
+  "mono_heap": 913043456,
+  "gfx": 253152787,
+  "temp_alloc": 44740608,
+  "tex_mem": 141399841,
+  "tex_nonstream_n": 1039,
+  "rt_n": 32,
+  "rt_bytes": 58642400,
+  "n_AudioSource": 10,
+  "n_SoundEmitter": 10,
+  "n_ParticleSystem": 6,
+  "n_Canvas": 5,
+  "n_GameObject": 1444,
+  "editor_log": 64225980,
+  "exc": 0
+ },
+ "error": "AssertionError: не дошли до Beach",
+ "exceptions": {
+  "by_type": {
+   "Exception": 1
+  },
+  "total": 1,
+  "first_stacks": {
+   "Exception": [
+    "Exception: Attempting to use an invalid operation handle",
+    "  at UnityEngine.ResourceManagement.AsyncOperations.AsyncOperationHandle`1[TObject].get_InternalOp () [0x00026] in .\\Library\\PackageCache\\com.unity.addressables@c0978d16db5d\\Runtime\\ResourceManager\\As",
+    "  at UnityEngine.ResourceManagement.AsyncOperations.AsyncOperationHandle`1[TObject].add_Completed (System.Action`1[T] value) [0x00000] in .\\Library\\PackageCache\\com.unity.addressables@c0978d16db5d\\Run",
+    "  at SceneLoader.LoadNewScene () [0x0002d] in C:\\Games\\ChopChop\\UOP1_Project\\Assets\\Scripts\\SceneManagement\\SceneLoader.cs:172 ",
+    "  at SceneLoader+<UnloadPreviousScene>d__22.MoveNext () [0x000b1] in C:\\Games\\ChopChop\\UOP1_Project\\Assets\\Scripts\\SceneManagement\\SceneLoader.cs:158 ",
+    "  at UnityEngine.SetupCoroutine.InvokeMoveNext (System.Collections.IEnumerator enumerator, System.IntPtr returnValueAddress) [0x00026] in <de88af24691e4d5d8139304fcf46f698>:0 ",
+    ""
+   ]
+  }
+ },
+ "seconds": 275
+}

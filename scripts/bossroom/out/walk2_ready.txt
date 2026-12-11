@@ -1,0 +1,31 @@
+21:35:34     0s navmesh: 846 triangles
+21:35:35     1s start: max hp {'PlayerAvatar0': 1000, 'PlayerAvatar1': 800}
+21:35:35     1s boss seen at (113,36): its zone of 15 m is now off limits
+21:35:35     1s portal (43,-20) active
+21:35:35     1s portal (96,-20) active
+21:35:35     1s portal (138,22) active
+21:35:35     1s portal (88,96) active
+21:35:35     1s portal (138,61) active
+21:35:36     2s portal (43,-20) wiring not readable: AttributeError 'list' object has no attribute 'get'
+21:35:36     2s portal (96,-20) wiring not readable: AttributeError 'list' object has no attribute 'get'
+21:35:36     2s portal (138,22) wiring not readable: AttributeError 'list' object has no attribute 'get'
+21:35:36     2s portal (88,96) wiring not readable: AttributeError 'list' object has no attribute 'get'
+21:35:36     2s portal (138,61) wiring not readable: AttributeError 'list' object has no attribute 'get'
+21:35:36     2s scenes loaded: ['BossRoom', 'DungeonEntrance', 'DungeonTransition', 'DungeonBossRoom'] | heroes {'PlayerAvatar0': '(90,-1)', 'PlayerAvatar1': '(51,32)'}
+21:35:37     3s fight (11 near) | hp rogue 105 mage 770
+21:35:39     5s fight (12 near) | hp rogue 0 mage 770
+21:35:40     6s PlayerAvatar0 FAINTED at (90,-2)
+21:35:41     7s fight (11 near) | hp rogue 0 mage 770
+21:35:42     8s fight (5 near) | hp rogue 0 mage 770
+21:35:44    10s fight (9 near) | hp rogue 0 mage 710
+21:35:46    12s fight (13 near) | hp rogue 0 mage 710
+21:35:49    15s fight (14 near) | hp rogue 0 mage 680
+21:35:52    18s scenes loaded: ['BossRoom', 'DungeonTransition', 'DungeonBossRoom'] | heroes {'PlayerAvatar0': '(91,-3)', 'PlayerAvatar1': '(90,-2)'}
+21:35:55    21s fight (13 near) | hp rogue 0 mage 245
+21:35:57    23s fight (12 near) | hp rogue 400 mage 20
+21:35:58    23s PlayerAvatar0 back on feet
+21:35:58    23s PlayerAvatar1 FAINTED at (90,-7)
+21:35:58    24s scenes loaded: ['BossRoom', 'DungeonBossRoom'] | heroes {'PlayerAvatar0': '(91,-6)', 'PlayerAvatar1': '(90,-7)'}
+21:36:03    29s PlayerAvatar0 FAINTED at (89,-9)
+21:36:03    29s BOTH DOWN
+21:36:04    29s RESULT wipe | 29 s | hp rogue 0 mage 0 | faints {'PlayerAvatar0': 2, 'PlayerAvatar1': 1} | revives 2 | heals 1 | crystals broken 0 | stuck [] | portals {'(43,-20)': False, '(96,-20)': False, '(138,22)': False, '(88,96)': False, '(138,61)': False} | explored 114/846 | boss (113.399994, 35.7)

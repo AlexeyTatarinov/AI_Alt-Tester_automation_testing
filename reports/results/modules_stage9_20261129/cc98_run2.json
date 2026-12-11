@@ -1,0 +1,899 @@
+{
+ "locations": {
+  "Mountain_Cave": [
+   {
+    "name": "Klipper",
+    "id": -1086812,
+    "config": "EliteHealth",
+    "InitialHealth": 0,
+    "health": 0,
+    "GetHit": false,
+    "IsDead": false,
+    "pos": [
+     92.5,
+     27.59,
+     104.35
+    ]
+   },
+   {
+    "name": "Klipper",
+    "id": -1086936,
+    "config": "EliteHealth",
+    "InitialHealth": 0,
+    "health": 0,
+    "GetHit": false,
+    "IsDead": false,
+    "pos": [
+     95.3,
+     32.36,
+     77.83
+    ]
+   },
+   {
+    "name": "Klipper",
+    "id": -1087060,
+    "config": "EliteHealth",
+    "InitialHealth": 0,
+    "health": 0,
+    "GetHit": false,
+    "IsDead": false,
+    "pos": [
+     103.11,
+     28.6,
+     75.83
+    ]
+   },
+   {
+    "name": "Klipper",
+    "id": -1087184,
+    "config": "EliteHealth",
+    "InitialHealth": 0,
+    "health": 0,
+    "GetHit": false,
+    "IsDead": false,
+    "pos": [
+     106.98,
+     21.98,
+     90.94
+    ]
+   },
+   {
+    "name": "Klipper",
+    "id": -1087308,
+    "config": "EliteHealth",
+    "InitialHealth": 0,
+    "health": 0,
+    "GetHit": false,
+    "IsDead": false,
+    "pos": [
+     90.79,
+     28.97,
+     92.34
+    ]
+   }
+  ],
+  "Field_Farms": [
+   {
+    "name": "Klipper_TerraRequest",
+    "id": -1095840,
+    "config": "EliteHealth",
+    "InitialHealth": 0,
+    "health": 0,
+    "GetHit": false,
+    "IsDead": false,
+    "pos": [
+     117.14,
+     -0.26,
+     -51.03
+    ]
+   }
+  ],
+  "Field_Hill": [
+   {
+    "name": "PlantCritter",
+    "id": -1111144,
+    "config": "BasicHealth",
+    "InitialHealth": 0,
+    "health": 0,
+    "GetHit": false,
+    "IsDead": false,
+    "pos": [
+     -66.4,
+     10.34,
+     -320.97
+    ]
+   },
+   {
+    "name": "PlantCritter (1)",
+    "id": -1111312,
+    "config": "BasicHealth",
+    "InitialHealth": 0,
+    "health": 0,
+    "GetHit": false,
+    "IsDead": false,
+    "pos": [
+     -77.6,
+     11.42,
+     -301.61
+    ]
+   },
+   {
+    "name": "PlantCritter (2)",
+    "id": -1111480,
+    "config": "BasicHealth",
+    "InitialHealth": 0,
+    "health": 0,
+    "GetHit": false,
+    "IsDead": false,
+    "pos": [
+     -94.99,
+     10.49,
+     -311.73
+    ]
+   },
+   {
+    "name": "PlantCritter (3)",
+    "id": -1111648,
+    "config": "BasicHealth",
+    "InitialHealth": 0,
+    "health": 0,
+    "GetHit": false,
+    "IsDead": false,
+    "pos": [
+     -106.05,
+     12.4,
+     -287.85
+    ]
+   },
+   {
+    "name": "PlantCritter (4)",
+    "id": -1111816,
+    "config": "BasicHealth",
+    "InitialHealth": 0,
+    "health": 0,
+    "GetHit": false,
+    "IsDead": false,
+    "pos": [
+     -69.27,
+     9.35,
+     -332.29
+    ]
+   },
+   {
+    "name": "PlantCritter (5)",
+    "id": -1111984,
+    "config": "BasicHealth",
+    "InitialHealth": 0,
+    "health": 0,
+    "GetHit": false,
+    "IsDead": false,
+    "pos": [
+     -84.53,
+     9.13,
+     -329.12
+    ]
+   }
+  ]
+ },
+ "fights": [
+  {
+   "location": "Mountain_Cave",
+   "start": {
+    "name": "Klipper",
+    "id": -1086812,
+    "config": "EliteHealth",
+    "InitialHealth": 0,
+    "health": 0,
+    "GetHit": false,
+    "IsDead": false,
+    "pos": [
+     92.5,
+     27.59,
+     104.35
+    ]
+   },
+   "swings": [
+    {
+     "swing": 1,
+     "before": [
+      0,
+      false
+     ],
+     "reads_hp_gethit_isdead": [
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ]
+     ],
+     "counted": false,
+     "counted_total": 0,
+     "dist": 1.68,
+     "player_hp": 35
+    },
+    {
+     "swing": 2,
+     "before": [
+      0,
+      true
+     ],
+     "reads_hp_gethit_isdead": [
+      [
+       0,
+       false,
+       true
+      ],
+      [
+       0,
+       false,
+       true
+      ],
+      [
+       0,
+       false,
+       true
+      ],
+      [
+       0,
+       false,
+       true
+      ]
+     ],
+     "counted": true,
+     "counted_total": 1,
+     "dist": 1.17,
+     "player_hp": 35
+    }
+   ],
+   "counted": 1,
+   "died": true,
+   "still_present": true
+  },
+  {
+   "location": "Mountain_Cave",
+   "start": {
+    "name": "Klipper",
+    "id": -1086936,
+    "config": "EliteHealth",
+    "InitialHealth": 0,
+    "health": 0,
+    "GetHit": false,
+    "IsDead": false,
+    "pos": [
+     95.3,
+     32.36,
+     77.83
+    ]
+   },
+   "swings": [
+    {
+     "swing": 1,
+     "before": [
+      0,
+      false
+     ],
+     "reads_hp_gethit_isdead": [
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ]
+     ],
+     "counted": false,
+     "counted_total": 0,
+     "dist": 2.06,
+     "player_hp": 5
+    },
+    {
+     "swing": 2,
+     "before": [
+      0,
+      true
+     ],
+     "reads_hp_gethit_isdead": [
+      [
+       0,
+       false,
+       true
+      ],
+      [
+       0,
+       false,
+       true
+      ],
+      [
+       0,
+       false,
+       true
+      ],
+      [
+       0,
+       false,
+       true
+      ]
+     ],
+     "counted": true,
+     "counted_total": 1,
+     "dist": 2.06,
+     "player_hp": 5
+    }
+   ],
+   "counted": 1,
+   "died": true,
+   "still_present": true
+  },
+  {
+   "location": "Field_Farms",
+   "start": {
+    "name": "Klipper_TerraRequest",
+    "id": -1095840,
+    "config": "EliteHealth",
+    "InitialHealth": 0,
+    "health": 0,
+    "GetHit": false,
+    "IsDead": false,
+    "pos": [
+     117.14,
+     -0.26,
+     -51.03
+    ]
+   },
+   "swings": [
+    {
+     "swing": 1,
+     "before": [
+      0,
+      false
+     ],
+     "reads_hp_gethit_isdead": [
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ]
+     ],
+     "counted": false,
+     "counted_total": 0,
+     "dist": 1.72,
+     "player_hp": 35
+    },
+    {
+     "swing": 2,
+     "before": [
+      0,
+      true
+     ],
+     "reads_hp_gethit_isdead": [
+      [
+       0,
+       false,
+       true
+      ],
+      [
+       0,
+       false,
+       true
+      ],
+      [
+       0,
+       false,
+       true
+      ],
+      [
+       0,
+       false,
+       true
+      ]
+     ],
+     "counted": true,
+     "counted_total": 1,
+     "dist": 0.98,
+     "player_hp": 35
+    }
+   ],
+   "counted": 1,
+   "died": true,
+   "still_present": true
+  },
+  {
+   "location": "Field_Hill",
+   "start": {
+    "name": "PlantCritter",
+    "id": -1111144,
+    "config": "BasicHealth",
+    "InitialHealth": 0,
+    "health": 0,
+    "GetHit": false,
+    "IsDead": false,
+    "pos": [
+     -66.4,
+     10.34,
+     -320.97
+    ]
+   },
+   "swings": [
+    {
+     "swing": 1,
+     "before": [
+      0,
+      false
+     ],
+     "reads_hp_gethit_isdead": [
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ]
+     ],
+     "counted": false,
+     "counted_total": 0,
+     "dist": 1.23,
+     "player_hp": 50
+    },
+    {
+     "swing": 2,
+     "before": [
+      0,
+      false
+     ],
+     "reads_hp_gethit_isdead": [
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ]
+     ],
+     "counted": false,
+     "counted_total": 0,
+     "dist": 1.02,
+     "player_hp": 40
+    },
+    {
+     "swing": 3,
+     "before": [
+      0,
+      false
+     ],
+     "reads_hp_gethit_isdead": [
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ]
+     ],
+     "counted": false,
+     "counted_total": 0,
+     "dist": 0.96,
+     "player_hp": 20
+    },
+    {
+     "swing": 4,
+     "before": [
+      0,
+      false
+     ],
+     "reads_hp_gethit_isdead": [
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ]
+     ],
+     "counted": false,
+     "counted_total": 0,
+     "dist": 0.93,
+     "player_hp": 50
+    },
+    {
+     "swing": 5,
+     "before": [
+      0,
+      false
+     ],
+     "reads_hp_gethit_isdead": [
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ]
+     ],
+     "counted": false,
+     "counted_total": 0,
+     "dist": 22.49,
+     "player_hp": 50
+    },
+    {
+     "swing": 6,
+     "before": [
+      0,
+      false
+     ],
+     "reads_hp_gethit_isdead": [
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ]
+     ],
+     "counted": false,
+     "counted_total": 0,
+     "dist": 1.04,
+     "player_hp": 40
+    },
+    {
+     "swing": 7,
+     "before": [
+      0,
+      false
+     ],
+     "reads_hp_gethit_isdead": [
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ]
+     ],
+     "counted": false,
+     "counted_total": 0,
+     "dist": 0.99,
+     "player_hp": 20
+    },
+    {
+     "swing": 8,
+     "before": [
+      0,
+      false
+     ],
+     "reads_hp_gethit_isdead": [
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ]
+     ],
+     "counted": false,
+     "counted_total": 0,
+     "dist": 0.93,
+     "player_hp": 50
+    },
+    {
+     "swing": 9,
+     "before": [
+      0,
+      false
+     ],
+     "reads_hp_gethit_isdead": [
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ]
+     ],
+     "counted": false,
+     "counted_total": 0,
+     "dist": 22.49,
+     "player_hp": 50
+    },
+    {
+     "swing": 10,
+     "before": [
+      0,
+      false
+     ],
+     "reads_hp_gethit_isdead": [
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ]
+     ],
+     "counted": false,
+     "counted_total": 0,
+     "dist": 1.04,
+     "player_hp": 40
+    },
+    {
+     "swing": 11,
+     "err": "NotFoundException: Object not found",
+     "counted_total": 1
+    }
+   ],
+   "counted": 1,
+   "died": false,
+   "still_present": false
+  },
+  {
+   "location": "Field_Hill",
+   "start": {
+    "name": "PlantCritter (1)",
+    "id": -1111312,
+    "config": "BasicHealth",
+    "InitialHealth": 0,
+    "health": 0,
+    "GetHit": false,
+    "IsDead": false,
+    "pos": [
+     -77.6,
+     11.42,
+     -301.61
+    ]
+   },
+   "swings": [
+    {
+     "swing": 1,
+     "before": [
+      0,
+      false
+     ],
+     "reads_hp_gethit_isdead": [
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ]
+     ],
+     "counted": false,
+     "counted_total": 0,
+     "dist": 1.26,
+     "player_hp": 30
+    },
+    {
+     "swing": 2,
+     "before": [
+      0,
+      false
+     ],
+     "reads_hp_gethit_isdead": [
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ]
+     ],
+     "counted": false,
+     "counted_total": 0,
+     "dist": 1.18,
+     "player_hp": 10
+    },
+    {
+     "swing": 3,
+     "err": "NotFoundException: Object not found",
+     "counted_total": 0
+    }
+   ],
+   "counted": 0,
+   "died": false,
+   "still_present": false
+  }
+ ],
+ "exc": {
+  "by_type": {},
+  "total": 0,
+  "first_stacks": {}
+ }
+}

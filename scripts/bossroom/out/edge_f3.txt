@@ -1,0 +1,12 @@
+F3 round 1: scenes host BossRoom client BossRoom, heroes host {'PlayerAvatar0': '(1.0, 4.0) hp 1200 life 0', 'PlayerAvatar1': '(7.0, 4.0) hp 1000 life 0'} | client {'PlayerAvatar0': '(1.0, 4.0) hp 1200 life 0', 'PlayerAvatar1': '(7.0, 4.0) hp 1000 life 0'}
+F3 round 1 copies agree                        SAME (21 values)
+      host: enemies 24 boss None breakables broken 0/18 heroes 2 | client: enemies 24 boss None breakables broken 0/18 heroes 2
+F3 round 2: scenes host BossRoom client BossRoom, heroes host {'PlayerAvatar0': '(5.0, 2.0) hp 1200 life 0', 'PlayerAvatar1': '(7.0, 4.0) hp 1000 life 0'} | client {'PlayerAvatar0': '(5.0, 2.0) hp 1200 life 0', 'PlayerAvatar1': '(7.0, 4.0) hp 1000 life 0'}
+F3 round 2 copies agree                        SAME (21 values)
+      host: enemies 24 boss None breakables broken 0/18 heroes 2 | client: enemies 24 boss None breakables broken 0/18 heroes 2
+F3 round 3: scenes host BossRoom client BossRoom, heroes host {'PlayerAvatar0': '(2.0, 2.0) hp 1200 life 0', 'PlayerAvatar1': '(8.0, 2.0) hp 1000 life 0'} | client {'PlayerAvatar0': '(2.0, 2.0) hp 1200 life 0', 'PlayerAvatar1': '(8.0, 2.0) hp 1000 life 0'}
+F3 round 3 copies agree                        SAME (21 values)
+      host: enemies 24 boss None breakables broken 0/18 heroes 2 | client: enemies 24 boss None breakables broken 0/18 heroes 2
+F3 round 4: scenes host BossRoom client BossRoom, heroes host {'PlayerAvatar0': '(-1.0, 2.0) hp 1200 life 0', 'PlayerAvatar1': '(2.0, 2.0) hp 1000 life 0'} | client {'PlayerAvatar0': '(-1.0, 2.0) hp 1200 life 0', 'PlayerAvatar1': '(2.0, 2.0) hp 1000 life 0'}
+F3 round 4 copies agree                        SAME (21 values)
+      host: enemies 24 boss None breakables broken 0/18 heroes 2 | client: enemies 24 boss None breakables broken 0/18 heroes 2

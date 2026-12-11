@@ -1,0 +1,47 @@
+{
+ "try": 3,
+ "262_new_game_s": 14.52,
+ "416": {
+  "start_dist": 3.0,
+  "approach": [
+   2.83,
+   2.6,
+   2.58,
+   2.44,
+   2.43,
+   2.43
+  ],
+  "stop_dist": 2.43,
+  "state_at_stop": "Sliding",
+  "step_back_m": 0.0,
+  "state_after": "Sliding",
+  "moves": {
+   "W": 0.0,
+   "S": 0.0,
+   "A": 0.0,
+   "D": 0.0
+  },
+  "state_end": "Sliding"
+ },
+ "483": {
+  "dialog": true,
+  "first_line": "Hey Hamlet!",
+  "E": [
+   "Hey Hamlet!",
+   "Hey Hamlet!",
+   "Hey Hamlet!",
+   "Hey Hamlet!",
+   "Hey Hamlet!"
+  ],
+  "E_advanced": false,
+  "after_space": "You made it! Welcome to Yolk island!",
+  "space_advanced": true,
+  "state_end": "Gameplay"
+ },
+ "262_cheat_load_s": 0.82,
+ "exc": {
+  "by_type": {},
+  "total": 0,
+  "first_stacks": {}
+ }
+}

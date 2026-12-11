@@ -1,0 +1,159 @@
+22:06:39     0s navmesh: 802 triangles
+22:06:40     1s start: max hp {'PlayerAvatar0': 1000, 'PlayerAvatar1': 800}
+22:06:40     1s portal (43,-20) active
+22:06:40     1s portal (43,-20) wiring not readable: AttributeError 'list' object has no attribute 'get'
+22:06:40     1s scenes loaded: ['BossRoom', 'DungeonEntrance'] | heroes {'PlayerAvatar0': '(14,-19)', 'PlayerAvatar1': '(1,4)'}
+22:06:41     2s fight (3 near) | hp rogue 985 mage 800
+22:06:44     5s fight (2 near) | hp rogue 910 mage 800
+22:06:46     7s scenes loaded: ['BossRoom', 'DungeonEntrance', 'DungeonTransition'] | heroes {'PlayerAvatar0': '(18,-22)', 'PlayerAvatar1': '(13,-19)'}
+22:06:47     8s fight (1 near) | hp rogue 880 mage 800
+22:06:48    10s fight (2 near) | hp rogue 865 mage 800
+22:06:50    11s fight (1 near) | hp rogue 865 mage 785
+22:06:53    14s scenes loaded: ['BossRoom', 'DungeonEntrance'] | heroes {'PlayerAvatar0': '(18,-24)', 'PlayerAvatar1': '(18,-23)'}
+22:06:53    14s go to crystal (36,-23), path 21 m
+22:06:53    14s walk to crystal | hp rogue 865 mage 770
+22:06:57    18s crystal | hp rogue 865 mage 770
+22:06:59    20s crystal broken ('BreakableCrystal (2)', 36, -23)
+22:06:59    21s go to crystal (42,-17), path 23 m
+22:07:00    21s walk to crystal | hp rogue 835 mage 770
+22:07:01    22s scenes loaded: ['BossRoom', 'DungeonEntrance', 'DungeonTransition'] | heroes {'PlayerAvatar0': '(40,-18)', 'PlayerAvatar1': '(38,-22)'}
+22:07:02    23s fight (4 near) | hp rogue 820 mage 755
+22:07:07    28s crystal | hp rogue 670 mage 755
+22:07:11    32s portal (43,-20) BROKEN
+22:07:11    32s crystal broken ('BreakableCrystal (1)', 42, -17)
+22:07:11    32s go to explore (43,-2), path 20 m
+22:07:12    33s walk to explore | hp rogue 860 mage 755
+22:07:14    35s fight (2 near) | hp rogue 845 mage 755
+22:07:15    36s fight (1 near) | hp rogue 845 mage 755
+22:07:17    38s fight (2 near) | hp rogue 845 mage 755
+22:07:24    45s fight (1 near) | hp rogue 770 mage 755
+22:07:26    47s walk to explore | hp rogue 755 mage 755
+22:07:28    49s go to explore (35,10), path 17 m
+22:07:30    51s fight (1 near) | hp rogue 755 mage 755
+22:07:30    51s door at (34, 13) closed: Mage to switch (42,4), Rogue to far switch (38,35)
+22:07:37    58s door: Rogue on far switch True
+22:07:44    65s door: Mage crossed True
+22:07:44    66s boss seen at (113,36): its zone of 15 m is now off limits
+22:07:45    66s portal (96,-20) active
+22:07:45    66s portal (138,22) active
+22:07:45    66s portal (88,96) active
+22:07:45    66s portal (138,61) active
+22:07:45    66s portal (96,-20) wiring not readable: AttributeError 'list' object has no attribute 'get'
+22:07:45    66s portal (138,22) wiring not readable: AttributeError 'list' object has no attribute 'get'
+22:07:45    66s portal (88,96) wiring not readable: AttributeError 'list' object has no attribute 'get'
+22:07:45    66s portal (138,61) wiring not readable: AttributeError 'list' object has no attribute 'get'
+22:07:45    66s HALL SCENE LOADED (DungeonBossRoom)
+22:07:45    66s scenes loaded: ['BossRoom', 'DungeonEntrance', 'DungeonTransition', 'DungeonBossRoom'] | heroes {'PlayerAvatar0': '(38,35)', 'PlayerAvatar1': '(39,33)'}
+22:07:47    68s WATCH hall+1 s: (96,-20) spawner False timer none broken False | enemies<30m 0 | nearest hero 78 m || (138,22) spawner False timer none broken False | enemies<30m 0 | nearest hero 99 m || (88,96) spawner False timer none broken False | enemies<30m 0 | nearest hero 79 m || (138,61) spawner False timer none broken False | enemies<30m 0 | nearest hero 103 m
+22:07:58    79s WATCH hall+12 s: (96,-20) spawner False timer none broken False | enemies<30m 0 | nearest hero 79 m || (138,22) spawner False timer none broken False | enemies<30m 0 | nearest hero 100 m || (88,96) spawner False timer none broken False | enemies<30m 0 | nearest hero 78 m || (138,61) spawner False timer none broken False | enemies<30m 0 | nearest hero 102 m
+22:08:08    90s WATCH hall+23 s: (96,-20) spawner False timer none broken False | enemies<30m 0 | nearest hero 79 m || (138,22) spawner False timer none broken False | enemies<30m 0 | nearest hero 100 m || (88,96) spawner False timer none broken False | enemies<30m 0 | nearest hero 78 m || (138,61) spawner False timer none broken False | enemies<30m 0 | nearest hero 102 m
+22:08:20   101s WATCH hall+35 s: (96,-20) spawner False timer none broken False | enemies<30m 0 | nearest hero 79 m || (138,22) spawner False timer none broken False | enemies<30m 0 | nearest hero 100 m || (88,96) spawner False timer none broken False | enemies<30m 0 | nearest hero 78 m || (138,61) spawner False timer none broken False | enemies<30m 0 | nearest hero 102 m
+22:08:31   112s WATCH hall+45 s: (96,-20) spawner False timer none broken False | enemies<30m 0 | nearest hero 79 m || (138,22) spawner False timer none broken False | enemies<30m 0 | nearest hero 100 m || (88,96) spawner False timer none broken False | enemies<30m 0 | nearest hero 78 m || (138,61) spawner False timer none broken False | enemies<30m 0 | nearest hero 102 m
+22:08:42   123s WATCH hall+57 s: (96,-20) spawner False timer none broken False | enemies<30m 0 | nearest hero 79 m || (138,22) spawner False timer none broken False | enemies<30m 0 | nearest hero 100 m || (88,96) spawner False timer none broken False | enemies<30m 0 | nearest hero 78 m || (138,61) spawner False timer none broken False | enemies<30m 0 | nearest hero 102 m
+22:08:46   127s go to crystal (87,93), path 92 m
+22:08:46   127s walk to crystal | hp rogue 850 mage 755
+22:08:53   134s WATCH hall+68 s: (96,-20) spawner False timer none broken False | enemies<30m 0 | nearest hero 71 m || (138,22) spawner False timer none broken False | enemies<30m 0 | nearest hero 78 m || (88,96) spawner False timer none broken False | enemies<30m 0 | nearest hero 58 m || (138,61) spawner False timer none broken False | enemies<30m 0 | nearest hero 77 m
+22:08:59   140s scenes loaded: ['BossRoom', 'DungeonTransition', 'DungeonBossRoom'] | heroes {'PlayerAvatar0': '(74,75)', 'PlayerAvatar1': '(70,57)'}
+22:09:04   145s WATCH hall+79 s: (96,-20) spawner False timer none broken False | enemies<30m 0 | nearest hero 99 m || (138,22) spawner False timer none broken False | enemies<30m 0 | nearest hero 84 m || (88,96) spawner False timer none broken False | enemies<30m 3 | nearest hero 7 m || (138,61) spawner False timer none broken False | enemies<30m 0 | nearest hero 63 m
+22:09:05   146s crystal | hp rogue 835 mage 755
+22:09:08   149s scenes loaded: ['BossRoom', 'DungeonBossRoom'] | heroes {'PlayerAvatar0': '(88,94)', 'PlayerAvatar1': '(87,93)'}
+22:09:08   149s crystal broken ('BreakableCrystal', 87, 93)
+22:09:08   149s go to crystal (95,93), path 14 m
+22:09:08   149s walk to crystal | hp rogue 790 mage 755
+22:09:11   152s crystal | hp rogue 775 mage 725
+22:09:14   155s portal (88,96) BROKEN
+22:09:14   155s crystal broken ('BreakableCrystal', 95, 93)
+22:09:15   156s WATCH hall+89 s: (96,-20) spawner False timer none broken False | enemies<30m 0 | nearest hero 113 m || (138,22) spawner False timer none broken False | enemies<30m 0 | nearest hero 83 m || (88,96) spawner False timer none broken True | enemies<30m 3 | nearest hero 4 m || (138,61) spawner False timer none broken False | enemies<30m 0 | nearest hero 54 m
+22:09:15   156s go to crystal (135,62), path 63 m
+22:09:15   156s walk to crystal | hp rogue 715 mage 665
+22:09:25   166s regroup | hp rogue 700 mage 545
+22:09:27   168s WATCH hall+102 s: (96,-20) spawner False timer none broken False | enemies<30m 0 | nearest hero 89 m || (138,22) spawner False timer none broken False | enemies<30m 0 | nearest hero 45 m || (88,96) spawner False timer none broken True | enemies<30m 0 | nearest hero 8 m || (138,61) spawner False timer none broken False | enemies<30m 0 | nearest hero 14 m
+22:09:29   171s walk to crystal | hp rogue 700 mage 545
+22:09:34   175s regroup | hp rogue 700 mage 545
+22:09:35   176s walk to crystal | hp rogue 700 mage 545
+22:09:37   178s WATCH hall+112 s: (96,-20) spawner False timer none broken False | enemies<30m 0 | nearest hero 90 m || (138,22) spawner False timer none broken False | enemies<30m 0 | nearest hero 47 m || (88,96) spawner False timer none broken True | enemies<30m 0 | nearest hero 45 m || (138,61) spawner False timer none broken False | enemies<30m 0 | nearest hero 17 m
+22:09:39   181s crystal | hp rogue 700 mage 545
+22:09:44   185s crystal broken ('BreakableCrystal', 135, 62)
+22:09:44   185s go to crystal (135,53), path 13 m
+22:09:44   185s walk to crystal | hp rogue 670 mage 545
+22:09:47   188s crystal | hp rogue 640 mage 545
+22:09:48   189s WATCH hall+123 s: (96,-20) spawner False timer none broken False | enemies<30m 0 | nearest hero 83 m || (138,22) spawner False timer none broken False | enemies<30m 0 | nearest hero 32 m || (88,96) spawner False timer none broken True | enemies<30m 0 | nearest hero 58 m || (138,61) spawner True timer none broken False | enemies<30m 3 | nearest hero 3 m
+22:09:51   192s portal (138,61) BROKEN
+22:09:51   192s crystal broken ('BreakableCrystal', 135, 53)
+22:09:51   192s go to crystal (135,23), path 33 m
+22:09:52   193s walk to crystal | hp rogue 770 mage 545
+22:09:58   199s crystal | hp rogue 755 mage 545
+22:09:59   200s WATCH hall+134 s: (96,-20) spawner False timer none broken False | enemies<30m 0 | nearest hero 58 m || (138,22) spawner False timer none broken False | enemies<30m 2 | nearest hero 3 m || (88,96) spawner False timer none broken True | enemies<30m 0 | nearest hero 69 m || (138,61) spawner False timer none broken True | enemies<30m 0 | nearest hero 20 m
+22:10:01   202s crystal broken ('BreakableCrystal', 135, 23)
+22:10:02   203s fight (4 near) | hp rogue 710 mage 545
+22:10:03   204s go to crystal (135,14), path 9 m
+22:10:03   205s walk to crystal | hp rogue 635 mage 545
+22:10:06   207s crystal | hp rogue 885 mage 545
+22:10:08   209s fight (5 near) | hp rogue 810 mage 545
+22:10:08   209s portal (138,22) BROKEN
+22:10:09   210s crystal broken ('BreakableCrystal', 135, 14)
+22:10:09   210s WATCH hall+144 s: (96,-20) spawner False timer none broken False | enemies<30m 0 | nearest hero 52 m || (138,22) spawner False timer none broken True | enemies<30m 5 | nearest hero 4 m || (88,96) spawner False timer none broken True | enemies<30m 0 | nearest hero 86 m || (138,61) spawner False timer none broken True | enemies<30m 0 | nearest hero 37 m
+22:10:11   213s fight (4 near) | hp rogue 645 mage 545
+22:10:13   214s go to crystal (97,-17), path 58 m
+22:10:13   214s walk to crystal | hp rogue 850 mage 545
+22:10:20   221s WATCH hall+155 s: (96,-20) spawner False timer none broken False | enemies<30m 1 | nearest hero 24 m || (138,22) spawner False timer none broken True | enemies<30m 0 | nearest hero 14 m || (88,96) spawner False timer none broken True | enemies<30m 0 | nearest hero 93 m || (138,61) spawner False timer none broken True | enemies<30m 0 | nearest hero 50 m
+22:10:24   225s crystal | hp rogue 835 mage 545
+22:10:26   227s crystal broken ('BreakableCrystal', 97, -17)
+22:10:26   228s go to crystal (89,-17), path 11 m
+22:10:27   228s walk to crystal | hp rogue 805 mage 545
+22:10:31   232s WATCH hall+166 s: (96,-20) spawner True timer none broken False | enemies<30m 3 | nearest hero 5 m || (138,22) spawner False timer none broken True | enemies<30m 0 | nearest hero 55 m || (88,96) spawner False timer none broken True | enemies<30m 0 | nearest hero 112 m || (138,61) spawner False timer none broken True | enemies<30m 0 | nearest hero 86 m
+22:10:32   233s crystal | hp rogue 700 mage 545
+22:10:34   235s fight (4 near) | hp rogue 640 mage 545
+22:10:34   235s portal (138,22) ACTIVE AGAIN
+22:10:34   235s portal (88,96) ACTIVE AGAIN
+22:10:34   236s portal (138,61) ACTIVE AGAIN
+22:10:35   236s CRYSTAL RESTORED ('BreakableCrystal', 97, -17) 8 s after it broke | heroes {'PlayerAvatar0': '(88,-17)', 'PlayerAvatar1': '(94,-16)'} | object id 35734
+22:10:35   236s CRYSTAL RESTORED ('BreakableCrystal', 135, 23) 34 s after it broke | heroes {'PlayerAvatar0': '(88,-17)', 'PlayerAvatar1': '(93,-16)'} | object id 35880
+22:10:35   236s CRYSTAL RESTORED ('BreakableCrystal', 135, 14) 26 s after it broke | heroes {'PlayerAvatar0': '(88,-17)', 'PlayerAvatar1': '(93,-16)'} | object id 35884
+22:10:35   236s CRYSTAL RESTORED ('BreakableCrystal', 87, 93) 87 s after it broke | heroes {'PlayerAvatar0': '(88,-17)', 'PlayerAvatar1': '(93,-16)'} | object id 35904
+22:10:35   236s CRYSTAL RESTORED ('BreakableCrystal', 95, 93) 81 s after it broke | heroes {'PlayerAvatar0': '(88,-17)', 'PlayerAvatar1': '(92,-16)'} | object id 35912
+22:10:35   236s CRYSTAL RESTORED ('BreakableCrystal', 135, 62) 51 s after it broke | heroes {'PlayerAvatar0': '(88,-17)', 'PlayerAvatar1': '(92,-16)'} | object id 35914
+22:10:35   236s CRYSTAL RESTORED ('BreakableCrystal', 135, 53) 44 s after it broke | heroes {'PlayerAvatar0': '(88,-17)', 'PlayerAvatar1': '(91,-17)'} | object id 35898
+22:10:36   237s crystal | hp rogue 595 mage 545
+22:10:38   239s crystal broken ('BreakableCrystal', 89, -17)
+22:10:38   239s go to crystal (97,-17), path 11 m
+22:10:39   240s walk to crystal | hp rogue 755 mage 545
+22:10:42   243s WATCH hall+176 s: (96,-20) spawner True timer none broken False | enemies<30m 4 | nearest hero 3 m || (138,22) spawner True timer none broken False | enemies<30m 2 | nearest hero 57 m || (88,96) spawner True timer none broken False | enemies<30m 0 | nearest hero 113 m || (138,61) spawner True timer none broken False | enemies<30m 0 | nearest hero 89 m
+22:10:42   243s crystal | hp rogue 680 mage 545
+22:10:44   245s portal (96,-20) BROKEN
+22:10:44   245s crystal broken ('BreakableCrystal', 97, -17)
+22:10:44   245s go to crystal (135,14), path 58 m
+22:10:45   246s walk to crystal | hp rogue 620 mage 545
+22:10:48   249s fight (4 near) | hp rogue 855 mage 515
+22:10:49   251s fight (6 near) | hp rogue 825 mage 750
+22:10:51   252s fight (5 near) | hp rogue 795 mage 720
+22:10:53   254s WATCH hall+187 s: (96,-20) spawner False timer none broken True | enemies<30m 4 | nearest hero 7 m || (138,22) spawner True timer none broken False | enemies<30m 0 | nearest hero 44 m || (88,96) spawner True timer none broken False | enemies<30m 0 | nearest hero 104 m || (138,61) spawner True timer none broken False | enemies<30m 0 | nearest hero 75 m
+22:10:53   254s fight (4 near) | hp rogue 750 mage 675
+22:10:54   255s walk to crystal | hp rogue 735 mage 660
+22:11:02   263s fight (4 near) | hp rogue 880 mage 600
+22:11:04   265s WATCH hall+198 s: (96,-20) spawner False timer none broken True | enemies<30m 4 | nearest hero 13 m || (138,22) spawner True timer none broken False | enemies<30m 2 | nearest hero 33 m || (88,96) spawner True timer none broken False | enemies<30m 0 | nearest hero 96 m || (138,61) spawner True timer none broken False | enemies<30m 0 | nearest hero 64 m
+22:11:04   265s fight (5 near) | hp rogue 850 mage 585
+22:11:06   267s fight (4 near) | hp rogue 805 mage 570
+22:11:07   268s walk to crystal | hp rogue 775 mage 555
+22:11:15   276s WATCH hall+209 s: (96,-20) spawner False timer none broken True | enemies<30m 0 | nearest hero 25 m || (138,22) spawner True timer none broken False | enemies<30m 3 | nearest hero 18 m || (88,96) spawner True timer none broken False | enemies<30m 0 | nearest hero 93 m || (138,61) spawner True timer none broken False | enemies<30m 2 | nearest hero 53 m
+22:11:16   277s crystal | hp rogue 700 mage 540
+22:11:18   279s crystal broken ('BreakableCrystal', 135, 14)
+22:11:18   279s go to crystal (135,23), path 11 m
+22:11:18   279s walk to crystal | hp rogue 640 mage 540
+22:11:20   281s fight (5 near) | hp rogue 580 mage 540
+22:11:22   283s fight (6 near) | hp rogue 755 mage 540
+22:11:24   285s fight (5 near) | hp rogue 665 mage 525
+22:11:26   287s WATCH hall+220 s: (96,-20) spawner False timer none broken True | enemies<30m 0 | nearest hero 51 m || (138,22) spawner True timer none broken False | enemies<30m 6 | nearest hero 7 m || (88,96) spawner True timer none broken False | enemies<30m 0 | nearest hero 94 m || (138,61) spawner True timer none broken False | enemies<30m 0 | nearest hero 46 m
+22:11:26   288s fight (4 near) | hp rogue 590 mage 525
+22:11:28   289s fight (7 near) | hp rogue 735 mage 525
+22:11:30   291s fight (6 near) | hp rogue 615 mage 525
+22:11:32   293s fight (5 near) | hp rogue 790 mage 525
+22:11:34   295s fight (4 near) | hp rogue 715 mage 525
+22:11:35   296s walk to crystal | hp rogue 685 mage 525
+22:11:36   298s WATCH hall+231 s: (96,-20) spawner False timer none broken True | enemies<30m 0 | nearest hero 51 m || (138,22) spawner True timer none broken False | enemies<30m 2 | nearest hero 4 m || (88,96) spawner True timer none broken False | enemies<30m 0 | nearest hero 92 m || (138,61) spawner True timer none broken False | enemies<30m 1 | nearest hero 43 m
+22:11:37   298s crystal | hp rogue 670 mage 525
+22:11:40   301s portal (138,22) BROKEN
+22:11:40   301s crystal broken ('BreakableCrystal', 135, 23)
+22:11:40   301s go to crystal (135,53), path 33 m
+22:11:41   302s walk to crystal | hp rogue 595 mage 525
+22:11:45   307s fight (5 near) | hp rogue 800 mage 525

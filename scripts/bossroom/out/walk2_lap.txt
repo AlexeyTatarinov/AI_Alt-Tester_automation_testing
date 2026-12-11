@@ -1,0 +1,6 @@
+21:50:45     0s navmesh: 0 triangles
+Traceback (most recent call last):
+  File "Test_Ai\scripts\bossroom\walk2.py", line 129, in <module>
+    m0 = chars(client)[MAGE]
+         ~~~~~~~~~~~~~^^^^^^
+KeyError: 'PlayerAvatar1'

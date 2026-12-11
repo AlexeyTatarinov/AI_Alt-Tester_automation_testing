@@ -1,0 +1,380 @@
+22:12:49     0s navmesh: 802 triangles
+22:12:49     0s start: max hp {'PlayerAvatar0': 1000, 'PlayerAvatar1': 800}
+22:12:49     1s portal (43,-20) active
+22:12:50     1s portal (43,-20) wiring not readable: AttributeError 'list' object has no attribute 'get'
+22:12:50     1s scenes loaded: ['BossRoom', 'DungeonEntrance'] | heroes {'PlayerAvatar0': '(-1,2)', 'PlayerAvatar1': '(2,2)'}
+22:12:50     1s go to crystal (36,-23), path 54 m
+22:12:50     1s walk to crystal | hp rogue 1000 mage 800
+22:12:56     7s scenes loaded: ['BossRoom', 'DungeonEntrance', 'DungeonTransition'] | heroes {'PlayerAvatar0': '(15,-21)', 'PlayerAvatar1': '(8,-15)'}
+22:12:57     9s fight (4 near) | hp rogue 970 mage 800
+22:12:59    10s fight (5 near) | hp rogue 925 mage 800
+22:13:00    11s fight (4 near) | hp rogue 865 mage 800
+22:13:01    13s walk to crystal | hp rogue 835 mage 800
+22:13:04    15s scenes loaded: ['BossRoom', 'DungeonEntrance'] | heroes {'PlayerAvatar0': '(30,-22)', 'PlayerAvatar1': '(16,-21)'}
+22:13:04    16s crystal | hp rogue 835 mage 800
+22:13:05    16s scenes loaded: ['BossRoom', 'DungeonEntrance', 'DungeonTransition'] | heroes {'PlayerAvatar0': '(35,-23)', 'PlayerAvatar1': '(20,-20)'}
+22:13:07    18s fight (5 near) | hp rogue 805 mage 800
+22:13:08    19s fight (4 near) | hp rogue 775 mage 800
+22:13:09    21s crystal | hp rogue 745 mage 800
+22:13:11    22s scenes loaded: ['BossRoom', 'DungeonEntrance'] | heroes {'PlayerAvatar0': '(36,-23)', 'PlayerAvatar1': '(29,-21)'}
+22:13:11    22s crystal broken ('BreakableCrystal (2)', 36, -23)
+22:13:11    23s go to crystal (42,-17), path 23 m
+22:13:12    23s walk to crystal | hp rogue 670 mage 800
+22:13:13    24s fight (4 near) | hp rogue 655 mage 800
+22:13:13    25s scenes loaded: ['BossRoom', 'DungeonEntrance', 'DungeonTransition'] | heroes {'PlayerAvatar0': '(38,-21)', 'PlayerAvatar1': '(29,-21)'}
+22:13:14    25s crystal | hp rogue 640 mage 800
+22:13:18    29s portal (43,-20) BROKEN
+22:13:18    29s crystal broken ('BreakableCrystal (1)', 42, -17)
+22:13:18    29s go to explore (43,-2), path 20 m
+22:13:18    30s walk to explore | hp rogue 785 mage 800
+22:13:20    31s fight (3 near) | hp rogue 770 mage 785
+22:13:21    32s fight (5 near) | hp rogue 755 mage 785
+22:13:22    34s fight (4 near) | hp rogue 710 mage 785
+22:13:24    35s fight (3 near) | hp rogue 680 mage 785
+22:13:25    36s fight (2 near) | hp rogue 665 mage 785
+22:13:27    38s fight (1 near) | hp rogue 765 mage 785
+22:13:28    39s fight (2 near) | hp rogue 750 mage 785
+22:13:29    40s fight (1 near) | hp rogue 750 mage 785
+22:13:36    47s walk to explore | hp rogue 750 mage 635
+22:13:38    49s fight (1 near) | hp rogue 750 mage 635
+22:13:41    52s fight (3 near) | hp rogue 735 mage 635
+22:13:42    53s door at (34, 13) closed: Mage to switch (42,4), Rogue to far switch (38,35)
+22:13:49    60s door: Rogue on far switch True
+22:13:56    68s door: Mage crossed True
+22:13:56    68s boss seen at (113,36): its zone of 15 m is now off limits
+22:13:57    68s portal (96,-20) active
+22:13:57    68s portal (138,22) active
+22:13:57    68s portal (88,96) active
+22:13:57    68s portal (138,61) active
+22:13:57    68s portal (96,-20) wiring not readable: AttributeError 'list' object has no attribute 'get'
+22:13:57    68s portal (138,22) wiring not readable: AttributeError 'list' object has no attribute 'get'
+22:13:57    68s portal (88,96) wiring not readable: AttributeError 'list' object has no attribute 'get'
+22:13:57    68s portal (138,61) wiring not readable: AttributeError 'list' object has no attribute 'get'
+22:13:57    68s HALL SCENE LOADED (DungeonBossRoom)
+22:13:57    68s scenes loaded: ['BossRoom', 'DungeonEntrance', 'DungeonTransition', 'DungeonBossRoom'] | heroes {'PlayerAvatar0': '(38,35)', 'PlayerAvatar1': '(39,34)'}
+22:13:58    70s WATCH hall+1 s: (96,-20) spawner False timer none broken False | enemies<30m 0 | nearest hero 78 m || (138,22) spawner False timer none broken False | enemies<30m 0 | nearest hero 100 m || (88,96) spawner False timer none broken False | enemies<30m 0 | nearest hero 79 m || (138,61) spawner False timer none broken False | enemies<30m 0 | nearest hero 103 m
+22:14:08    80s WATCH hall+11 s: (96,-20) spawner False timer none broken False | enemies<30m 0 | nearest hero 79 m || (138,22) spawner False timer none broken False | enemies<30m 0 | nearest hero 100 m || (88,96) spawner False timer none broken False | enemies<30m 0 | nearest hero 78 m || (138,61) spawner False timer none broken False | enemies<30m 0 | nearest hero 102 m
+22:14:19    90s WATCH hall+22 s: (96,-20) spawner False timer none broken False | enemies<30m 0 | nearest hero 79 m || (138,22) spawner False timer none broken False | enemies<30m 0 | nearest hero 100 m || (88,96) spawner False timer none broken False | enemies<30m 0 | nearest hero 78 m || (138,61) spawner False timer none broken False | enemies<30m 0 | nearest hero 102 m
+22:14:30   101s WATCH hall+33 s: (96,-20) spawner False timer none broken False | enemies<30m 0 | nearest hero 79 m || (138,22) spawner False timer none broken False | enemies<30m 0 | nearest hero 100 m || (88,96) spawner False timer none broken False | enemies<30m 0 | nearest hero 78 m || (138,61) spawner False timer none broken False | enemies<30m 0 | nearest hero 102 m
+22:14:31   102s waiting for the hall portal reset (BR-19): 150 s left
+22:14:40   112s WATCH hall+43 s: (96,-20) spawner False timer none broken False | enemies<30m 0 | nearest hero 79 m || (138,22) spawner False timer none broken False | enemies<30m 0 | nearest hero 100 m || (88,96) spawner False timer none broken False | enemies<30m 0 | nearest hero 78 m || (138,61) spawner False timer none broken False | enemies<30m 0 | nearest hero 102 m
+22:14:51   122s WATCH hall+53 s: (96,-20) spawner False timer none broken False | enemies<30m 0 | nearest hero 79 m || (138,22) spawner False timer none broken False | enemies<30m 0 | nearest hero 100 m || (88,96) spawner False timer none broken False | enemies<30m 0 | nearest hero 78 m || (138,61) spawner False timer none broken False | enemies<30m 0 | nearest hero 102 m
+22:15:01   132s WATCH hall+64 s: (96,-20) spawner False timer none broken False | enemies<30m 0 | nearest hero 79 m || (138,22) spawner False timer none broken False | enemies<30m 0 | nearest hero 100 m || (88,96) spawner False timer none broken False | enemies<30m 0 | nearest hero 78 m || (138,61) spawner False timer none broken False | enemies<30m 0 | nearest hero 102 m
+22:15:01   132s waiting for the hall portal reset (BR-19): 121 s left
+22:15:11   143s WATCH hall+74 s: (96,-20) spawner False timer none broken False | enemies<30m 0 | nearest hero 79 m || (138,22) spawner False timer none broken False | enemies<30m 0 | nearest hero 100 m || (88,96) spawner False timer none broken False | enemies<30m 0 | nearest hero 78 m || (138,61) spawner False timer none broken False | enemies<30m 0 | nearest hero 102 m
+22:15:22   153s WATCH hall+84 s: (96,-20) spawner False timer none broken False | enemies<30m 0 | nearest hero 79 m || (138,22) spawner False timer none broken False | enemies<30m 0 | nearest hero 100 m || (88,96) spawner False timer none broken False | enemies<30m 0 | nearest hero 78 m || (138,61) spawner False timer none broken False | enemies<30m 0 | nearest hero 102 m
+22:15:26   157s portal (43,-20) ACTIVE AGAIN
+22:15:26   157s CRYSTAL RESTORED ('BreakableCrystal (1)', 42, -17) 128 s after it broke | heroes {'PlayerAvatar0': '(37,33)', 'PlayerAvatar1': '(39,35)'} | object id 28076
+22:15:26   157s CRYSTAL RESTORED ('BreakableCrystal (2)', 36, -23) 135 s after it broke | heroes {'PlayerAvatar0': '(37,33)', 'PlayerAvatar1': '(39,35)'} | object id 27996
+22:15:32   163s WATCH hall+95 s: (96,-20) spawner False timer none broken False | enemies<30m 0 | nearest hero 79 m || (138,22) spawner False timer none broken False | enemies<30m 0 | nearest hero 100 m || (88,96) spawner False timer none broken False | enemies<30m 0 | nearest hero 78 m || (138,61) spawner False timer none broken False | enemies<30m 0 | nearest hero 102 m
+22:15:42   174s WATCH hall+105 s: (96,-20) spawner False timer none broken False | enemies<30m 0 | nearest hero 79 m || (138,22) spawner False timer none broken False | enemies<30m 0 | nearest hero 100 m || (88,96) spawner False timer none broken False | enemies<30m 0 | nearest hero 78 m || (138,61) spawner False timer none broken False | enemies<30m 0 | nearest hero 102 m
+22:15:53   185s WATCH hall+116 s: (96,-20) spawner False timer none broken False | enemies<30m 0 | nearest hero 79 m || (138,22) spawner False timer none broken False | enemies<30m 0 | nearest hero 100 m || (88,96) spawner False timer none broken False | enemies<30m 0 | nearest hero 78 m || (138,61) spawner False timer none broken False | enemies<30m 0 | nearest hero 102 m
+22:16:01   193s waiting for the hall portal reset (BR-19): 60 s left
+22:16:04   195s WATCH hall+127 s: (96,-20) spawner False timer none broken False | enemies<30m 0 | nearest hero 79 m || (138,22) spawner False timer none broken False | enemies<30m 0 | nearest hero 100 m || (88,96) spawner False timer none broken False | enemies<30m 0 | nearest hero 78 m || (138,61) spawner False timer none broken False | enemies<30m 0 | nearest hero 102 m
+22:16:15   206s WATCH hall+138 s: (96,-20) spawner False timer none broken False | enemies<30m 0 | nearest hero 79 m || (138,22) spawner False timer none broken False | enemies<30m 0 | nearest hero 100 m || (88,96) spawner False timer none broken False | enemies<30m 0 | nearest hero 78 m || (138,61) spawner False timer none broken False | enemies<30m 0 | nearest hero 102 m
+22:16:25   216s WATCH hall+148 s: (96,-20) spawner False timer none broken False | enemies<30m 0 | nearest hero 79 m || (138,22) spawner False timer none broken False | enemies<30m 0 | nearest hero 100 m || (88,96) spawner False timer none broken False | enemies<30m 0 | nearest hero 78 m || (138,61) spawner False timer none broken False | enemies<30m 0 | nearest hero 102 m
+22:16:36   227s WATCH hall+158 s: (96,-20) spawner False timer none broken False | enemies<30m 0 | nearest hero 79 m || (138,22) spawner False timer none broken False | enemies<30m 0 | nearest hero 100 m || (88,96) spawner False timer none broken False | enemies<30m 0 | nearest hero 78 m || (138,61) spawner False timer none broken False | enemies<30m 0 | nearest hero 102 m
+22:16:47   238s WATCH hall+170 s: (96,-20) spawner True timer none broken False | enemies<30m 0 | nearest hero 79 m || (138,22) spawner True timer none broken False | enemies<30m 0 | nearest hero 100 m || (88,96) spawner True timer none broken False | enemies<30m 0 | nearest hero 78 m || (138,61) spawner True timer none broken False | enemies<30m 0 | nearest hero 102 m
+22:16:57   248s WATCH hall+180 s: (96,-20) spawner True timer none broken False | enemies<30m 0 | nearest hero 79 m || (138,22) spawner True timer none broken False | enemies<30m 0 | nearest hero 100 m || (88,96) spawner True timer none broken False | enemies<30m 0 | nearest hero 78 m || (138,61) spawner True timer none broken False | enemies<30m 0 | nearest hero 102 m
+22:17:01   252s waiting for the hall portal reset (BR-19): 1 s left
+22:17:02   253s go to crystal (87,93), path 93 m
+22:17:02   253s walk to crystal | hp rogue 730 mage 635
+22:17:08   259s WATCH hall+190 s: (96,-20) spawner True timer none broken False | enemies<30m 0 | nearest hero 72 m || (138,22) spawner True timer none broken False | enemies<30m 0 | nearest hero 84 m || (88,96) spawner True timer none broken False | enemies<30m 0 | nearest hero 64 m || (138,61) spawner True timer none broken False | enemies<30m 0 | nearest hero 84 m
+22:17:15   266s scenes loaded: ['BossRoom', 'DungeonTransition', 'DungeonBossRoom'] | heroes {'PlayerAvatar0': '(74,74)', 'PlayerAvatar1': '(70,56)'}
+22:17:15   267s fight (5 near) | hp rogue 730 mage 635
+22:17:18   269s WATCH hall+201 s: (96,-20) spawner True timer none broken False | enemies<30m 0 | nearest hero 91 m || (138,22) spawner True timer none broken False | enemies<30m 0 | nearest hero 80 m || (88,96) spawner True timer none broken False | enemies<30m 6 | nearest hero 25 m || (138,61) spawner True timer none broken False | enemies<30m 0 | nearest hero 66 m
+22:17:19   270s fight (4 near) | hp rogue 610 mage 635
+22:17:20   271s fight (5 near) | hp rogue 800 mage 635
+22:17:22   273s fight (4 near) | hp rogue 740 mage 635
+22:17:23   275s walk to crystal | hp rogue 695 mage 635
+22:17:24   275s scenes loaded: ['BossRoom', 'DungeonBossRoom'] | heroes {'PlayerAvatar0': '(73,78)', 'PlayerAvatar1': '(74,76)'}
+22:17:28   279s WATCH hall+211 s: (96,-20) spawner True timer none broken False | enemies<30m 0 | nearest hero 100 m || (138,22) spawner True timer none broken False | enemies<30m 0 | nearest hero 85 m || (88,96) spawner True timer none broken False | enemies<30m 2 | nearest hero 6 m || (138,61) spawner True timer none broken False | enemies<30m 0 | nearest hero 62 m
+22:17:28   280s crystal | hp rogue 665 mage 635
+22:17:31   282s crystal broken ('BreakableCrystal', 87, 93)
+22:17:32   283s go to crystal (95,93), path 13 m
+22:17:32   283s walk to crystal | hp rogue 605 mage 635
+22:17:35   286s fight (4 near) | hp rogue 840 mage 620
+22:17:37   288s crystal | hp rogue 750 mage 620
+22:17:39   290s WATCH hall+221 s: (96,-20) spawner True timer none broken False | enemies<30m 0 | nearest hero 113 m || (138,22) spawner True timer none broken False | enemies<30m 0 | nearest hero 84 m || (88,96) spawner True timer none broken False | enemies<30m 3 | nearest hero 4 m || (138,61) spawner True timer none broken False | enemies<30m 2 | nearest hero 54 m
+22:17:40   292s fight (5 near) | hp rogue 660 mage 590
+22:17:42   293s fight (4 near) | hp rogue 630 mage 545
+22:17:45   296s crystal | hp rogue 835 mage 485
+22:17:46   297s fight (5 near) | hp rogue 790 mage 705
+22:17:48   299s fight (4 near) | hp rogue 760 mage 690
+22:17:49   300s WATCH hall+232 s: (96,-20) spawner True timer none broken False | enemies<30m 0 | nearest hero 112 m || (138,22) spawner True timer none broken False | enemies<30m 0 | nearest hero 81 m || (88,96) spawner True timer none broken False | enemies<30m 5 | nearest hero 4 m || (138,61) spawner True timer none broken False | enemies<30m 0 | nearest hero 52 m
+22:17:50   301s crystal | hp rogue 700 mage 660
+22:17:51   302s portal (88,96) BROKEN
+22:17:51   303s crystal broken ('BreakableCrystal', 95, 93)
+22:17:52   303s fight (4 near) | hp rogue 655 mage 645
+22:17:54   306s go to crystal (97,-17), path 116 m
+22:17:55   306s walk to crystal | hp rogue 830 mage 615
+22:17:59   310s WATCH hall+242 s: (96,-20) spawner True timer none broken False | enemies<30m 0 | nearest hero 96 m || (138,22) spawner True timer none broken False | enemies<30m 0 | nearest hero 72 m || (88,96) spawner False timer none broken True | enemies<30m 3 | nearest hero 4 m || (138,61) spawner True timer none broken False | enemies<30m 2 | nearest hero 51 m
+22:18:01   313s fight (4 near) | hp rogue 815 mage 555
+22:18:02   313s walk to crystal | hp rogue 800 mage 555
+22:18:07   318s fight (4 near) | hp rogue 725 mage 540
+22:18:08   319s walk to crystal | hp rogue 710 mage 540
+22:18:09   320s WATCH hall+252 s: (96,-20) spawner True timer none broken False | enemies<30m 0 | nearest hero 86 m || (138,22) spawner True timer none broken False | enemies<30m 0 | nearest hero 67 m || (88,96) spawner False timer none broken True | enemies<30m 0 | nearest hero 28 m || (138,61) spawner True timer none broken False | enemies<30m 1 | nearest hero 50 m
+22:18:12   323s fight (5 near) | hp rogue 665 mage 540
+22:18:14   325s fight (4 near) | hp rogue 605 mage 540
+22:18:17   328s walk to crystal | hp rogue 750 mage 540
+22:18:19   331s WATCH hall+262 s: (96,-20) spawner True timer none broken False | enemies<30m 0 | nearest hero 64 m || (138,22) spawner True timer none broken False | enemies<30m 3 | nearest hero 56 m || (88,96) spawner False timer none broken True | enemies<30m 0 | nearest hero 44 m || (138,61) spawner True timer none broken False | enemies<30m 1 | nearest hero 52 m
+22:18:22   333s fight (4 near) | hp rogue 735 mage 760
+22:18:23   334s fight (7 near) | hp rogue 720 mage 760
+22:18:26   338s fight (6 near) | hp rogue 555 mage 760
+22:18:28   339s fight (5 near) | hp rogue 715 mage 760
+22:18:30   341s WATCH hall+272 s: (96,-20) spawner True timer none broken False | enemies<30m 2 | nearest hero 47 m || (138,22) spawner True timer none broken False | enemies<30m 0 | nearest hero 52 m || (88,96) spawner False timer none broken True | enemies<30m 0 | nearest hero 69 m || (138,61) spawner True timer none broken False | enemies<30m 1 | nearest hero 62 m
+22:18:31   342s fight (8 near) | hp rogue 625 mage 745
+22:18:33   344s fight (10 near) | hp rogue 665 mage 730
+22:18:35   346s fight (8 near) | hp rogue 560 mage 700
+22:18:37   348s fight (10 near) | hp rogue 690 mage 640
+22:18:39   350s fight (9 near) | hp rogue 555 mage 595
+22:18:40   351s WATCH hall+283 s: (96,-20) spawner True timer none broken False | enemies<30m 0 | nearest hero 48 m || (138,22) spawner True timer none broken False | enemies<30m 2 | nearest hero 51 m || (88,96) spawner False timer none broken True | enemies<30m 0 | nearest hero 69 m || (138,61) spawner True timer none broken False | enemies<30m 0 | nearest hero 61 m
+22:18:41   352s fight (8 near) | hp rogue 655 mage 535
+22:18:43   354s fight (7 near) | hp rogue 550 mage 505
+22:18:45   356s fight (6 near) | hp rogue 725 mage 490
+22:18:46   357s fight (7 near) | hp rogue 635 mage 475
+22:18:48   359s fight (6 near) | hp rogue 545 mage 695
+22:18:50   361s fight (4 near) | hp rogue 500 mage 680
+22:18:51   362s WATCH hall+294 s: (96,-20) spawner True timer none broken False | enemies<30m 1 | nearest hero 46 m || (138,22) spawner True timer none broken False | enemies<30m 0 | nearest hero 50 m || (88,96) spawner False timer none broken True | enemies<30m 0 | nearest hero 69 m || (138,61) spawner True timer none broken False | enemies<30m 0 | nearest hero 61 m
+22:18:52   363s fight (6 near) | hp rogue 675 mage 665
+22:18:55   366s fight (5 near) | hp rogue 880 mage 500
+22:18:57   368s fight (4 near) | hp rogue 850 mage 470
+22:18:58   370s fight (5 near) | hp rogue 790 mage 705
+22:19:00   371s walk to crystal | hp rogue 775 mage 675
+22:19:01   372s WATCH hall+304 s: (96,-20) spawner True timer none broken False | enemies<30m 0 | nearest hero 46 m || (138,22) spawner True timer none broken False | enemies<30m 2 | nearest hero 51 m || (88,96) spawner False timer none broken True | enemies<30m 0 | nearest hero 69 m || (138,61) spawner True timer none broken False | enemies<30m 0 | nearest hero 62 m
+22:19:09   380s fight (7 near) | hp rogue 745 mage 540
+22:19:10   381s fight (6 near) | hp rogue 715 mage 540
+22:19:11   383s WATCH hall+314 s: (96,-20) spawner True timer none broken False | enemies<30m 6 | nearest hero 7 m || (138,22) spawner True timer none broken False | enemies<30m 0 | nearest hero 51 m || (88,96) spawner False timer none broken True | enemies<30m 0 | nearest hero 88 m || (138,61) spawner True timer none broken False | enemies<30m 0 | nearest hero 72 m
+22:19:12   383s fight (4 near) | hp rogue 670 mage 510
+22:19:14   385s fight (5 near) | hp rogue 640 mage 745
+22:19:15   387s fight (6 near) | hp rogue 595 mage 745
+22:19:17   388s fight (5 near) | hp rogue 535 mage 745
+22:19:18   389s fight (4 near) | hp rogue 475 mage 745
+22:19:19   390s walk to crystal | hp rogue 445 mage 745
+22:19:20   392s crystal | hp rogue 680 mage 745
+22:19:21   393s WATCH hall+324 s: (96,-20) spawner True timer none broken False | enemies<30m 3 | nearest hero 5 m || (138,22) spawner True timer none broken False | enemies<30m 2 | nearest hero 56 m || (88,96) spawner False timer none broken True | enemies<30m 0 | nearest hero 106 m || (138,61) spawner True timer none broken False | enemies<30m 0 | nearest hero 85 m
+22:19:24   396s crystal broken ('BreakableCrystal', 89, -17)
+22:19:25   396s walk to crystal | hp rogue 825 mage 745
+22:19:27   398s crystal | hp rogue 810 mage 745
+22:19:30   401s portal (96,-20) BROKEN
+22:19:30   401s crystal broken ('BreakableCrystal', 97, -17)
+22:19:31   402s fight (5 near) | hp rogue 735 mage 745
+22:19:32   403s WATCH hall+335 s: (96,-20) spawner False timer none broken True | enemies<30m 5 | nearest hero 3 m || (138,22) spawner True timer none broken False | enemies<30m 0 | nearest hero 56 m || (88,96) spawner False timer none broken True | enemies<30m 0 | nearest hero 111 m || (138,61) spawner True timer none broken False | enemies<30m 0 | nearest hero 87 m
+22:19:33   404s fight (4 near) | hp rogue 675 mage 745
+22:19:34   405s go to crystal (135,53), path 86 m
+22:19:34   405s walk to crystal | hp rogue 660 mage 730
+22:19:35   407s fight (4 near) | hp rogue 660 mage 700
+22:19:39   410s walk to crystal | hp rogue 880 mage 625
+22:19:42   413s WATCH hall+345 s: (96,-20) spawner False timer none broken True | enemies<30m 1 | nearest hero 5 m || (138,22) spawner True timer none broken False | enemies<30m 2 | nearest hero 45 m || (88,96) spawner False timer none broken True | enemies<30m 0 | nearest hero 106 m || (138,61) spawner True timer none broken False | enemies<30m 0 | nearest hero 77 m
+22:19:45   416s regroup | hp rogue 880 mage 535
+22:19:46   417s walk to crystal | hp rogue 880 mage 535
+22:19:52   424s WATCH hall+355 s: (96,-20) spawner False timer none broken True | enemies<30m 2 | nearest hero 21 m || (138,22) spawner True timer none broken False | enemies<30m 2 | nearest hero 32 m || (88,96) spawner False timer none broken True | enemies<30m 0 | nearest hero 93 m || (138,61) spawner True timer none broken False | enemies<30m 0 | nearest hero 62 m
+22:19:54   425s fight (4 near) | hp rogue 850 mage 535
+22:19:56   427s walk to crystal | hp rogue 760 mage 535
+22:20:02   433s fight (4 near) | hp rogue 655 mage 535
+22:20:03   434s WATCH hall+366 s: (96,-20) spawner False timer none broken True | enemies<30m 0 | nearest hero 41 m || (138,22) spawner True timer none broken False | enemies<30m 5 | nearest hero 24 m || (88,96) spawner False timer none broken True | enemies<30m 0 | nearest hero 82 m || (138,61) spawner True timer none broken False | enemies<30m 2 | nearest hero 49 m
+22:20:04   435s walk to crystal | hp rogue 610 mage 535
+22:20:08   439s fight (6 near) | hp rogue 740 mage 535
+22:20:11   442s fight (5 near) | hp rogue 575 mage 535
+22:20:12   444s fight (4 near) | hp rogue 765 mage 535
+22:20:14   445s WATCH hall+377 s: (96,-20) spawner False timer none broken True | enemies<30m 0 | nearest hero 41 m || (138,22) spawner True timer none broken False | enemies<30m 5 | nearest hero 24 m || (88,96) spawner False timer none broken True | enemies<30m 0 | nearest hero 83 m || (138,61) spawner True timer none broken False | enemies<30m 0 | nearest hero 49 m
+22:20:15   446s fight (5 near) | hp rogue 660 mage 535
+22:20:18   449s fight (4 near) | hp rogue 775 mage 535
+22:20:19   450s walk to crystal | hp rogue 730 mage 535
+22:20:24   455s WATCH hall+387 s: (96,-20) spawner False timer none broken True | enemies<30m 0 | nearest hero 41 m || (138,22) spawner True timer none broken False | enemies<30m 4 | nearest hero 24 m || (88,96) spawner False timer none broken True | enemies<30m 0 | nearest hero 82 m || (138,61) spawner True timer none broken False | enemies<30m 1 | nearest hero 49 m
+22:20:29   460s fight (4 near) | hp rogue 725 mage 535
+22:20:31   462s fight (5 near) | hp rogue 680 mage 535
+22:20:32   464s fight (4 near) | hp rogue 605 mage 535
+22:20:33   465s walk to crystal | hp rogue 825 mage 535
+22:20:35   466s WATCH hall+398 s: (96,-20) spawner False timer none broken True | enemies<30m 0 | nearest hero 41 m || (138,22) spawner True timer none broken False | enemies<30m 5 | nearest hero 24 m || (88,96) spawner False timer none broken True | enemies<30m 0 | nearest hero 82 m || (138,61) spawner True timer none broken False | enemies<30m 0 | nearest hero 49 m
+22:20:37   468s fight (5 near) | hp rogue 705 mage 535
+22:20:38   469s fight (4 near) | hp rogue 645 mage 535
+22:20:39   471s walk to crystal | hp rogue 850 mage 535
+22:20:45   477s WATCH hall+408 s: (96,-20) spawner False timer none broken True | enemies<30m 0 | nearest hero 41 m || (138,22) spawner True timer none broken False | enemies<30m 4 | nearest hero 24 m || (88,96) spawner False timer none broken True | enemies<30m 0 | nearest hero 82 m || (138,61) spawner True timer none broken False | enemies<30m 1 | nearest hero 49 m
+22:20:51   482s CRYSTAL RESTORED ('BreakableCrystal', 87, 93) 200 s after it broke | heroes {'PlayerAvatar0': '(115,18)', 'PlayerAvatar1': '(114,16)'} | object id 37686
+22:20:51   483s CRYSTAL RESTORED ('BreakableCrystal', 95, 93) 180 s after it broke | heroes {'PlayerAvatar0': '(115,18)', 'PlayerAvatar1': '(114,16)'} | object id 37694
+22:20:52   483s fight (5 near) | hp rogue 770 mage 535
+22:20:53   484s portal (88,96) ACTIVE AGAIN
+22:20:55   486s fight (4 near) | hp rogue 635 mage 535
+22:20:56   488s WATCH hall+419 s: (96,-20) spawner False timer none broken True | enemies<30m 0 | nearest hero 41 m || (138,22) spawner True timer none broken False | enemies<30m 4 | nearest hero 22 m || (88,96) spawner True timer none broken False | enemies<30m 0 | nearest hero 84 m || (138,61) spawner True timer none broken False | enemies<30m 0 | nearest hero 49 m
+22:20:57   488s walk to crystal | hp rogue 605 mage 535
+22:20:58   490s fight (4 near) | hp rogue 825 mage 520
+22:21:01   492s walk to crystal | hp rogue 765 mage 740
+22:21:07   498s WATCH hall+430 s: (96,-20) spawner False timer none broken True | enemies<30m 0 | nearest hero 41 m || (138,22) spawner True timer none broken False | enemies<30m 4 | nearest hero 24 m || (88,96) spawner True timer none broken False | enemies<30m 0 | nearest hero 82 m || (138,61) spawner True timer none broken False | enemies<30m 2 | nearest hero 49 m
+22:21:09   500s fight (4 near) | hp rogue 760 mage 740
+22:21:11   503s walk to crystal | hp rogue 685 mage 740
+22:21:14   505s fight (4 near) | hp rogue 625 mage 740
+22:21:16   507s fight (6 near) | hp rogue 830 mage 740
+22:21:17   508s WATCH hall+440 s: (96,-20) spawner False timer none broken True | enemies<30m 0 | nearest hero 41 m || (138,22) spawner True timer none broken False | enemies<30m 5 | nearest hero 22 m || (88,96) spawner True timer none broken False | enemies<30m 0 | nearest hero 82 m || (138,61) spawner True timer none broken False | enemies<30m 0 | nearest hero 47 m
+22:21:18   509s fight (5 near) | hp rogue 725 mage 725
+22:21:19   511s fight (4 near) | hp rogue 665 mage 725
+22:21:23   514s fight (5 near) | hp rogue 810 mage 725
+22:21:24   515s walk to crystal | hp rogue 765 mage 725
+22:21:28   519s WATCH hall+450 s: (96,-20) spawner False timer none broken True | enemies<30m 0 | nearest hero 41 m || (138,22) spawner True timer none broken False | enemies<30m 5 | nearest hero 24 m || (88,96) spawner True timer none broken False | enemies<30m 0 | nearest hero 82 m || (138,61) spawner True timer none broken False | enemies<30m 2 | nearest hero 49 m
+22:21:39   530s WATCH hall+461 s: (96,-20) spawner False timer none broken True | enemies<30m 0 | nearest hero 41 m || (138,22) spawner True timer none broken False | enemies<30m 6 | nearest hero 24 m || (88,96) spawner True timer none broken False | enemies<30m 0 | nearest hero 82 m || (138,61) spawner True timer none broken False | enemies<30m 0 | nearest hero 49 m
+22:21:40   531s fight (6 near) | hp rogue 595 mage 725
+22:21:43   534s fight (5 near) | hp rogue 635 mage 725
+22:21:44   536s fight (6 near) | hp rogue 795 mage 725
+22:21:46   537s fight (5 near) | hp rogue 690 mage 725
+22:21:48   539s fight (4 near) | hp rogue 615 mage 725
+22:21:49   540s WATCH hall+472 s: (96,-20) spawner False timer none broken True | enemies<30m 0 | nearest hero 41 m || (138,22) spawner True timer none broken False | enemies<30m 5 | nearest hero 22 m || (88,96) spawner True timer none broken False | enemies<30m 0 | nearest hero 82 m || (138,61) spawner True timer none broken False | enemies<30m 2 | nearest hero 47 m
+22:21:49   541s walk to crystal | hp rogue 820 mage 725
+22:22:00   551s WATCH hall+483 s: (96,-20) spawner False timer none broken True | enemies<30m 0 | nearest hero 41 m || (138,22) spawner True timer none broken False | enemies<30m 7 | nearest hero 24 m || (88,96) spawner True timer none broken False | enemies<30m 0 | nearest hero 82 m || (138,61) spawner True timer none broken False | enemies<30m 0 | nearest hero 49 m
+22:22:01   552s fight (6 near) | hp rogue 800 mage 725
+22:22:02   554s fight (5 near) | hp rogue 710 mage 725
+22:22:04   555s fight (4 near) | hp rogue 650 mage 725
+22:22:07   558s fight (5 near) | hp rogue 810 mage 725
+22:22:09   560s fight (4 near) | hp rogue 735 mage 725
+22:22:10   561s WATCH hall+493 s: (96,-20) spawner False timer none broken True | enemies<30m 0 | nearest hero 41 m || (138,22) spawner True timer none broken False | enemies<30m 3 | nearest hero 23 m || (88,96) spawner True timer none broken False | enemies<30m 0 | nearest hero 81 m || (138,61) spawner True timer none broken False | enemies<30m 0 | nearest hero 47 m
+22:22:10   562s walk to crystal | hp rogue 660 mage 725
+22:22:21   572s WATCH hall+504 s: (96,-20) spawner False timer none broken True | enemies<30m 0 | nearest hero 41 m || (138,22) spawner True timer none broken False | enemies<30m 6 | nearest hero 24 m || (88,96) spawner True timer none broken False | enemies<30m 0 | nearest hero 82 m || (138,61) spawner True timer none broken False | enemies<30m 2 | nearest hero 49 m
+22:22:25   576s fight (5 near) | hp rogue 670 mage 725
+22:22:28   579s fight (4 near) | hp rogue 800 mage 725
+22:22:30   581s portal (96,-20) ACTIVE AGAIN
+22:22:30   581s CRYSTAL RESTORED ('BreakableCrystal', 97, -17) 180 s after it broke | heroes {'PlayerAvatar0': '(117,18)', 'PlayerAvatar1': '(114,16)'} | object id 37516
+22:22:30   582s CRYSTAL RESTORED ('BreakableCrystal', 89, -17) 186 s after it broke | heroes {'PlayerAvatar0': '(117,18)', 'PlayerAvatar1': '(114,16)'} | object id 37676
+22:22:31   582s WATCH hall+514 s: (96,-20) spawner True timer none broken False | enemies<30m 1 | nearest hero 41 m || (138,22) spawner True timer none broken False | enemies<30m 3 | nearest hero 22 m || (88,96) spawner True timer none broken False | enemies<30m 0 | nearest hero 83 m || (138,61) spawner True timer none broken False | enemies<30m 0 | nearest hero 48 m
+22:22:32   583s walk to crystal | hp rogue 680 mage 725
+22:22:41   592s WATCH hall+524 s: (96,-20) spawner True timer none broken False | enemies<30m 2 | nearest hero 41 m || (138,22) spawner True timer none broken False | enemies<30m 7 | nearest hero 24 m || (88,96) spawner True timer none broken False | enemies<30m 0 | nearest hero 82 m || (138,61) spawner True timer none broken False | enemies<30m 2 | nearest hero 49 m
+22:22:42   593s fight (5 near) | hp rogue 705 mage 695
+22:22:45   597s fight (6 near) | hp rogue 630 mage 605
+22:22:47   599s fight (9 near) | hp rogue 820 mage 530
+22:22:49   600s fight (8 near) | hp rogue 745 mage 455
+22:22:51   602s fight (7 near) | hp rogue 700 mage 660
+22:22:52   604s WATCH hall+535 s: (96,-20) spawner True timer none broken False | enemies<30m 0 | nearest hero 41 m || (138,22) spawner True timer none broken False | enemies<30m 8 | nearest hero 22 m || (88,96) spawner True timer none broken False | enemies<30m 0 | nearest hero 81 m || (138,61) spawner True timer none broken False | enemies<30m 0 | nearest hero 47 m
+22:22:53   605s fight (8 near) | hp rogue 580 mage 570
+22:22:55   606s fight (7 near) | hp rogue 755 mage 525
+22:22:57   608s fight (6 near) | hp rogue 710 mage 465
+22:22:59   610s fight (5 near) | hp rogue 665 mage 670
+22:23:03   615s WATCH hall+546 s: (96,-20) spawner True timer none broken False | enemies<30m 0 | nearest hero 41 m || (138,22) spawner True timer none broken False | enemies<30m 8 | nearest hero 21 m || (88,96) spawner True timer none broken False | enemies<30m 0 | nearest hero 83 m || (138,61) spawner True timer none broken False | enemies<30m 2 | nearest hero 47 m
+22:23:04   616s fight (6 near) | hp rogue 855 mage 475
+22:23:08   619s fight (7 near) | hp rogue 795 mage 590
+22:23:13   624s fight (6 near) | hp rogue 600 mage 675
+22:23:14   625s WATCH hall+557 s: (96,-20) spawner True timer none broken False | enemies<30m 0 | nearest hero 41 m || (138,22) spawner True timer none broken False | enemies<30m 7 | nearest hero 21 m || (88,96) spawner True timer none broken False | enemies<30m 0 | nearest hero 83 m || (138,61) spawner True timer none broken False | enemies<30m 0 | nearest hero 48 m
+22:23:15   626s fight (7 near) | hp rogue 540 mage 615
+22:23:17   628s fight (6 near) | hp rogue 730 mage 540
+22:23:19   630s fight (4 near) | hp rogue 700 mage 510
+22:23:21   633s walk to crystal | hp rogue 655 mage 700
+22:23:23   634s fight (4 near) | hp rogue 655 mage 670
+22:23:24   636s WATCH hall+567 s: (96,-20) spawner True timer none broken False | enemies<30m 1 | nearest hero 41 m || (138,22) spawner True timer none broken False | enemies<30m 7 | nearest hero 21 m || (88,96) spawner True timer none broken False | enemies<30m 0 | nearest hero 84 m || (138,61) spawner True timer none broken False | enemies<30m 1 | nearest hero 48 m
+22:23:25   636s fight (5 near) | hp rogue 625 mage 625
+22:23:28   640s fight (7 near) | hp rogue 860 mage 475
+22:23:34   645s fight (8 near) | hp rogue 725 mage 470
+22:23:35   647s WATCH hall+578 s: (96,-20) spawner True timer none broken False | enemies<30m 0 | nearest hero 38 m || (138,22) spawner True timer none broken False | enemies<30m 9 | nearest hero 24 m || (88,96) spawner True timer none broken False | enemies<30m 0 | nearest hero 84 m || (138,61) spawner True timer none broken False | enemies<30m 0 | nearest hero 50 m
+22:23:36   647s fight (7 near) | hp rogue 620 mage 660
+22:23:38   649s fight (8 near) | hp rogue 545 mage 570
+22:23:40   651s fight (7 near) | hp rogue 750 mage 510
+22:23:42   653s fight (6 near) | hp rogue 690 mage 450
+22:23:45   656s fight (5 near) | hp rogue 615 mage 595
+22:23:46   657s WATCH hall+589 s: (96,-20) spawner True timer none broken False | enemies<30m 1 | nearest hero 40 m || (138,22) spawner True timer none broken False | enemies<30m 7 | nearest hero 24 m || (88,96) spawner True timer none broken False | enemies<30m 0 | nearest hero 83 m || (138,61) spawner True timer none broken False | enemies<30m 2 | nearest hero 50 m
+22:23:49   660s fight (4 near) | hp rogue 820 mage 475
+22:23:52   663s fight (5 near) | hp rogue 790 mage 635
+22:23:54   665s fight (6 near) | hp rogue 760 mage 590
+22:23:55   667s fight (8 near) | hp rogue 715 mage 530
+22:23:57   668s WATCH hall+600 s: (96,-20) spawner True timer none broken False | enemies<30m 0 | nearest hero 37 m || (138,22) spawner True timer none broken False | enemies<30m 8 | nearest hero 25 m || (88,96) spawner True timer none broken False | enemies<30m 0 | nearest hero 84 m || (138,61) spawner True timer none broken False | enemies<30m 0 | nearest hero 50 m
+22:23:58   669s fight (6 near) | hp rogue 670 mage 440
+22:24:00   671s fight (7 near) | hp rogue 655 mage 600
+22:24:03   674s fight (6 near) | hp rogue 875 mage 360
+22:24:08   679s WATCH hall+611 s: (96,-20) spawner True timer none broken False | enemies<30m 2 | nearest hero 40 m || (138,22) spawner True timer none broken False | enemies<30m 8 | nearest hero 24 m || (88,96) spawner True timer none broken False | enemies<30m 0 | nearest hero 83 m || (138,61) spawner True timer none broken False | enemies<30m 2 | nearest hero 50 m
+22:24:16   687s fight (8 near) | hp rogue 650 mage 660
+22:24:17   689s fight (6 near) | hp rogue 560 mage 630
+22:24:19   690s WATCH hall+622 s: (96,-20) spawner True timer none broken False | enemies<30m 0 | nearest hero 40 m || (138,22) spawner True timer none broken False | enemies<30m 6 | nearest hero 24 m || (88,96) spawner True timer none broken False | enemies<30m 0 | nearest hero 84 m || (138,61) spawner True timer none broken False | enemies<30m 0 | nearest hero 50 m
+22:24:20   691s fight (5 near) | hp rogue 720 mage 600
+22:24:23   694s fight (4 near) | hp rogue 835 mage 600
+22:24:24   695s walk to crystal | hp rogue 790 mage 600
+22:24:29   700s WATCH hall+632 s: (96,-20) spawner True timer none broken False | enemies<30m 1 | nearest hero 40 m || (138,22) spawner True timer none broken False | enemies<30m 3 | nearest hero 24 m || (88,96) spawner True timer none broken False | enemies<30m 0 | nearest hero 82 m || (138,61) spawner True timer none broken False | enemies<30m 2 | nearest hero 49 m
+22:24:33   705s fight (5 near) | hp rogue 875 mage 525
+22:24:35   706s fight (6 near) | hp rogue 845 mage 495
+22:24:37   708s fight (7 near) | hp rogue 815 mage 685
+22:24:40   711s WATCH hall+643 s: (96,-20) spawner True timer none broken False | enemies<30m 0 | nearest hero 40 m || (138,22) spawner True timer none broken False | enemies<30m 10 | nearest hero 23 m || (88,96) spawner True timer none broken False | enemies<30m 0 | nearest hero 82 m || (138,61) spawner True timer none broken False | enemies<30m 0 | nearest hero 48 m
+22:24:41   712s fight (8 near) | hp rogue 650 mage 550
+22:24:45   716s fight (7 near) | hp rogue 735 mage 460
+22:24:47   718s fight (6 near) | hp rogue 645 mage 415
+22:24:50   721s fight (4 near) | hp rogue 540 mage 620
+22:24:51   722s WATCH hall+654 s: (96,-20) spawner True timer none broken False | enemies<30m 1 | nearest hero 40 m || (138,22) spawner True timer none broken False | enemies<30m 6 | nearest hero 22 m || (88,96) spawner True timer none broken False | enemies<30m 0 | nearest hero 81 m || (138,61) spawner True timer none broken False | enemies<30m 2 | nearest hero 46 m
+22:24:54   725s fight (5 near) | hp rogue 700 mage 545
+22:24:59   730s fight (6 near) | hp rogue 640 mage 645
+22:25:02   733s WATCH hall+665 s: (96,-20) spawner True timer none broken False | enemies<30m 0 | nearest hero 40 m || (138,22) spawner True timer none broken False | enemies<30m 9 | nearest hero 22 m || (88,96) spawner True timer none broken False | enemies<30m 0 | nearest hero 81 m || (138,61) spawner True timer none broken False | enemies<30m 0 | nearest hero 46 m
+22:25:03   734s fight (7 near) | hp rogue 755 mage 525
+22:25:05   736s fight (8 near) | hp rogue 680 mage 465
+22:25:06   738s fight (7 near) | hp rogue 620 mage 670
+22:25:08   739s fight (5 near) | hp rogue 560 mage 625
+22:25:11   743s fight (4 near) | hp rogue 720 mage 550
+22:25:13   744s WATCH hall+676 s: (96,-20) spawner True timer none broken False | enemies<30m 1 | nearest hero 40 m || (138,22) spawner True timer none broken False | enemies<30m 6 | nearest hero 20 m || (88,96) spawner True timer none broken False | enemies<30m 0 | nearest hero 82 m || (138,61) spawner True timer none broken False | enemies<30m 2 | nearest hero 46 m
+22:25:15   746s fight (5 near) | hp rogue 675 mage 680
+22:25:17   748s fight (4 near) | hp rogue 675 mage 635
+22:25:18   750s fight (5 near) | hp rogue 675 mage 590
+22:25:20   751s fight (6 near) | hp rogue 645 mage 500
+22:25:22   753s fight (7 near) | hp rogue 600 mage 690
+22:25:23   754s WATCH hall+686 s: (96,-20) spawner True timer none broken False | enemies<30m 0 | nearest hero 39 m || (138,22) spawner True timer none broken False | enemies<30m 9 | nearest hero 25 m || (88,96) spawner True timer none broken False | enemies<30m 0 | nearest hero 84 m || (138,61) spawner True timer none broken False | enemies<30m 0 | nearest hero 51 m
+22:25:24   755s fight (6 near) | hp rogue 510 mage 645
+22:25:26   757s fight (7 near) | hp rogue 685 mage 615
+22:25:28   759s fight (8 near) | hp rogue 610 mage 555
+22:25:30   761s fight (7 near) | hp rogue 800 mage 495
+22:25:31   763s fight (6 near) | hp rogue 725 mage 465
+22:25:33   764s fight (5 near) | hp rogue 680 mage 685
+22:25:34   766s WATCH hall+697 s: (96,-20) spawner True timer none broken False | enemies<30m 4 | nearest hero 39 m || (138,22) spawner True timer none broken False | enemies<30m 6 | nearest hero 26 m || (88,96) spawner True timer none broken False | enemies<30m 0 | nearest hero 84 m || (138,61) spawner True timer none broken False | enemies<30m 2 | nearest hero 52 m
+22:25:35   767s fight (4 near) | hp rogue 605 mage 655
+22:25:37   768s fight (6 near) | hp rogue 825 mage 640
+22:25:39   770s fight (5 near) | hp rogue 735 mage 625
+22:25:40   772s fight (6 near) | hp rogue 675 mage 595
+22:25:42   773s fight (7 near) | hp rogue 600 mage 565
+22:25:44   775s fight (8 near) | hp rogue 730 mage 550
+22:25:46   777s WATCH hall+708 s: (96,-20) spawner True timer none broken False | enemies<30m 0 | nearest hero 40 m || (138,22) spawner True timer none broken False | enemies<30m 9 | nearest hero 25 m || (88,96) spawner True timer none broken False | enemies<30m 0 | nearest hero 83 m || (138,61) spawner True timer none broken False | enemies<30m 0 | nearest hero 51 m
+22:25:48   779s fight (7 near) | hp rogue 665 mage 550
+22:25:50   781s fight (8 near) | hp rogue 530 mage 550
+22:25:52   783s fight (7 near) | hp rogue 660 mage 550
+22:25:53   785s fight (6 near) | hp rogue 570 mage 535
+22:25:56   788s WATCH hall+719 s: (96,-20) spawner True timer none broken False | enemies<30m 3 | nearest hero 39 m || (138,22) spawner True timer none broken False | enemies<30m 7 | nearest hero 26 m || (88,96) spawner True timer none broken False | enemies<30m 0 | nearest hero 83 m || (138,61) spawner True timer none broken False | enemies<30m 2 | nearest hero 51 m
+22:26:01   792s fight (5 near) | hp rogue 505 mage 710
+22:26:02   794s fight (6 near) | hp rogue 695 mage 680
+22:26:04   795s fight (8 near) | hp rogue 635 mage 635
+22:26:08   799s WATCH hall+731 s: (96,-20) spawner True timer none broken False | enemies<30m 0 | nearest hero 39 m || (138,22) spawner True timer none broken False | enemies<30m 9 | nearest hero 24 m || (88,96) spawner True timer none broken False | enemies<30m 0 | nearest hero 83 m || (138,61) spawner True timer none broken False | enemies<30m 0 | nearest hero 52 m
+22:26:11   802s fight (7 near) | hp rogue 790 mage 530
+22:26:13   804s fight (8 near) | hp rogue 685 mage 500
+22:26:14   806s fight (7 near) | hp rogue 595 mage 690
+22:26:16   807s fight (6 near) | hp rogue 520 mage 660
+22:26:18   809s fight (5 near) | hp rogue 725 mage 630
+22:26:19   810s WATCH hall+742 s: (96,-20) spawner True timer none broken False | enemies<30m 2 | nearest hero 39 m || (138,22) spawner True timer none broken False | enemies<30m 6 | nearest hero 22 m || (88,96) spawner True timer none broken False | enemies<30m 0 | nearest hero 83 m || (138,61) spawner True timer none broken False | enemies<30m 2 | nearest hero 50 m
+22:26:23   815s fight (6 near) | hp rogue 855 mage 480
+22:26:29   820s fight (7 near) | hp rogue 735 mage 550
+22:26:30   821s WATCH hall+753 s: (96,-20) spawner True timer none broken False | enemies<30m 0 | nearest hero 39 m || (138,22) spawner True timer none broken False | enemies<30m 8 | nearest hero 22 m || (88,96) spawner True timer none broken False | enemies<30m 0 | nearest hero 83 m || (138,61) spawner True timer none broken False | enemies<30m 0 | nearest hero 49 m
+22:26:38   829s fight (6 near) | hp rogue 640 mage 515
+22:26:39   831s fight (5 near) | hp rogue 860 mage 455
+22:26:41   832s WATCH hall+764 s: (96,-20) spawner True timer none broken False | enemies<30m 2 | nearest hero 39 m || (138,22) spawner True timer none broken False | enemies<30m 5 | nearest hero 20 m || (88,96) spawner True timer none broken False | enemies<30m 0 | nearest hero 83 m || (138,61) spawner True timer none broken False | enemies<30m 2 | nearest hero 48 m
+22:26:41   833s walk to crystal | hp rogue 845 mage 410
+22:26:44   835s fight (5 near) | hp rogue 815 mage 600
+22:26:47   839s fight (6 near) | hp rogue 770 mage 495
+22:26:49   840s fight (8 near) | hp rogue 695 mage 670
+22:26:52   844s WATCH hall+775 s: (96,-20) spawner True timer none broken False | enemies<30m 0 | nearest hero 39 m || (138,22) spawner True timer none broken False | enemies<30m 11 | nearest hero 24 m || (88,96) spawner True timer none broken False | enemies<30m 0 | nearest hero 83 m || (138,61) spawner True timer none broken False | enemies<30m 0 | nearest hero 50 m
+22:26:53   845s fight (9 near) | hp rogue 795 mage 490
+22:26:59   850s fight (7 near) | hp rogue 510 mage 515
+22:27:03   854s fight (6 near) | hp rogue 640 mage 410
+22:27:04   855s WATCH hall+787 s: (96,-20) spawner True timer none broken False | enemies<30m 1 | nearest hero 39 m || (138,22) spawner True timer none broken False | enemies<30m 7 | nearest hero 22 m || (88,96) spawner True timer none broken False | enemies<30m 0 | nearest hero 83 m || (138,61) spawner True timer none broken False | enemies<30m 2 | nearest hero 50 m
+22:27:05   856s fight (5 near) | hp rogue 610 mage 585
+22:27:06   858s fight (6 near) | hp rogue 565 mage 510
+22:27:08   859s fight (7 near) | hp rogue 800 mage 450
+22:27:10   861s fight (6 near) | hp rogue 770 mage 375
+22:27:12   863s fight (8 near) | hp rogue 725 mage 535
+22:27:13   865s fight (9 near) | hp rogue 665 mage 475
+22:27:15   866s WATCH hall+798 s: (96,-20) spawner True timer none broken False | enemies<30m 0 | nearest hero 39 m || (138,22) spawner True timer none broken False | enemies<30m 10 | nearest hero 22 m || (88,96) spawner True timer none broken False | enemies<30m 0 | nearest hero 83 m || (138,61) spawner True timer none broken False | enemies<30m 0 | nearest hero 47 m
+22:27:16   867s fight (8 near) | hp rogue 605 mage 575
+22:27:18   869s fight (9 near) | hp rogue 560 mage 515
+22:27:20   871s fight (8 near) | hp rogue 720 mage 425
+22:27:22   873s fight (7 near) | hp rogue 675 mage 335
+22:27:25   876s fight (6 near) | hp rogue 600 mage 465
+22:27:26   878s WATCH hall+809 s: (96,-20) spawner True timer none broken False | enemies<30m 1 | nearest hero 39 m || (138,22) spawner True timer none broken False | enemies<30m 7 | nearest hero 22 m || (88,96) spawner True timer none broken False | enemies<30m 0 | nearest hero 83 m || (138,61) spawner True timer none broken False | enemies<30m 2 | nearest hero 47 m
+22:27:27   879s fight (5 near) | hp rogue 570 mage 595
+22:27:29   880s fight (6 near) | hp rogue 555 mage 550
+22:27:34   885s fight (7 near) | hp rogue 730 mage 590
+22:27:36   887s fight (8 near) | hp rogue 715 mage 515
+22:27:37   889s WATCH hall+820 s: (96,-20) spawner True timer none broken False | enemies<30m 0 | nearest hero 39 m || (138,22) spawner True timer none broken False | enemies<30m 10 | nearest hero 21 m || (88,96) spawner True timer none broken False | enemies<30m 0 | nearest hero 83 m || (138,61) spawner True timer none broken False | enemies<30m 0 | nearest hero 47 m
+22:27:42   893s fight (7 near) | hp rogue 755 mage 540
+22:27:43   895s fight (5 near) | hp rogue 710 mage 510
+22:27:45   896s fight (4 near) | hp rogue 680 mage 730
+22:27:48   899s WATCH hall+831 s: (96,-20) spawner True timer none broken False | enemies<30m 2 | nearest hero 39 m || (138,22) spawner True timer none broken False | enemies<30m 5 | nearest hero 20 m || (88,96) spawner True timer none broken False | enemies<30m 0 | nearest hero 82 m || (138,61) spawner True timer none broken False | enemies<30m 2 | nearest hero 45 m
+22:27:48   900s walk to crystal | hp rogue 620 mage 655
+22:27:49   900s time limit 15 min
+22:27:49   900s GUARD 60 s: standing still, fighting only what comes close, watching portals
+22:28:50   961s guard over | hp rogue 810 mage 510
+22:28:50   961s RESULT time limit | 961 s | hp rogue 810 mage 510 | faints {'PlayerAvatar0': 0, 'PlayerAvatar1': 0} | revives 0 | heals 123 | crystals broken 6 | stuck [] | portals {'(43,-20)': False, '(96,-20)': False, '(138,22)': False, '(88,96)': False, '(138,61)': False} | explored 540/802 | boss (113.399994, 35.7)

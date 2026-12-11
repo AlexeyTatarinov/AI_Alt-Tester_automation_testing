@@ -1,0 +1,10 @@
+C1.0 control, Mage alone from her spot: holders {'PlayerAvatar0': 0, 'PlayerAvatar1': 34}
+C1.1 both pick up pot 34 at once: holders {'PlayerAvatar0': 0, 'PlayerAvatar1': 34}, errors ['sent within 196 ms']
+C1.1 copies agree                              SAME (21 values)
+      host: enemies 0 boss None breakables broken 0/18 heroes 2 | client: enemies 0 boss None breakables broken 0/18 heroes 2
+C1.2 both pick up pot 34 at once: holders {'PlayerAvatar0': 0, 'PlayerAvatar1': 34}, errors ['sent within 200 ms']
+C1.2 copies agree                              SAME (21 values)
+      host: enemies 0 boss None breakables broken 0/18 heroes 2 | client: enemies 0 boss None breakables broken 0/18 heroes 2
+C1.3 both pick up pot 34 at once: holders {'PlayerAvatar0': 0, 'PlayerAvatar1': 34}, errors ['sent within 199 ms']
+C1.3 copies agree                              SAME (21 values)
+      host: enemies 0 boss None breakables broken 0/18 heroes 2 | client: enemies 0 boss None breakables broken 0/18 heroes 2

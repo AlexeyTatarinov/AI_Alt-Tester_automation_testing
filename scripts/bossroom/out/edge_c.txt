@@ -1,0 +1,12 @@
+C1.1 both pick up pot 34 at once: holders {'PlayerAvatar0': 34, 'PlayerAvatar1': 0}, errors ['sent within 225 ms']
+C1.1 copies agree                              SAME (21 values)
+      host: enemies 0 boss None breakables broken 0/18 heroes 2 | client: enemies 0 boss None breakables broken 0/18 heroes 2
+C1.2 both pick up pot 34 at once: holders {'PlayerAvatar0': 34, 'PlayerAvatar1': 0}, errors ['sent within 178 ms']
+C1.2 copies agree                              SAME (21 values)
+      host: enemies 0 boss None breakables broken 0/18 heroes 2 | client: enemies 0 boss None breakables broken 0/18 heroes 2
+C1.3 both pick up pot 34 at once: holders {'PlayerAvatar0': 34, 'PlayerAvatar1': 0}, errors ['sent within 167 ms']
+C1.3 copies agree                              SAME (21 values)
+      host: enemies 0 boss None breakables broken 0/18 heroes 2 | client: enemies 0 boss None breakables broken 0/18 heroes 2
+C3 same crystal hit by both until broken       DIFFERENT (1)
+      host: enemies 9 boss None breakables broken 1/27 heroes 2 | client: enemies 9 boss None breakables broken 1/27 heroes 2
+      heroes (hp, life, held, 3 m cell): host ["(755, '0', 0, 14, -6)", "(925, '0', 0, 14, -6)"] | client ["(740, '0', 0, 14, -6)", "(910, '0', 0, 14, -6)"]

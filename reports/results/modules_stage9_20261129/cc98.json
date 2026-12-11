@@ -1,0 +1,683 @@
+{
+ "locations": {
+  "Field_Hill": [
+   {
+    "name": "PlantCritter",
+    "id": -1031496,
+    "config": "BasicHealth",
+    "InitialHealth": 0,
+    "health": 0,
+    "GetHit": false,
+    "IsDead": false,
+    "pos": [
+     -66.4,
+     10.34,
+     -320.97
+    ]
+   },
+   {
+    "name": "PlantCritter (1)",
+    "id": -1031664,
+    "config": "BasicHealth",
+    "InitialHealth": 0,
+    "health": 0,
+    "GetHit": false,
+    "IsDead": false,
+    "pos": [
+     -77.6,
+     11.42,
+     -301.61
+    ]
+   },
+   {
+    "name": "PlantCritter (2)",
+    "id": -1031832,
+    "config": "BasicHealth",
+    "InitialHealth": 0,
+    "health": 0,
+    "GetHit": false,
+    "IsDead": false,
+    "pos": [
+     -94.99,
+     10.49,
+     -311.73
+    ]
+   },
+   {
+    "name": "PlantCritter (3)",
+    "id": -1032000,
+    "config": "BasicHealth",
+    "InitialHealth": 0,
+    "health": 0,
+    "GetHit": false,
+    "IsDead": false,
+    "pos": [
+     -106.05,
+     12.4,
+     -287.85
+    ]
+   },
+   {
+    "name": "PlantCritter (4)",
+    "id": -1032168,
+    "config": "BasicHealth",
+    "InitialHealth": 0,
+    "health": 0,
+    "GetHit": false,
+    "IsDead": false,
+    "pos": [
+     -69.27,
+     9.35,
+     -332.29
+    ]
+   },
+   {
+    "name": "PlantCritter (5)",
+    "id": -1032336,
+    "config": "BasicHealth",
+    "InitialHealth": 0,
+    "health": 0,
+    "GetHit": false,
+    "IsDead": false,
+    "pos": [
+     -84.53,
+     9.13,
+     -329.12
+    ]
+   }
+  ],
+  "Mountain_Cave": [
+   {
+    "name": "Klipper",
+    "id": -1040168,
+    "config": "EliteHealth",
+    "InitialHealth": 0,
+    "health": 0,
+    "GetHit": false,
+    "IsDead": false,
+    "pos": [
+     92.5,
+     27.59,
+     104.35
+    ]
+   },
+   {
+    "name": "Klipper",
+    "id": -1040292,
+    "config": "EliteHealth",
+    "InitialHealth": 0,
+    "health": 0,
+    "GetHit": false,
+    "IsDead": false,
+    "pos": [
+     95.3,
+     32.36,
+     77.83
+    ]
+   },
+   {
+    "name": "Klipper",
+    "id": -1040416,
+    "config": "EliteHealth",
+    "InitialHealth": 0,
+    "health": 0,
+    "GetHit": false,
+    "IsDead": false,
+    "pos": [
+     103.11,
+     28.6,
+     75.83
+    ]
+   },
+   {
+    "name": "Klipper",
+    "id": -1040540,
+    "config": "EliteHealth",
+    "InitialHealth": 0,
+    "health": 0,
+    "GetHit": false,
+    "IsDead": false,
+    "pos": [
+     106.98,
+     21.98,
+     90.94
+    ]
+   },
+   {
+    "name": "Klipper",
+    "id": -1040664,
+    "config": "EliteHealth",
+    "InitialHealth": 0,
+    "health": 0,
+    "GetHit": false,
+    "IsDead": false,
+    "pos": [
+     90.79,
+     28.97,
+     92.34
+    ]
+   }
+  ],
+  "Field_Farms": [
+   {
+    "name": "Klipper_TerraRequest",
+    "id": -1047728,
+    "config": "EliteHealth",
+    "InitialHealth": 0,
+    "health": 0,
+    "GetHit": false,
+    "IsDead": false,
+    "pos": [
+     117.12,
+     -0.26,
+     -51.04
+    ]
+   }
+  ],
+  "Forest": []
+ },
+ "fights": [
+  {
+   "location": "Field_Hill",
+   "start": {
+    "name": "PlantCritter",
+    "id": -1031496,
+    "config": "BasicHealth",
+    "InitialHealth": 0,
+    "health": 0,
+    "GetHit": false,
+    "IsDead": false,
+    "pos": [
+     -66.4,
+     10.34,
+     -320.97
+    ]
+   },
+   "swings": [
+    {
+     "swing": 1,
+     "before": [
+      0,
+      false
+     ],
+     "reads_hp_gethit_isdead": [
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ]
+     ],
+     "counted": false,
+     "counted_total": 0,
+     "dist": 1.25,
+     "player_hp": 40
+    },
+    {
+     "swing": 2,
+     "before": [
+      0,
+      false
+     ],
+     "reads_hp_gethit_isdead": [
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ]
+     ],
+     "counted": false,
+     "counted_total": 0,
+     "dist": 1.24,
+     "player_hp": 30
+    },
+    {
+     "swing": 3,
+     "before": [
+      0,
+      false
+     ],
+     "reads_hp_gethit_isdead": [
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ]
+     ],
+     "counted": false,
+     "counted_total": 0,
+     "dist": 1.21,
+     "player_hp": 10
+    },
+    {
+     "swing": 4,
+     "before": [
+      0,
+      false
+     ],
+     "reads_hp_gethit_isdead": [
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ]
+     ],
+     "counted": false,
+     "counted_total": 0,
+     "dist": 1.21,
+     "player_hp": 50
+    },
+    {
+     "swing": 5,
+     "before": [
+      0,
+      false
+     ],
+     "reads_hp_gethit_isdead": [
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ]
+     ],
+     "counted": false,
+     "counted_total": 0,
+     "dist": 1.07,
+     "player_hp": 40
+    },
+    {
+     "swing": 6,
+     "before": [
+      0,
+      false
+     ],
+     "reads_hp_gethit_isdead": [
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ]
+     ],
+     "counted": false,
+     "counted_total": 0,
+     "dist": 1.07,
+     "player_hp": 30
+    },
+    {
+     "swing": 7,
+     "before": [
+      0,
+      false
+     ],
+     "reads_hp_gethit_isdead": [
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ]
+     ],
+     "counted": false,
+     "counted_total": 0,
+     "dist": 1.02,
+     "player_hp": 10
+    },
+    {
+     "swing": 8,
+     "before": [
+      0,
+      false
+     ],
+     "reads_hp_gethit_isdead": [
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ]
+     ],
+     "counted": false,
+     "counted_total": 0,
+     "dist": 1.02,
+     "player_hp": 50
+    },
+    {
+     "swing": 9,
+     "before": [
+      0,
+      false
+     ],
+     "reads_hp_gethit_isdead": [
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ]
+     ],
+     "counted": false,
+     "counted_total": 0,
+     "dist": 1.07,
+     "player_hp": 40
+    },
+    {
+     "swing": 10,
+     "before": [
+      0,
+      false
+     ],
+     "reads_hp_gethit_isdead": [
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ]
+     ],
+     "counted": false,
+     "counted_total": 0,
+     "dist": 1.07,
+     "player_hp": 30
+    },
+    {
+     "swing": 11,
+     "before": [
+      0,
+      false
+     ],
+     "reads_hp_gethit_isdead": [
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ]
+     ],
+     "counted": false,
+     "counted_total": 0,
+     "dist": 1.03,
+     "player_hp": 10
+    },
+    {
+     "swing": 12,
+     "before": [
+      0,
+      false
+     ],
+     "reads_hp_gethit_isdead": [
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ]
+     ],
+     "counted": false,
+     "counted_total": 0,
+     "dist": 1.03,
+     "player_hp": 50
+    },
+    {
+     "swing": 13,
+     "before": [
+      0,
+      false
+     ],
+     "reads_hp_gethit_isdead": [
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ]
+     ],
+     "counted": false,
+     "counted_total": 0,
+     "dist": 1.04,
+     "player_hp": 40
+    },
+    {
+     "swing": 14,
+     "before": [
+      0,
+      false
+     ],
+     "reads_hp_gethit_isdead": [
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       false,
+       false
+      ],
+      [
+       0,
+       true,
+       true
+      ],
+      [
+       0,
+       false,
+       true
+      ]
+     ],
+     "counted": true,
+     "counted_total": 1,
+     "dist": 1.0,
+     "player_hp": 20
+    }
+   ],
+   "counted": 1,
+   "died": true,
+   "still_present": false
+  }
+ ],
+ "note": [
+  "мало здоровья игрока, бой пропущен: PlantCritter",
+  "мало здоровья игрока, бой пропущен: PlantCritter",
+  "мало здоровья игрока, бой пропущен: PlantCritter",
+  "мало здоровья игрока, бой пропущен: PlantCritter",
+  "мало здоровья игрока, бой пропущен: PlantCritter",
+  "мало здоровья игрока, бой пропущен: Klipper",
+  "мало здоровья игрока, бой пропущен: Klipper",
+  "мало здоровья игрока, бой пропущен: Klipper",
+  "мало здоровья игрока, бой пропущен: Klipper",
+  "мало здоровья игрока, бой пропущен: Klipper",
+  "мало здоровья игрока, бой пропущен: Klipper_TerraRequest"
+ ],
+ "exc": {
+  "by_type": {},
+  "total": 0,
+  "first_stacks": {}
+ }
+}

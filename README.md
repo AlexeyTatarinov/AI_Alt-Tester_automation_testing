@@ -47,6 +47,17 @@ Automated testing of a real Unity game (**Chop Chop**, Unity Open Project #1) dr
 - About 8 hours were lost in one run to editor pauses before the cause was found.
 - The same dialogue was re-tested in 7 of 8 runs because results were not kept in one place. This led to the ledger with "do not repeat until" conditions, a clean-Play precondition and a scripted Stop/Play restart.
 
+## Part 2: Boss Room (Unity co-op, Netcode) - work in progress
+
+Two game copies (host + client) on one PC, driven by one AltTester script (`scripts/bossroom/`).
+
+- Rule-based bots (Rogue + Mage healer) reach the boss and kill it with no cheats: 4 of 4 wins.
+- State catalogue read from the code instead of by playing: `docs/bossroom_object_states.md`.
+- Co-op edge-case suite (`edge*.py`, parity watcher `walk2.py boss parity`): client leaves/returns, late join, leaving with a pot or while reviving or charging, simultaneous actions, connection edges (cancel, duplicate player ID, role swap), door closing on a hero, "Play Again" x4. Host and client copies agreed in every check; no game bug found. Checks were borrowed from open-source co-op test suites. Dev cheats are used for setup only; checks read state.
+- Found along the way: hall portals reset about 180 s after the hall loads (a crystal broken before that comes back); the "Broken" event fires on every hit on a crystal.
+
+Written by an AI agent working with a human owner.
+
 ## Requirements to run (not included)
 
 Unity 6000.3 with the Chop Chop project, AltTester Desktop 2.4.x with the Unity SDK, Python 3.14 with the `AltTester-Driver` package (2.4.1), Windows 11. Paths in the scripts were shortened to `Test_Ai\...` for publication and there is no save backup here; set your own paths before running.

@@ -1,0 +1,633 @@
+{
+ "t": "2026-11-27 00:15:36",
+ "tests": [
+  {
+   "name": "get_all_loaded_scenes",
+   "ok": true,
+   "s": 0.04,
+   "value": "[\"PersistentManagers\", \"Gameplay\", \"Beach\"]"
+  },
+  {
+   "name": "get_all_elements(enabled=False)",
+   "ok": true,
+   "s": 0.37,
+   "value": "[\"{\\\"name\\\": \\\"Canvas\\\", \\\"id\\\": 310610, \\\"x\\\": 490, \\\"y\\\": 189, \\\"z\\\": 0, \\\"mobileY\\\": 190, \\\"type\\\": \\\"\\\", \\\"enabled\\\": true, \\\"worldX\\\": 490.2, \\\"worldY\\\": 189.3, \\\"worldZ\\\": 0.0, \\\"transformParentId\\\": 0, \\\"transformId\\\": 310616, \\\"idCamera\\\": -1747388}\", \"{\\\"name\\\": \\\"SceneLoader\\\", \\\"id\\\": 310…(812407)"
+  },
+  {
+   "name": "root Canvas Transform gameObject.scene.name",
+   "ok": true,
+   "s": 0.02,
+   "value": "PersistentManagers"
+  },
+  {
+   "name": "root SceneLoader Transform gameObject.scene.name",
+   "ok": true,
+   "s": 0.05,
+   "value": "PersistentManagers"
+  },
+  {
+   "name": "root AudioManager Transform gameObject.scene.name",
+   "ok": true,
+   "s": 0.05,
+   "value": "PersistentManagers"
+  },
+  {
+   "name": "root Transform gameObject.scene (depth 2)",
+   "ok": true,
+   "s": 0.06,
+   "value": "{\"handle\": {}, \"path\": \"Assets/Scenes/Managers/PersistentManagers.unity\", \"name\": \"PersistentManagers\", \"isLoaded\": true, \"buildIndex\": -1, \"isDirty\": false, \"rootCount\": 7, \"isSubScene\": false}"
+  },
+  {
+   "name": "find COMPONENT MeshRenderer enabled=False",
+   "ok": true,
+   "s": 0.22,
+   "value": "1139"
+  },
+  {
+   "name": "find COMPONENT MeshRenderer enabled=True",
+   "ok": true,
+   "s": 0.21,
+   "value": "[\"{\\\"name\\\": \\\"Boat\\\", \\\"id\\\": 310886, \\\"x\\\": 714, \\\"y\\\": 73, \\\"z\\\": 13, \\\"mobileY\\\": 306, \\\"type\\\": \\\"\\\", \\\"enabled\\\": true, \\\"worldX\\\": -203.205, \\\"worldY\\\": -9.686, \\\"worldZ\\\": -377.534, \\\"transformParentId\\\": 0, \\\"transformId\\\": -1755888, \\\"idCamera\\\": -1747388}\", \"{\\\"name\\\": \\\"Tree_Fallen\\\", \\\"…(322596)"
+  },
+  {
+   "name": "find COMPONENT SkinnedMeshRenderer enabled=False",
+   "ok": true,
+   "s": 0.05,
+   "value": "11"
+  },
+  {
+   "name": "find COMPONENT SkinnedMeshRenderer enabled=True",
+   "ok": true,
+   "s": 0.04,
+   "value": "[\"{\\\"name\\\": \\\"bard_hare_LOW\\\", \\\"id\\\": -1759482, \\\"x\\\": 697, \\\"y\\\": 206, \\\"z\\\": -62, \\\"mobileY\\\": 173, \\\"type\\\": \\\"\\\", \\\"enabled\\\": true, \\\"worldX\\\": -138.809, \\\"worldY\\\": -3.85, \\\"worldZ\\\": -326.214, \\\"transformParentId\\\": -1759466, \\\"transformId\\\": -1759484, \\\"idCamera\\\": -1747388}\", \"{\\\"name\\\": …(877)"
+  },
+  {
+   "name": "find COMPONENT MeshFilter enabled=False",
+   "ok": true,
+   "s": 0.17,
+   "value": "1139"
+  },
+  {
+   "name": "find COMPONENT MeshFilter enabled=True",
+   "ok": true,
+   "s": 0.14,
+   "value": "[\"{\\\"name\\\": \\\"Boat\\\", \\\"id\\\": 310886, \\\"x\\\": 714, \\\"y\\\": 73, \\\"z\\\": 13, \\\"mobileY\\\": 306, \\\"type\\\": \\\"\\\", \\\"enabled\\\": true, \\\"worldX\\\": -203.205, \\\"worldY\\\": -9.686, \\\"worldZ\\\": -377.534, \\\"transformParentId\\\": 0, \\\"transformId\\\": -1755888, \\\"idCamera\\\": -1747388}\", \"{\\\"name\\\": \\\"Tree_Fallen\\\", \\\"…(322614)"
+  },
+  {
+   "name": "find COMPONENT BoxCollider enabled=False",
+   "ok": true,
+   "s": 0.08,
+   "value": "419"
+  },
+  {
+   "name": "find COMPONENT BoxCollider enabled=True",
+   "ok": true,
+   "s": 0.08,
+   "value": "[\"{\\\"name\\\": \\\"LocationExit\\\", \\\"id\\\": -1746966, \\\"x\\\": 1245, \\\"y\\\": 193, \\\"z\\\": -67, \\\"mobileY\\\": 186, \\\"type\\\": \\\"\\\", \\\"enabled\\\": true, \\\"worldX\\\": -62.83, \\\"worldY\\\": -4.80791569, \\\"worldZ\\\": -358.87, \\\"transformParentId\\\": 0, \\\"transformId\\\": -1746968, \\\"idCamera\\\": -1747388}\", \"{\\\"name\\\": \\\"Ba…(124858)"
+  },
+  {
+   "name": "find COMPONENT SphereCollider enabled=False",
+   "ok": true,
+   "s": 0.05,
+   "value": "36"
+  },
+  {
+   "name": "find COMPONENT SphereCollider enabled=True",
+   "ok": true,
+   "s": 0.04,
+   "value": "[\"{\\\"name\\\": \\\"Leaves\\\", \\\"id\\\": -1757348, \\\"x\\\": 1088, \\\"y\\\": 132, \\\"z\\\": -70, \\\"mobileY\\\": 247, \\\"type\\\": \\\"\\\", \\\"enabled\\\": true, \\\"worldX\\\": -78.84876, \\\"worldY\\\": 7.30400562, \\\"worldZ\\\": -348.097351, \\\"transformParentId\\\": -1757340, \\\"transformId\\\": -1757350, \\\"idCamera\\\": -1747388}\", \"{\\\"name\\…(10409)"
+  },
+  {
+   "name": "find COMPONENT CapsuleCollider enabled=False",
+   "ok": true,
+   "s": 0.06,
+   "value": "121"
+  },
+  {
+   "name": "find COMPONENT CapsuleCollider enabled=True",
+   "ok": true,
+   "s": 0.04,
+   "value": "[\"{\\\"name\\\": \\\"Tree_Fallen\\\", \\\"id\\\": -1759280, \\\"x\\\": 696, \\\"y\\\": 208, \\\"z\\\": -62, \\\"mobileY\\\": 171, \\\"type\\\": \\\"\\\", \\\"enabled\\\": true, \\\"worldX\\\": -138.855, \\\"worldY\\\": -4.211, \\\"worldZ\\\": -326.094, \\\"transformParentId\\\": 0, \\\"transformId\\\": -1759282, \\\"idCamera\\\": -1747388}\", \"{\\\"name\\\": \\\"PigChe…(34180)"
+  },
+  {
+   "name": "find COMPONENT MeshCollider enabled=False",
+   "ok": true,
+   "s": 0.07,
+   "value": "262"
+  },
+  {
+   "name": "find COMPONENT MeshCollider enabled=True",
+   "ok": true,
+   "s": 0.06,
+   "value": "[\"{\\\"name\\\": \\\"Beach_Landmass\\\", \\\"id\\\": -1755368, \\\"x\\\": 2018, \\\"y\\\": 527, \\\"z\\\": -16, \\\"mobileY\\\": -148, \\\"type\\\": \\\"\\\", \\\"enabled\\\": true, \\\"worldX\\\": -135.1, \\\"worldY\\\": -30.0, \\\"worldZ\\\": -378.1, \\\"transformParentId\\\": 310816, \\\"transformId\\\": 312114, \\\"idCamera\\\": -1747388}\", \"{\\\"name\\\": \\\"Hil…(73680)"
+  },
+  {
+   "name": "find COMPONENT CharacterController enabled=False",
+   "ok": true,
+   "s": 0.05,
+   "value": "4"
+  },
+  {
+   "name": "find COMPONENT CharacterController enabled=True",
+   "ok": true,
+   "s": 0.04,
+   "value": "[\"{\\\"name\\\": \\\"PigChef(Clone)\\\", \\\"id\\\": -1760138, \\\"x\\\": 488, \\\"y\\\": 52, \\\"z\\\": 9, \\\"mobileY\\\": 327, \\\"type\\\": \\\"\\\", \\\"enabled\\\": true, \\\"worldX\\\": -195.576721, \\\"worldY\\\": -9.495012, \\\"worldZ\\\": -376.8967, \\\"transformParentId\\\": 0, \\\"transformId\\\": -1760140, \\\"idCamera\\\": -1747388}\"]"
+  },
+  {
+   "name": "find COMPONENT TerrainCollider enabled=False",
+   "ok": true,
+   "s": 0.05,
+   "value": "0"
+  },
+  {
+   "name": "find COMPONENT TerrainCollider enabled=True",
+   "ok": true,
+   "s": 0.05,
+   "value": "[]"
+  },
+  {
+   "name": "find COMPONENT UnityEngine.TerrainCollider (full name) enabled=False",
+   "ok": true,
+   "s": 0.05,
+   "value": "0"
+  },
+  {
+   "name": "find COMPONENT UnityEngine.TerrainCollider (full name) enabled=True",
+   "ok": true,
+   "s": 0.04,
+   "value": "[]"
+  },
+  {
+   "name": "find COMPONENT Terrain enabled=False",
+   "ok": true,
+   "s": 0.06,
+   "value": "0"
+  },
+  {
+   "name": "find COMPONENT Terrain enabled=True",
+   "ok": true,
+   "s": 0.04,
+   "value": "[]"
+  },
+  {
+   "name": "find COMPONENT UnityEngine.Terrain (full name) enabled=False",
+   "ok": true,
+   "s": 0.06,
+   "value": "0"
+  },
+  {
+   "name": "find COMPONENT UnityEngine.Terrain (full name) enabled=True",
+   "ok": true,
+   "s": 0.04,
+   "value": "[]"
+  },
+  {
+   "name": "find COMPONENT Rigidbody enabled=False",
+   "ok": true,
+   "s": 0.07,
+   "value": "8"
+  },
+  {
+   "name": "find COMPONENT Rigidbody enabled=True",
+   "ok": true,
+   "s": 0.04,
+   "value": "[\"{\\\"name\\\": \\\"InteractionDetector\\\", \\\"id\\\": -1760858, \\\"x\\\": 470, \\\"y\\\": 33, \\\"z\\\": 8, \\\"mobileY\\\": 346, \\\"type\\\": \\\"\\\", \\\"enabled\\\": true, \\\"worldX\\\": -194.992, \\\"worldY\\\": -8.852013, \\\"worldZ\\\": -376.397217, \\\"transformParentId\\\": -1760140, \\\"transformId\\\": -1760860, \\\"idCamera\\\": -1747388}\"]"
+  },
+  {
+   "name": "find COMPONENT Light enabled=False",
+   "ok": true,
+   "s": 0.05,
+   "value": "8"
+  },
+  {
+   "name": "find COMPONENT Light enabled=True",
+   "ok": true,
+   "s": 0.04,
+   "value": "[\"{\\\"name\\\": \\\"Sun_DirectionalLight\\\", \\\"id\\\": -1754638, \\\"x\\\": 497, \\\"y\\\": 159, \\\"z\\\": -418, \\\"mobileY\\\": 220, \\\"type\\\": \\\"\\\", \\\"enabled\\\": true, \\\"worldX\\\": 0.0, \\\"worldY\\\": 50.0, \\\"worldZ\\\": 0.0, \\\"transformParentId\\\": 0, \\\"transformId\\\": -1754640, \\\"idCamera\\\": -1747388}\", \"{\\\"name\\\": \\\"FireLigh…(855)"
+  },
+  {
+   "name": "find COMPONENT ReflectionProbe enabled=False",
+   "ok": true,
+   "s": 0.06,
+   "value": "0"
+  },
+  {
+   "name": "find COMPONENT ReflectionProbe enabled=True",
+   "ok": true,
+   "s": 0.06,
+   "value": "[]"
+  },
+  {
+   "name": "find COMPONENT UnityEngine.ReflectionProbe (full name) enabled=False",
+   "ok": true,
+   "s": 0.1,
+   "value": "0"
+  },
+  {
+   "name": "find COMPONENT UnityEngine.ReflectionProbe (full name) enabled=True",
+   "ok": true,
+   "s": 0.04,
+   "value": "[]"
+  },
+  {
+   "name": "find COMPONENT ParticleSystem enabled=False",
+   "ok": true,
+   "s": 0.07,
+   "value": "42"
+  },
+  {
+   "name": "find COMPONENT ParticleSystem enabled=True",
+   "ok": true,
+   "s": 0.03,
+   "value": "[\"{\\\"name\\\": \\\"Fire\\\", \\\"id\\\": -1759948, \\\"x\\\": 657, \\\"y\\\": 211, \\\"z\\\": -61, \\\"mobileY\\\": 168, \\\"type\\\": \\\"\\\", \\\"enabled\\\": true, \\\"worldX\\\": -144.256973, \\\"worldY\\\": -4.246, \\\"worldZ\\\": -324.1696, \\\"transformParentId\\\": -1759910, \\\"transformId\\\": -1759950, \\\"idCamera\\\": -1747388}\", \"{\\\"name\\\": \\\"Co…(2896)"
+  },
+  {
+   "name": "find COMPONENT Animator enabled=False",
+   "ok": true,
+   "s": 0.07,
+   "value": "18"
+  },
+  {
+   "name": "find COMPONENT Animator enabled=True",
+   "ok": true,
+   "s": 0.04,
+   "value": "[\"{\\\"name\\\": \\\"Boat\\\", \\\"id\\\": 310886, \\\"x\\\": 715, \\\"y\\\": 76, \\\"z\\\": 13, \\\"mobileY\\\": 303, \\\"type\\\": \\\"\\\", \\\"enabled\\\": true, \\\"worldX\\\": -203.205, \\\"worldY\\\": -9.686, \\\"worldZ\\\": -377.534, \\\"transformParentId\\\": 0, \\\"transformId\\\": -1755888, \\\"idCamera\\\": -1747388}\", \"{\\\"name\\\": \\\"PigChef(Clone)\\\",…(2036)"
+  },
+  {
+   "name": "find COMPONENT LODGroup enabled=False",
+   "ok": true,
+   "s": 0.05,
+   "value": "0"
+  },
+  {
+   "name": "find COMPONENT LODGroup enabled=True",
+   "ok": true,
+   "s": 0.05,
+   "value": "[]"
+  },
+  {
+   "name": "find COMPONENT UnityEngine.LODGroup (full name) enabled=False",
+   "ok": true,
+   "s": 0.05,
+   "value": "0"
+  },
+  {
+   "name": "find COMPONENT UnityEngine.LODGroup (full name) enabled=True",
+   "ok": true,
+   "s": 0.05,
+   "value": "[]"
+  },
+  {
+   "name": "find COMPONENT Camera enabled=False",
+   "ok": true,
+   "s": 0.06,
+   "value": "2"
+  },
+  {
+   "name": "find COMPONENT Camera enabled=True",
+   "ok": true,
+   "s": 0.03,
+   "value": "[\"{\\\"name\\\": \\\"Main Camera\\\", \\\"id\\\": -1747388, \\\"x\\\": 0, \\\"y\\\": 0, \\\"z\\\": 0, \\\"mobileY\\\": 379, \\\"type\\\": \\\"\\\", \\\"enabled\\\": true, \\\"worldX\\\": -191.569427, \\\"worldY\\\": -5.49501228, \\\"worldZ\\\": -368.838074, \\\"transformParentId\\\": -1747386, \\\"transformId\\\": -1747390, \\\"idCamera\\\": -1747388}\"]"
+  },
+  {
+   "name": "find COMPONENT AudioSource enabled=False",
+   "ok": true,
+   "s": 0.07,
+   "value": "10"
+  },
+  {
+   "name": "find COMPONENT AudioSource enabled=True",
+   "ok": true,
+   "s": 0.04,
+   "value": "[\"{\\\"name\\\": \\\"SoundEmitter(Clone)\\\", \\\"id\\\": -1742118, \\\"x\\\": 657, \\\"y\\\": 213, \\\"z\\\": -61, \\\"mobileY\\\": 166, \\\"type\\\": \\\"\\\", \\\"enabled\\\": true, \\\"worldX\\\": -144.25, \\\"worldY\\\": -4.39, \\\"worldZ\\\": -324.21, \\\"transformParentId\\\": -1742076, \\\"transformId\\\": -1742120, \\\"idCamera\\\": -1747388}\", \"{\\\"name…(864)"
+  },
+  {
+   "name": "MR bounds (depth 2) -> as_bounds",
+   "ok": true,
+   "s": 0.04,
+   "value": "{\"c\": [-203.513, -8.864, -377.176], \"e\": [2.312, 1.568, 2.971]}"
+  },
+  {
+   "name": "MR bounds raw (depth 2)",
+   "ok": true,
+   "s": 0.04,
+   "value": "{\"center\": {\"x\": -203.512512, \"y\": -8.863773, \"z\": -377.176453, \"normalized\": {}, \"magnitude\": 428.67, \"sqrMagnitude\": 183757.984}, \"size\": {\"x\": 4.62471, \"y\": 3.13622, \"z\": 5.94152832, \"normalized\": {}, \"magnitude\": 8.156322, \"sqrMagnitude\": 66.52558}, \"extents\": {\"x\": 2.312355, \"y\": 1.56811, \"z\": …(643)"
+  },
+  {
+   "name": "MR bounds.center",
+   "ok": true,
+   "s": 0.05,
+   "value": "[-203.513, -8.864, -377.176]"
+  },
+  {
+   "name": "MR bounds.extents",
+   "ok": true,
+   "s": 0.05,
+   "value": "[2.312, 1.568, 2.971]"
+  },
+  {
+   "name": "MR sharedMaterials.Length",
+   "ok": true,
+   "s": 0.05,
+   "value": "1"
+  },
+  {
+   "name": "MR sharedMaterials (depth 1) len",
+   "ok": true,
+   "s": 0.07,
+   "value": "1"
+  },
+  {
+   "name": "MR shadowCastingMode",
+   "ok": true,
+   "s": 0.03,
+   "value": "1"
+  },
+  {
+   "name": "MR isPartOfStaticBatch",
+   "ok": true,
+   "s": 0.05,
+   "value": "true"
+  },
+  {
+   "name": "MR enabled",
+   "ok": true,
+   "s": 0.05,
+   "value": "true"
+  },
+  {
+   "name": "MF sharedMesh.name",
+   "ok": true,
+   "s": 0.05,
+   "value": "Combined Mesh (root: scene) 3"
+  },
+  {
+   "name": "MF sharedMesh.vertexCount",
+   "ok": true,
+   "s": 0.05,
+   "value": "1490"
+  },
+  {
+   "name": "MF sharedMesh.subMeshCount",
+   "ok": true,
+   "s": 0.04,
+   "value": "3"
+  },
+  {
+   "name": "MF sharedMesh.isReadable",
+   "ok": true,
+   "s": 0.06,
+   "value": "false"
+  },
+  {
+   "name": "MR(static) staticBatchIndex",
+   "ok": true,
+   "s": 0.05,
+   "value": "-1760128"
+  },
+  {
+   "name": "MR(static) subMeshStartIndex",
+   "ok": true,
+   "s": 0.05,
+   "value": "2"
+  },
+  {
+   "name": "MR(static) staticBatchInfo",
+   "ok": false,
+   "s": 0.06,
+   "value": "PropertyNotFoundException: Property staticBatchInfo not found"
+  },
+  {
+   "name": "MF(static) sharedMesh.name",
+   "ok": true,
+   "s": 0.04,
+   "value": "Combined Mesh (root: scene) 3"
+  },
+  {
+   "name": "MF(static) sharedMesh.vertexCount",
+   "ok": true,
+   "s": 0.05,
+   "value": "1490"
+  },
+  {
+   "name": "MF(static) sharedMesh.subMeshCount",
+   "ok": true,
+   "s": 0.05,
+   "value": "3"
+  },
+  {
+   "name": "MeshCollider того же объекта sharedMesh.name",
+   "ok": false,
+   "s": 0.05,
+   "value": "ComponentNotFoundException: Component MeshCollider not found"
+  },
+  {
+   "name": "MeshCollider того же объекта sharedMesh.vertexCount",
+   "ok": false,
+   "s": 0.05,
+   "value": "ComponentNotFoundException: Component MeshCollider not found"
+  },
+  {
+   "name": "SMR bounds",
+   "ok": true,
+   "s": 0.06,
+   "value": "{\"center\": {\"x\": -138.974716, \"y\": -3.12022114, \"z\": -326.201874, \"normalized\": {}, \"magnitude\": 354.586182, \"sqrMagnitude\": 125731.367}, \"size\": {\"x\": 1.62480068, \"y\": 2.24023819, \"z\": 1.4788363, \"normalized\": {}, \"magnitude\": 3.13777018, \"sqrMagnitude\": 9.845601}, \"extents\": {\"x\": 0.812400341, \"y\"…(664)"
+  },
+  {
+   "name": "SMR sharedMesh.name",
+   "ok": true,
+   "s": 0.04,
+   "value": "bard_hare_LOW"
+  },
+  {
+   "name": "SMR sharedMesh.vertexCount",
+   "ok": true,
+   "s": 0.05,
+   "value": "3101"
+  },
+  {
+   "name": "SMR sharedMaterials.Length",
+   "ok": true,
+   "s": 0.05,
+   "value": "1"
+  },
+  {
+   "name": "SMR shadowCastingMode",
+   "ok": true,
+   "s": 0.05,
+   "value": "1"
+  },
+  {
+   "name": "SMR enabled",
+   "ok": true,
+   "s": 0.05,
+   "value": "true"
+  },
+  {
+   "name": "Light type",
+   "ok": true,
+   "s": 0.05,
+   "value": "1"
+  },
+  {
+   "name": "Light shadows",
+   "ok": true,
+   "s": 0.05,
+   "value": "2"
+  },
+  {
+   "name": "Light intensity",
+   "ok": true,
+   "s": 0.05,
+   "value": "1.0"
+  },
+  {
+   "name": "Light range",
+   "ok": true,
+   "s": 0.05,
+   "value": "10.0"
+  },
+  {
+   "name": "Light enabled",
+   "ok": true,
+   "s": 0.05,
+   "value": "true"
+  },
+  {
+   "name": "ParticleSystem isPlaying",
+   "ok": true,
+   "s": 0.05,
+   "value": "true"
+  },
+  {
+   "name": "ParticleSystem main.maxParticles",
+   "ok": true,
+   "s": 0.05,
+   "value": "1000"
+  },
+  {
+   "name": "Animator enabled",
+   "ok": true,
+   "s": 0.05,
+   "value": "true"
+  },
+  {
+   "name": "Animator cullingMode",
+   "ok": true,
+   "s": 0.05,
+   "value": "0"
+  },
+  {
+   "name": "MeshCollider sharedMesh.name",
+   "ok": true,
+   "s": 0.05,
+   "value": "pb_Mesh-229348"
+  },
+  {
+   "name": "MeshCollider sharedMesh.vertexCount",
+   "ok": true,
+   "s": 0.05,
+   "value": "6496"
+  },
+  {
+   "name": "MeshCollider convex",
+   "ok": true,
+   "s": 0.05,
+   "value": "false"
+  },
+  {
+   "name": "MeshCollider enabled",
+   "ok": true,
+   "s": 0.05,
+   "value": "true"
+  },
+  {
+   "name": "player position (ppos)",
+   "ok": true,
+   "s": 0.1,
+   "value": "[-195.576721, -9.495012, -376.8967]"
+  },
+  {
+   "name": "camera position (cam_pos)",
+   "ok": true,
+   "s": 0.11,
+   "value": "[-191.569427, -5.49501228, -368.838074]"
+  },
+  {
+   "name": "Physics.Raycast down from player+30 m, mask solid",
+   "ok": true,
+   "s": 0.05,
+   "value": "true"
+  },
+  {
+   "name": "Physics.Raycast down from player+30 m, mask ground",
+   "ok": true,
+   "s": 0.04,
+   "value": "false"
+  },
+  {
+   "name": "Physics.Raycast down from player+30 m, mask water",
+   "ok": true,
+   "s": 0.05,
+   "value": "false"
+  },
+  {
+   "name": "Physics.Raycast down from player+30 m, mask all -1",
+   "ok": true,
+   "s": 0.05,
+   "value": "true"
+  },
+  {
+   "name": "Raycast binary search height (0.5 m)",
+   "ok": true,
+   "s": 0.35,
+   "value": "{\"ground_y\": -9.96, \"player_y\": -9.5, \"rays\": 7}"
+  },
+  {
+   "name": "UnityStats.drawCalls",
+   "ok": true,
+   "s": 0.05,
+   "value": "143"
+  },
+  {
+   "name": "UnityStats.setPassCalls",
+   "ok": true,
+   "s": 0.05,
+   "value": "59"
+  },
+  {
+   "name": "UnityStats.triangles",
+   "ok": true,
+   "s": 0.05,
+   "value": "137984"
+  },
+  {
+   "name": "UnityStats.vertices",
+   "ok": true,
+   "s": 0.05,
+   "value": "131020"
+  },
+  {
+   "name": "UnityStats.batches",
+   "ok": true,
+   "s": 0.05,
+   "value": "142"
+  }
+ ],
+ "scene": "Beach",
+ "elements": {
+  "n": 2785,
+  "roots": 47,
+  "active_field": 2614,
+  "root_parent_ids_sample": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "calls": 117,
+ "calls_per_s_recent": 11.32,
+ "elapsed_s": 10.7
+}

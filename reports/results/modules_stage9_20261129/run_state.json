@@ -1,0 +1,47 @@
+{
+ "window_restores": 5,
+ "preflight": {
+  "time": "12:47:23",
+  "label": "final",
+  "port_13000": true,
+  "window": {
+   "title": "UOP1_Project - MainMenu - Windows, Mac, Linux - Unity 6.3 LTS (6000.3.28f1) <DX11>",
+   "found": true,
+   "pid": 4672,
+   "iconic": true,
+   "foreground": false,
+   "responding": true,
+   "cpu_delta_1_5s": 3.953
+  },
+  "window_restore": "limit",
+  "consoleFlags": 7683,
+  "consoleFlags_note": "прочиталось (assembly UnityEditor.CoreModule)",
+  "error_pause": false,
+  "play": [
+   true,
+   "isPlaying прочитан"
+  ],
+  "log_offset": 107335454,
+  "log_last_lines": [
+   "UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])",
+   "UnityEngine.Logger:Log (UnityEngine.LogType,object)",
+   "UnityEngine.Debug:LogWarning (object)",
+   "UnityEngine.EventSystems.EventSystem:Update () (at ./Library/PackageCache/com.unity.ugui@44a561608371/Runtime/UGUI/EventSystem/EventSystem.cs:528)",
+   "(Filename: ./Library/PackageCache/com.unity.ugui@44a561608371/Runtime/UGUI/EventSystem/EventSystem.cs Line: 528)"
+  ],
+  "alive": true,
+  "alive_detail": "frameCount 1096 -> 1200",
+  "game_pause_menu": false
+ },
+ "guard_offset": 107335454,
+ "unpause_attempts": 0,
+ "risky_checkpoint": {
+  "time": "12:20:25",
+  "step": "fall",
+  "log_size": 81353050,
+  "save_hashes": {
+   "~\\AppData\\LocalLow\\Unity Technologies\\Chop Chop\\save.chop": "1a21e96807dbce93",
+   "~\\AppData\\LocalLow\\Unity Open Projects\\Chop Chop\\save.chop": "aa50702879c37079"
+  }
+ }
+}

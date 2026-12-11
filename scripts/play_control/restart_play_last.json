@@ -1,63 +1,67 @@
 {
- "time": "20:02:00",
+ "time": null,
  "steps": [
   {
-   "t": "20:02:00",
-   "msg": "до",
-   "frameCount": 178070,
-   "realtime": 1495.682,
-   "consoleFlags": 7683,
-   "isPlaying": true,
-   "scenes": [
-    "PersistentManagers",
-    "Gameplay"
-   ]
-  },
-  {
-   "t": "20:02:01",
+   "t": "18:13:32",
    "msg": "окна Unity",
    "wins": [
     [
-     "4492",
-     "1836544",
-     "UOP1_Project - PersistentManagers - Windows, Mac, Linux - Unity 6.3 LTS (6000.3.28f1) <DX11>"
+     "13816",
+     "15205592",
+     "UOP1_Project - Beach - Windows, Mac, Linux - Unity 6.3 LTS (6000.3.28f1) <DX11>"
     ]
    ]
   },
   {
-   "t": "20:02:01",
-   "msg": "внимание: игра в Gameplay; Stop сам перезапишет save.chop, поэтому --restore-save выполнится ПОСЛЕ остановки"
+   "t": "18:13:33",
+   "msg": "до",
+   "frameCount": 21537,
+   "realtime": 187.6398,
+   "consoleFlags": 7683,
+   "isPlaying": true,
+   "scenes": [
+    "PersistentManagers",
+    "Gameplay",
+    "Beach"
+   ]
   },
   {
-   "t": "20:02:01",
-   "msg": "isPlaying=False отправлено"
-  },
-  {
-   "t": "20:02:09",
-   "msg": "Play остановлен (игра отключилась от AltTester)",
+   "t": "18:13:41",
+   "msg": "Play остановлен",
    "sec": 8.1
   },
   {
-   "t": "20:02:12",
-   "msg": "save.chop возвращён из копии",
-   "equal": true
+   "t": "18:13:44",
+   "msg": "WM_COMMAND Assets>Refresh отправлен",
+   "cmd_id": 40452
   },
   {
-   "t": "20:02:12",
+   "t": "18:14:04",
+   "msg": "после Refresh",
+   "compiled": false,
+   "sec": 20.0
+  },
+  {
+   "t": "18:14:07",
+   "msg": "пункт Play доступен",
+   "sec": 3.0
+  },
+  {
+   "t": "18:14:07",
    "msg": "WM_COMMAND Edit>Play Mode>Play отправлен",
-   "cmd_id": 40120
+   "cmd_id": 40122
   },
   {
-   "t": "20:02:20",
+   "t": "18:14:16",
    "msg": "после WM_COMMAND игра отвечает",
-   "sec": 8.6,
+   "sec": 9.1,
    "signs": false
   },
   {
-   "t": "20:02:23",
+   "t": "18:14:18",
    "msg": "после",
-   "frameCount": 380,
-   "realtime": 10.6311178,
+   "frameCount": 366,
+   "realtime": 11.1700554,
    "consoleFlags": 7683,
    "isPlaying": true,
    "scenes": [
@@ -66,14 +70,13 @@
    ]
   },
   {
-   "t": "20:02:25",
+   "t": "18:14:20",
    "msg": "окно Unity свёрнуто повторно после старта игры (редактор сам разворачивает окно при входе в Play)"
   }
  ],
- "dry": false,
  "start_path": "menu",
- "frames_before": 178070,
- "frames_after": 380,
+ "frames_before": 21537,
+ "frames_after": 366,
  "exit": 0,
- "why": "Play перезапущен: frameCount 178070 -> 380, сцены ['MainMenu', 'PersistentManagers']"
+ "why": "Play перезапущен: frameCount 21537 -> 366, сцены ['MainMenu', 'PersistentManagers']"
 }

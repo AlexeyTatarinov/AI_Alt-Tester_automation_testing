@@ -1,0 +1,32 @@
+host in CharSelect, ids [0]
+D1 client cancelled while connecting: client scene MainMenu, host ids [0]
+   texts on the client: ['Start Session', 'Start with Direct IP', 'Change Profile', 'Your Name:', 'Fair Scout', 'Session List', 'Create Session\n', 'Create a new Session...\n', 'Private', 'Create', 'Join an existing Session...', 'no sessions', 'Quick Join', 'Join']
+D1 then joins normally: client scene CharSelect, host ids [0, 2]
+D2 host player id present: True (not printed)
+D2 client joins with the host's player id: client scene MainMenu, host ids [0]
+   texts on the client: ['Start Session', 'Start with Direct IP', 'Change Profile', 'Your Name:', 'Excited Goblin', 'Session List', 'Create Session\n', 'Create a new Session...\n', 'Private', 'Create', 'Join an existing Session...', 'no sessions', 'Quick Join', 'Join']
+   scenes now: host CharSelect, client MainMenu
+D3 client back in CharSelect, host ids [0, 4]
+   host quit: host scene MainMenu, client scene MainMenu
+Traceback (most recent call last):
+  File "Test_Ai\scripts\bossroom\edge_d.py", line 82, in <module>
+    start_host(client)
+    ~~~~~~~~~~^^^^^^^^
+  File "Test_Ai\scripts\bossroom\edge_d.py", line 27, in start_host
+    d.wait_for_current_scene_to_be("CharSelect", timeout=30)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Test_Ai\scripts\sdk_smoke\.venv\Lib\site-packages\alttester\altdriver.py", line 307, in wait_for_current_scene_to_be
+    return commands.WaitForCurrentSceneToBe.run(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self._connection,
+        ^^^^^^^^^^^^^^^^^
+        scene_name, timeout, interval
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "Test_Ai\scripts\sdk_smoke\.venv\Lib\site-packages\alttester\commands\base_command.py", line 148, in run
+    response = command.execute()
+  File "Test_Ai\scripts\sdk_smoke\.venv\Lib\site-packages\alttester\commands\UnityCommands\wait_for_current_scene_to_be.py", line 36, in execute
+    raise WaitTimeOutException(
+        "Scene {} not loaded after {} seconds".format(self.scene_name, self.timeout))
+alttester.exceptions.WaitTimeOutException: Scene CharSelect not loaded after 30 seconds

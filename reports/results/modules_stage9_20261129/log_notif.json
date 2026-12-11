@@ -1,0 +1,1241 @@
+{
+ "stacktrace_types": {
+  "Error": "1",
+  "Warning": "1",
+  "Log": "0",
+  "Exception": "1"
+ },
+ "n_after_newgame": 302,
+ "n_before_fall": 403,
+ "zone": [
+  2.11,
+  -4.15,
+  -24.7
+ ],
+ "editor_log_exc": {
+  "by_type": {
+   "NullReferenceException": 1
+  },
+  "total": 1,
+  "first_stacks": {
+   "NullReferenceException": [
+    "NullReferenceException: Object reference not set to an instance of an object",
+    "  at FallCatcher.OnTriggerEnter (UnityEngine.Collider other) [0x0001e] in C:\\Games\\ChopChop\\UOP1_Project\\Assets\\Scripts\\SceneManagement\\FallCatcher.cs:14 ",
+    "",
+    "(Filename: Assets/Scripts/SceneManagement/FallCatcher.cs Line: 14)",
+    ""
+   ]
+  }
+ },
+ "total": 418,
+ "count_by_level": {
+  "1": 208,
+  "3": 173,
+  "4": 37
+ },
+ "examples_by_level": {
+  "1": [
+   {
+    "t": "12:19:44",
+    "envelope_keys": [
+     "commandName",
+     "data",
+     "driverId",
+     "error",
+     "isNotification",
+     "messageId"
+    ],
+    "commandName": "logNotification",
+    "data": {
+     "message": "2026-11-29 12:19:44.7110|AltTester|DEBUG|response sent: {\"messageId\":\"696689\",\"driverId\":\"133aaccd96aa42e1afe1b88d00d93c6e\",\"commandName\":\"activateNotification\",\"error\":null,\"data\":\"\\\"Ok\\\"\",\"isNotification\":false}",
+     "stackTrace": "",
+     "level": 1
+    }
+   },
+   {
+    "t": "12:19:44",
+    "envelope_keys": [
+     "commandName",
+     "data",
+     "driverId",
+     "error",
+     "isNotification",
+     "messageId"
+    ],
+    "commandName": "logNotification",
+    "data": {
+     "message": "2026-11-29 12:19:44.7311|AltTester|DEBUG|response sent: {\"messageId\":\"717724\",\"driverId\":\"133aaccd96aa42e1afe1b88d00d93c6e\",\"commandName\":\"callComponentMethodForObject\",\"error\":null,\"data\":\"1\",\"isNotification\":false}",
+     "stackTrace": "",
+     "level": 1
+    }
+   },
+   {
+    "t": "12:19:44",
+    "envelope_keys": [
+     "commandName",
+     "data",
+     "driverId",
+     "error",
+     "isNotification",
+     "messageId"
+    ],
+    "commandName": "logNotification",
+    "data": {
+     "message": "2026-11-29 12:19:44.7577|AltTester|DEBUG|response sent: {\"messageId\":\"739298\",\"driverId\":\"133aaccd96aa42e1afe1b88d00d93c6e\",\"commandName\":\"callComponentMethodForObject\",\"error\":null,\"data\":\"1\",\"isNotification\":false}",
+     "stackTrace": "",
+     "level": 1
+    }
+   },
+   {
+    "t": "12:19:44",
+    "envelope_keys": [
+     "commandName",
+     "data",
+     "driverId",
+     "error",
+     "isNotification",
+     "messageId"
+    ],
+    "commandName": "logNotification",
+    "data": {
+     "message": "2026-11-29 12:19:44.7752|AltTester|DEBUG|response sent: {\"messageId\":\"760254\",\"driverId\":\"133aaccd96aa42e1afe1b88d00d93c6e\",\"commandName\":\"callComponentMethodForObject\",\"error\":null,\"data\":\"0\",\"isNotification\":false}",
+     "stackTrace": "",
+     "level": 1
+    }
+   }
+  ],
+  "3": [
+   {
+    "t": "12:19:44",
+    "envelope_keys": [
+     "commandName",
+     "data",
+     "driverId",
+     "error",
+     "isNotification",
+     "messageId"
+    ],
+    "commandName": "logNotification",
+    "data": {
+     "message": "There are 2 event systems in the scene. Please ensure there is always exactly one event system in the scene",
+     "stackTrace": "UnityEngine.EventSystems.EventSystem:Update () (at ./Library/PackageCache/com.unity.ugui@44a561608371/Runtime/UGUI/EventSystem/EventSystem.cs:528)\n",
+     "level": 3
+    }
+   },
+   {
+    "t": "12:19:47",
+    "envelope_keys": [
+     "commandName",
+     "data",
+     "driverId",
+     "error",
+     "isNotification",
+     "messageId"
+    ],
+    "commandName": "logNotification",
+    "data": {
+     "message": "The player tried to spawn in an LocationEntry that doesn't exist, returning the default one.",
+     "stackTrace": "UnityEngine.Debug:LogWarning (object)\nSpawnSystem:GetSpawnLocation () (at Assets/Scripts/Gameplay/SpawnSystem.cs:49)\nSpawnSystem:SpawnPlayer () (at Assets/Scripts/Gameplay/SpawnSystem.cs:58)\nVoidEventChannelSO:RaiseEvent () (at Assets/Scripts/Events/ScriptableObjects/VoidEventChannelSO.cs:16)\nSceneLoader:StartGameplay () (at Assets/Scripts/SceneManagement/SceneLoader.cs:196)\nSceneLoader:OnNewSceneLoaded (UnityEngine.ResourceManagement.AsyncOperations.AsyncOperationHandle`1<UnityEngine.ResourceManagement.ResourceProviders.SceneInstance>) (at Assets/Scripts/SceneManagement/SceneLoader.cs:191)\nDelegateList`1<UnityEngine.ResourceManagement.AsyncOperations.AsyncOperationHandle`1<UnityEngine.ResourceManagement.ResourceProviders.SceneInstance>>:Invoke (UnityEngine.ResourceManagement.AsyncOperations.AsyncOperationHandle`1<UnityEngine.ResourceManagement.ResourceProviders.SceneInstance>) (at ./Library/PackageCache/com.unity.addressables@c0978d16db5d/Runtime/ResourceManager/Util/DelegateList.cs:75)\nUnityEngine.ResourceManagement.AsyncOperations.AsyncOperationBase`1<UnityEngine.ResourceManagement.ResourceProviders.SceneInstance>:UpdateCallback (single)\nDelegateList`1<single>:Invoke (single) (at ./Library/PackageCache/com.unity.addressables@c0978d16db5d/Runtime/ResourceManager/Util/DelegateList.cs:75)\nUnityEngine.ResourceManagement.ResourceManager:Update (single)\nMonoBehaviourCallbackHooks:Update () (at ./Library/PackageCache/com.unity.addressables@c0978d16db5d/Runtime/ResourceManager/Util/MonoBehaviourCallbackHooks.cs:29)\n",
+     "level": 3
+    }
+   },
+   {
+    "t": "12:20:20",
+    "envelope_keys": [
+     "commandName",
+     "data",
+     "driverId",
+     "error",
+     "isNotification",
+     "messageId"
+    ],
+    "commandName": "logNotification",
+    "data": {
+     "message": "Failed to create agent because there is no valid NavMesh",
+     "stackTrace": "",
+     "level": 3
+    }
+   }
+  ],
+  "4": [
+   {
+    "t": "12:20:20",
+    "envelope_keys": [
+     "commandName",
+     "data",
+     "driverId",
+     "error",
+     "isNotification",
+     "messageId"
+    ],
+    "commandName": "logNotification",
+    "data": {
+     "message": "\"Stop\" can only be called on an active agent that has been placed on a NavMesh.",
+     "stackTrace": "UnityEngine.AI.NavMeshAgent:set_isStopped (bool)\nStopAgent:OnStateEnter () (at Assets/Scripts/Characters/StateMachine/Actions/StopAgentSO.cs:32)\nUOP1.StateMachine.State:<OnStateEnter>g__OnStateEnter|6_0 (UOP1.StateMachine.IStateComponent[]) (at Assets/Scripts/StateMachine/Core/State.cs:31)\nUOP1.StateMachine.State:OnStateEnter () (at Assets/Scripts/StateMachine/Core/State.cs:34)\nUOP1.StateMachine.StateMachine:Start () (at Assets/Scripts/StateMachine/Core/StateMachine.cs:49)\n",
+     "level": 4
+    }
+   },
+   {
+    "t": "12:20:27",
+    "envelope_keys": [
+     "commandName",
+     "data",
+     "driverId",
+     "error",
+     "isNotification",
+     "messageId"
+    ],
+    "commandName": "logNotification",
+    "data": {
+     "message": "NullReferenceException: Object reference not set to an instance of an object",
+     "stackTrace": "FallCatcher.OnTriggerEnter (UnityEngine.Collider other) (at Assets/Scripts/SceneManagement/FallCatcher.cs:14)\n",
+     "level": 4
+    }
+   }
+  ]
+ },
+ "data_keys": [
+  "level",
+  "message",
+  "stackTrace"
+ ],
+ "non_log": [
+  {
+   "t": "12:19:44",
+   "envelope_keys": [
+    "commandName",
+    "data",
+    "driverId",
+    "error",
+    "isNotification",
+    "messageId"
+   ],
+   "commandName": "logNotification",
+   "data": {
+    "message": "2026-11-29 12:19:44.7110|AltTester|DEBUG|response sent: {\"messageId\":\"696689\",\"driverId\":\"133aaccd96aa42e1afe1b88d00d93c6e\",\"commandName\":\"activateNotification\",\"error\":null,\"data\":\"\\\"Ok\\\"\",\"isNotification\":false}",
+    "stackTrace": "",
+    "level": 1
+   }
+  },
+  {
+   "t": "12:19:44",
+   "envelope_keys": [
+    "commandName",
+    "data",
+    "driverId",
+    "error",
+    "isNotification",
+    "messageId"
+   ],
+   "commandName": "logNotification",
+   "data": {
+    "message": "2026-11-29 12:19:44.7311|AltTester|DEBUG|response sent: {\"messageId\":\"717724\",\"driverId\":\"133aaccd96aa42e1afe1b88d00d93c6e\",\"commandName\":\"callComponentMethodForObject\",\"error\":null,\"data\":\"1\",\"isNotification\":false}",
+    "stackTrace": "",
+    "level": 1
+   }
+  },
+  {
+   "t": "12:19:44",
+   "envelope_keys": [
+    "commandName",
+    "data",
+    "driverId",
+    "error",
+    "isNotification",
+    "messageId"
+   ],
+   "commandName": "logNotification",
+   "data": {
+    "message": "2026-11-29 12:19:44.7577|AltTester|DEBUG|response sent: {\"messageId\":\"739298\",\"driverId\":\"133aaccd96aa42e1afe1b88d00d93c6e\",\"commandName\":\"callComponentMethodForObject\",\"error\":null,\"data\":\"1\",\"isNotification\":false}",
+    "stackTrace": "",
+    "level": 1
+   }
+  },
+  {
+   "t": "12:19:44",
+   "envelope_keys": [
+    "commandName",
+    "data",
+    "driverId",
+    "error",
+    "isNotification",
+    "messageId"
+   ],
+   "commandName": "logNotification",
+   "data": {
+    "message": "2026-11-29 12:19:44.7752|AltTester|DEBUG|response sent: {\"messageId\":\"760254\",\"driverId\":\"133aaccd96aa42e1afe1b88d00d93c6e\",\"commandName\":\"callComponentMethodForObject\",\"error\":null,\"data\":\"0\",\"isNotification\":false}",
+    "stackTrace": "",
+    "level": 1
+   }
+  },
+  {
+   "t": "12:19:44",
+   "envelope_keys": [
+    "commandName",
+    "data",
+    "driverId",
+    "error",
+    "isNotification",
+    "messageId"
+   ],
+   "commandName": "logNotification",
+   "data": {
+    "message": "2026-11-29 12:19:44.7921|AltTester|DEBUG|response sent: {\"messageId\":\"781786\",\"driverId\":\"133aaccd96aa42e1afe1b88d00d93c6e\",\"commandName\":\"callComponentMethodForObject\",\"error\":null,\"data\":\"1\",\"isNotification\":false}",
+    "stackTrace": "",
+    "level": 1
+   }
+  },
+  {
+   "t": "12:19:45",
+   "envelope_keys": [
+    "commandName",
+    "data",
+    "driverId",
+    "error",
+    "isNotification",
+    "messageId"
+   ],
+   "commandName": "logNotification",
+   "data": {
+    "message": "2026-11-29 12:19:45.3890|AltTester|DEBUG|response sent: {\"messageId\":\"361536\",\"driverId\":\"133aaccd96aa42e1afe1b88d00d93c6e\",\"commandName\":\"findObject\",\"error\":null,\"data\":\"{\\\"name\\\":\\\"Button New Game\\\",\\\"id\\\":-15646,\\\"x\\\":106,\\\"y\\\":199,\\\"z\\\":0,\\\"mobileY\\\":180,\\\"type\\\":\\\"\\\",\\\"enabled\\\":true,\\\"worldX\\\":106.194885,\\\"worldY\\\":198.765,\\\"worldZ\\\":0.0,\\\"idCamera\\\":66286,\\\"transformParentId\\\":-15608,\\\"transformId\\\":-15648}\",\"isNotification\":false}",
+    "stackTrace": "",
+    "level": 1
+   }
+  },
+  {
+   "t": "12:19:45",
+   "envelope_keys": [
+    "commandName",
+    "data",
+    "driverId",
+    "error",
+    "isNotification",
+    "messageId"
+   ],
+   "commandName": "logNotification",
+   "data": {
+    "message": "2026-11-29 12:19:45.4237|AltTester|DEBUG|response sent: {\"messageId\":\"393407\",\"driverId\":\"133aaccd96aa42e1afe1b88d00d93c6e\",\"commandName\":\"clickElement\",\"error\":null,\"data\":\"{\\\"name\\\":\\\"Button New Game\\\",\\\"id\\\":-15646,\\\"x\\\":106,\\\"y\\\":199,\\\"z\\\":0,\\\"mobileY\\\":180,\\\"type\\\":\\\"\\\",\\\"enabled\\\":true,\\\"worldX\\\":106.194885,\\\"worldY\\\":198.765,\\\"worldZ\\\":0.0,\\\"idCamera\\\":66286,\\\"transformParentId\\\":-15608,\\\"transformId\\\":-15648}\",\"isNotification\":false}",
+    "stackTrace": "",
+    "level": 1
+   }
+  },
+  {
+   "t": "12:19:45",
+   "envelope_keys": [
+    "commandName",
+    "data",
+    "driverId",
+    "error",
+    "isNotification",
+    "messageId"
+   ],
+   "commandName": "logNotification",
+   "data": {
+    "message": "2026-11-29 12:19:45.4453|AltTester|DEBUG|response sent: {\"messageId\":\"393407\",\"driverId\":\"133aaccd96aa42e1afe1b88d00d93c6e\",\"commandName\":\"clickElement\",\"error\":null,\"data\":\"\\\"Finished\\\"\",\"isNotification\":false}",
+    "stackTrace": "",
+    "level": 1
+   }
+  },
+  {
+   "t": "12:19:45",
+   "envelope_keys": [
+    "commandName",
+    "data",
+    "driverId",
+    "error",
+    "isNotification",
+    "messageId"
+   ],
+   "commandName": "logNotification",
+   "data": {
+    "message": "2026-11-29 12:19:45.8705|AltTester|DEBUG|response sent: {\"messageId\":\"848072\",\"driverId\":\"133aaccd96aa42e1afe1b88d00d93c6e\",\"commandName\":\"findObject\",\"error\":null,\"data\":\"{\\\"name\\\":\\\"PopupButton - 1\\\",\\\"id\\\":-16998,\\\"x\\\":432,\\\"y\\\":109,\\\"z\\\":0,\\\"mobileY\\\":270,\\\"type\\\":\\\"\\\",\\\"enabled\\\":true,\\\"worldX\\\":432.358337,\\\"worldY\\\":108.527649,\\\"worldZ\\\":0.0,\\\"idCamera\\\":66286,\\\"transformParentId\\\":-16992,\\\"transformId\\\":-17000}\",\"isNotification\":false}",
+    "stackTrace": "",
+    "level": 1
+   }
+  },
+  {
+   "t": "12:19:45",
+   "envelope_keys": [
+    "commandName",
+    "data",
+    "driverId",
+    "error",
+    "isNotification",
+    "messageId"
+   ],
+   "commandName": "logNotification",
+   "data": {
+    "message": "2026-11-29 12:19:45.9007|AltTester|DEBUG|response sent: {\"messageId\":\"879719\",\"driverId\":\"133aaccd96aa42e1afe1b88d00d93c6e\",\"commandName\":\"clickElement\",\"error\":null,\"data\":\"{\\\"name\\\":\\\"PopupButton - 1\\\",\\\"id\\\":-16998,\\\"x\\\":432,\\\"y\\\":109,\\\"z\\\":0,\\\"mobileY\\\":270,\\\"type\\\":\\\"\\\",\\\"enabled\\\":true,\\\"worldX\\\":432.358337,\\\"worldY\\\":108.527649,\\\"worldZ\\\":0.0,\\\"idCamera\\\":66286,\\\"transformParentId\\\":-16992,\\\"transformId\\\":-17000}\",\"isNotification\":false}",
+    "stackTrace": "",
+    "level": 1
+   }
+  },
+  {
+   "t": "12:19:45",
+   "envelope_keys": [
+    "commandName",
+    "data",
+    "driverId",
+    "error",
+    "isNotification",
+    "messageId"
+   ],
+   "commandName": "logNotification",
+   "data": {
+    "message": "2026-11-29 12:19:45.9007|AltTester|DEBUG|response sent: {\"messageId\":\"879719\",\"driverId\":\"133aaccd96aa42e1afe1b88d00d93c6e\",\"commandName\":\"clickElement\",\"error\":null,\"data\":\"\\\"Finished\\\"\",\"isNotification\":false}",
+    "stackTrace": "",
+    "level": 1
+   }
+  },
+  {
+   "t": "12:19:45",
+   "envelope_keys": [
+    "commandName",
+    "data",
+    "driverId",
+    "error",
+    "isNotification",
+    "messageId"
+   ],
+   "commandName": "logNotification",
+   "data": {
+    "message": "2026-11-29 12:19:45.9309|AltTester|DEBUG|response sent: {\"messageId\":\"922126\",\"driverId\":\"133aaccd96aa42e1afe1b88d00d93c6e\",\"commandName\":\"getAllLoadedScenes\",\"error\":null,\"data\":\"[\\\"MainMenu\\\",\\\"PersistentManagers\\\",\\\"Gameplay\\\"]\",\"isNotification\":false}",
+    "stackTrace": "",
+    "level": 1
+   }
+  },
+  {
+   "t": "12:19:46",
+   "envelope_keys": [
+    "commandName",
+    "data",
+    "driverId",
+    "error",
+    "isNotification",
+    "messageId"
+   ],
+   "commandName": "logNotification",
+   "data": {
+    "message": "2026-11-29 12:19:46.2596|AltTester|DEBUG|response sent: {\"messageId\":\"243583\",\"driverId\":\"133aaccd96aa42e1afe1b88d00d93c6e\",\"commandName\":\"getAllLoadedScenes\",\"error\":null,\"data\":\"[\\\"MainMenu\\\",\\\"PersistentManagers\\\",\\\"Gameplay\\\"]\",\"isNotification\":false}",
+    "stackTrace": "",
+    "level": 1
+   }
+  },
+  {
+   "t": "12:19:46",
+   "envelope_keys": [
+    "commandName",
+    "data",
+    "driverId",
+    "error",
+    "isNotification",
+    "messageId"
+   ],
+   "commandName": "logNotification",
+   "data": {
+    "message": "2026-11-29 12:19:46.5756|AltTester|DEBUG|response sent: {\"messageId\":\"565844\",\"driverId\":\"133aaccd96aa42e1afe1b88d00d93c6e\",\"commandName\":\"getAllLoadedScenes\",\"error\":null,\"data\":\"[\\\"MainMenu\\\",\\\"PersistentManagers\\\",\\\"Gameplay\\\"]\",\"isNotification\":false}",
+    "stackTrace": "",
+    "level": 1
+   }
+  },
+  {
+   "t": "12:19:47",
+   "envelope_keys": [
+    "commandName",
+    "data",
+    "driverId",
+    "error",
+    "isNotification",
+    "messageId"
+   ],
+   "commandName": "logNotification",
+   "data": {
+    "message": "2026-11-29 12:19:47.3153|AltTester|DEBUG|response sent: {\"messageId\":\"877307\",\"driverId\":\"133aaccd96aa42e1afe1b88d00d93c6e\",\"commandName\":\"getAllLoadedScenes\",\"error\":null,\"data\":\"[\\\"PersistentManagers\\\",\\\"Gameplay\\\",\\\"Beach\\\"]\",\"isNotification\":false}",
+    "stackTrace": "",
+    "level": 1
+   }
+  },
+  {
+   "t": "12:19:47",
+   "envelope_keys": [
+    "commandName",
+    "data",
+    "driverId",
+    "error",
+    "isNotification",
+    "messageId"
+   ],
+   "commandName": "logNotification",
+   "data": {
+    "message": "2026-11-29 12:19:47.3376|AltTester|DEBUG|response sent: {\"messageId\":\"317419\",\"driverId\":\"133aaccd96aa42e1afe1b88d00d93c6e\",\"commandName\":\"findObjects\",\"error\":null,\"data\":\"[]\",\"isNotification\":false}",
+    "stackTrace": "",
+    "level": 1
+   }
+  },
+  {
+   "t": "12:19:47",
+   "envelope_keys": [
+    "commandName",
+    "data",
+    "driverId",
+    "error",
+    "isNotification",
+    "messageId"
+   ],
+   "commandName": "logNotification",
+   "data": {
+    "message": "2026-11-29 12:19:47.8809|AltTester|DEBUG|response sent: {\"messageId\":\"639192\",\"driverId\":\"133aaccd96aa42e1afe1b88d00d93c6e\",\"commandName\":\"getAllLoadedScenes\",\"error\":null,\"data\":\"[\\\"PersistentManagers\\\",\\\"Gameplay\\\",\\\"Beach\\\"]\",\"isNotification\":false}",
+    "stackTrace": "",
+    "level": 1
+   }
+  },
+  {
+   "t": "12:19:47",
+   "envelope_keys": [
+    "commandName",
+    "data",
+    "driverId",
+    "error",
+    "isNotification",
+    "messageId"
+   ],
+   "commandName": "logNotification",
+   "data": {
+    "message": "There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.",
+    "stackTrace": "",
+    "level": 1
+   }
+  },
+  {
+   "t": "12:19:47",
+   "envelope_keys": [
+    "commandName",
+    "data",
+    "driverId",
+    "error",
+    "isNotification",
+    "messageId"
+   ],
+   "commandName": "logNotification",
+   "data": {
+    "message": "There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.",
+    "stackTrace": "",
+    "level": 1
+   }
+  },
+  {
+   "t": "12:19:47",
+   "envelope_keys": [
+    "commandName",
+    "data",
+    "driverId",
+    "error",
+    "isNotification",
+    "messageId"
+   ],
+   "commandName": "logNotification",
+   "data": {
+    "message": "There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.",
+    "stackTrace": "",
+    "level": 1
+   }
+  },
+  {
+   "t": "12:19:47",
+   "envelope_keys": [
+    "commandName",
+    "data",
+    "driverId",
+    "error",
+    "isNotification",
+    "messageId"
+   ],
+   "commandName": "logNotification",
+   "data": {
+    "message": "There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.",
+    "stackTrace": "",
+    "level": 1
+   }
+  },
+  {
+   "t": "12:19:47",
+   "envelope_keys": [
+    "commandName",
+    "data",
+    "driverId",
+    "error",
+    "isNotification",
+    "messageId"
+   ],
+   "commandName": "logNotification",
+   "data": {
+    "message": "There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.",
+    "stackTrace": "",
+    "level": 1
+   }
+  },
+  {
+   "t": "12:19:47",
+   "envelope_keys": [
+    "commandName",
+    "data",
+    "driverId",
+    "error",
+    "isNotification",
+    "messageId"
+   ],
+   "commandName": "logNotification",
+   "data": {
+    "message": "There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.",
+    "stackTrace": "",
+    "level": 1
+   }
+  },
+  {
+   "t": "12:19:47",
+   "envelope_keys": [
+    "commandName",
+    "data",
+    "driverId",
+    "error",
+    "isNotification",
+    "messageId"
+   ],
+   "commandName": "logNotification",
+   "data": {
+    "message": "2026-11-29 12:19:47.9647|AltTester|DEBUG|response sent: {\"messageId\":\"884616\",\"driverId\":\"133aaccd96aa42e1afe1b88d00d93c6e\",\"commandName\":\"findObjects\",\"error\":null,\"data\":\"[{\\\"name\\\":\\\"PigChef(Clone)\\\",\\\"id\\\":-920074,\\\"x\\\":734,\\\"y\\\":237,\\\"z\\\":-366,\\\"mobileY\\\":142,\\\"type\\\":\\\"\\\",\\\"enabled\\\":true,\\\"worldX\\\":-195.576721,\\\"worldY\\\":-9.423639,\\\"worldZ\\\":-376.8967,\\\"idCamera\\\":-919236,\\\"transformParentId\\\":0,\\\"transformId\\\":-920076}]\",\"isNotification\":false}",
+    "stackTrace": "",
+    "level": 1
+   }
+  },
+  {
+   "t": "12:19:47",
+   "envelope_keys": [
+    "commandName",
+    "data",
+    "driverId",
+    "error",
+    "isNotification",
+    "messageId"
+   ],
+   "commandName": "logNotification",
+   "data": {
+    "message": "There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.",
+    "stackTrace": "",
+    "level": 1
+   }
+  },
+  {
+   "t": "12:19:47",
+   "envelope_keys": [
+    "commandName",
+    "data",
+    "driverId",
+    "error",
+    "isNotification",
+    "messageId"
+   ],
+   "commandName": "logNotification",
+   "data": {
+    "message": "There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.",
+    "stackTrace": "",
+    "level": 1
+   }
+  },
+  {
+   "t": "12:19:47",
+   "envelope_keys": [
+    "commandName",
+    "data",
+    "driverId",
+    "error",
+    "isNotification",
+    "messageId"
+   ],
+   "commandName": "logNotification",
+   "data": {
+    "message": "There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.",
+    "stackTrace": "",
+    "level": 1
+   }
+  },
+  {
+   "t": "12:19:47",
+   "envelope_keys": [
+    "commandName",
+    "data",
+    "driverId",
+    "error",
+    "isNotification",
+    "messageId"
+   ],
+   "commandName": "logNotification",
+   "data": {
+    "message": "There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.",
+    "stackTrace": "",
+    "level": 1
+   }
+  },
+  {
+   "t": "12:19:47",
+   "envelope_keys": [
+    "commandName",
+    "data",
+    "driverId",
+    "error",
+    "isNotification",
+    "messageId"
+   ],
+   "commandName": "logNotification",
+   "data": {
+    "message": "There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.",
+    "stackTrace": "",
+    "level": 1
+   }
+  },
+  {
+   "t": "12:19:47",
+   "envelope_keys": [
+    "commandName",
+    "data",
+    "driverId",
+    "error",
+    "isNotification",
+    "messageId"
+   ],
+   "commandName": "logNotification",
+   "data": {
+    "message": "There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.",
+    "stackTrace": "",
+    "level": 1
+   }
+  },
+  {
+   "t": "12:19:48",
+   "envelope_keys": [
+    "commandName",
+    "data",
+    "driverId",
+    "error",
+    "isNotification",
+    "messageId"
+   ],
+   "commandName": "logNotification",
+   "data": {
+    "message": "There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.",
+    "stackTrace": "",
+    "level": 1
+   }
+  },
+  {
+   "t": "12:19:48",
+   "envelope_keys": [
+    "commandName",
+    "data",
+    "driverId",
+    "error",
+    "isNotification",
+    "messageId"
+   ],
+   "commandName": "logNotification",
+   "data": {
+    "message": "There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.",
+    "stackTrace": "",
+    "level": 1
+   }
+  },
+  {
+   "t": "12:19:48",
+   "envelope_keys": [
+    "commandName",
+    "data",
+    "driverId",
+    "error",
+    "isNotification",
+    "messageId"
+   ],
+   "commandName": "logNotification",
+   "data": {
+    "message": "There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.",
+    "stackTrace": "",
+    "level": 1
+   }
+  },
+  {
+   "t": "12:19:48",
+   "envelope_keys": [
+    "commandName",
+    "data",
+    "driverId",
+    "error",
+    "isNotification",
+    "messageId"
+   ],
+   "commandName": "logNotification",
+   "data": {
+    "message": "There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.",
+    "stackTrace": "",
+    "level": 1
+   }
+  },
+  {
+   "t": "12:19:48",
+   "envelope_keys": [
+    "commandName",
+    "data",
+    "driverId",
+    "error",
+    "isNotification",
+    "messageId"
+   ],
+   "commandName": "logNotification",
+   "data": {
+    "message": "There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.",
+    "stackTrace": "",
+    "level": 1
+   }
+  },
+  {
+   "t": "12:19:48",
+   "envelope_keys": [
+    "commandName",
+    "data",
+    "driverId",
+    "error",
+    "isNotification",
+    "messageId"
+   ],
+   "commandName": "logNotification",
+   "data": {
+    "message": "There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.",
+    "stackTrace": "",
+    "level": 1
+   }
+  },
+  {
+   "t": "12:19:48",
+   "envelope_keys": [
+    "commandName",
+    "data",
+    "driverId",
+    "error",
+    "isNotification",
+    "messageId"
+   ],
+   "commandName": "logNotification",
+   "data": {
+    "message": "There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.",
+    "stackTrace": "",
+    "level": 1
+   }
+  },
+  {
+   "t": "12:19:48",
+   "envelope_keys": [
+    "commandName",
+    "data",
+    "driverId",
+    "error",
+    "isNotification",
+    "messageId"
+   ],
+   "commandName": "logNotification",
+   "data": {
+    "message": "There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.",
+    "stackTrace": "",
+    "level": 1
+   }
+  },
+  {
+   "t": "12:19:48",
+   "envelope_keys": [
+    "commandName",
+    "data",
+    "driverId",
+    "error",
+    "isNotification",
+    "messageId"
+   ],
+   "commandName": "logNotification",
+   "data": {
+    "message": "There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.",
+    "stackTrace": "",
+    "level": 1
+   }
+  },
+  {
+   "t": "12:19:48",
+   "envelope_keys": [
+    "commandName",
+    "data",
+    "driverId",
+    "error",
+    "isNotification",
+    "messageId"
+   ],
+   "commandName": "logNotification",
+   "data": {
+    "message": "There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.",
+    "stackTrace": "",
+    "level": 1
+   }
+  },
+  {
+   "t": "12:19:48",
+   "envelope_keys": [
+    "commandName",
+    "data",
+    "driverId",
+    "error",
+    "isNotification",
+    "messageId"
+   ],
+   "commandName": "logNotification",
+   "data": {
+    "message": "There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.",
+    "stackTrace": "",
+    "level": 1
+   }
+  },
+  {
+   "t": "12:19:48",
+   "envelope_keys": [
+    "commandName",
+    "data",
+    "driverId",
+    "error",
+    "isNotification",
+    "messageId"
+   ],
+   "commandName": "logNotification",
+   "data": {
+    "message": "There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.",
+    "stackTrace": "",
+    "level": 1
+   }
+  },
+  {
+   "t": "12:19:48",
+   "envelope_keys": [
+    "commandName",
+    "data",
+    "driverId",
+    "error",
+    "isNotification",
+    "messageId"
+   ],
+   "commandName": "logNotification",
+   "data": {
+    "message": "There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.",
+    "stackTrace": "",
+    "level": 1
+   }
+  },
+  {
+   "t": "12:19:48",
+   "envelope_keys": [
+    "commandName",
+    "data",
+    "driverId",
+    "error",
+    "isNotification",
+    "messageId"
+   ],
+   "commandName": "logNotification",
+   "data": {
+    "message": "There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.",
+    "stackTrace": "",
+    "level": 1
+   }
+  },
+  {
+   "t": "12:19:48",
+   "envelope_keys": [
+    "commandName",
+    "data",
+    "driverId",
+    "error",
+    "isNotification",
+    "messageId"
+   ],
+   "commandName": "logNotification",
+   "data": {
+    "message": "There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.",
+    "stackTrace": "",
+    "level": 1
+   }
+  },
+  {
+   "t": "12:19:48",
+   "envelope_keys": [
+    "commandName",
+    "data",
+    "driverId",
+    "error",
+    "isNotification",
+    "messageId"
+   ],
+   "commandName": "logNotification",
+   "data": {
+    "message": "There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.",
+    "stackTrace": "",
+    "level": 1
+   }
+  },
+  {
+   "t": "12:19:48",
+   "envelope_keys": [
+    "commandName",
+    "data",
+    "driverId",
+    "error",
+    "isNotification",
+    "messageId"
+   ],
+   "commandName": "logNotification",
+   "data": {
+    "message": "There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.",
+    "stackTrace": "",
+    "level": 1
+   }
+  },
+  {
+   "t": "12:19:48",
+   "envelope_keys": [
+    "commandName",
+    "data",
+    "driverId",
+    "error",
+    "isNotification",
+    "messageId"
+   ],
+   "commandName": "logNotification",
+   "data": {
+    "message": "There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.",
+    "stackTrace": "",
+    "level": 1
+   }
+  },
+  {
+   "t": "12:19:48",
+   "envelope_keys": [
+    "commandName",
+    "data",
+    "driverId",
+    "error",
+    "isNotification",
+    "messageId"
+   ],
+   "commandName": "logNotification",
+   "data": {
+    "message": "There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.",
+    "stackTrace": "",
+    "level": 1
+   }
+  },
+  {
+   "t": "12:19:48",
+   "envelope_keys": [
+    "commandName",
+    "data",
+    "driverId",
+    "error",
+    "isNotification",
+    "messageId"
+   ],
+   "commandName": "logNotification",
+   "data": {
+    "message": "There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.",
+    "stackTrace": "",
+    "level": 1
+   }
+  },
+  {
+   "t": "12:19:48",
+   "envelope_keys": [
+    "commandName",
+    "data",
+    "driverId",
+    "error",
+    "isNotification",
+    "messageId"
+   ],
+   "commandName": "logNotification",
+   "data": {
+    "message": "There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.",
+    "stackTrace": "",
+    "level": 1
+   }
+  },
+  {
+   "t": "12:19:48",
+   "envelope_keys": [
+    "commandName",
+    "data",
+    "driverId",
+    "error",
+    "isNotification",
+    "messageId"
+   ],
+   "commandName": "logNotification",
+   "data": {
+    "message": "There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.",
+    "stackTrace": "",
+    "level": 1
+   }
+  },
+  {
+   "t": "12:19:48",
+   "envelope_keys": [
+    "commandName",
+    "data",
+    "driverId",
+    "error",
+    "isNotification",
+    "messageId"
+   ],
+   "commandName": "logNotification",
+   "data": {
+    "message": "There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.",
+    "stackTrace": "",
+    "level": 1
+   }
+  },
+  {
+   "t": "12:19:48",
+   "envelope_keys": [
+    "commandName",
+    "data",
+    "driverId",
+    "error",
+    "isNotification",
+    "messageId"
+   ],
+   "commandName": "logNotification",
+   "data": {
+    "message": "There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.",
+    "stackTrace": "",
+    "level": 1
+   }
+  },
+  {
+   "t": "12:19:48",
+   "envelope_keys": [
+    "commandName",
+    "data",
+    "driverId",
+    "error",
+    "isNotification",
+    "messageId"
+   ],
+   "commandName": "logNotification",
+   "data": {
+    "message": "There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.",
+    "stackTrace": "",
+    "level": 1
+   }
+  },
+  {
+   "t": "12:19:48",
+   "envelope_keys": [
+    "commandName",
+    "data",
+    "driverId",
+    "error",
+    "isNotification",
+    "messageId"
+   ],
+   "commandName": "logNotification",
+   "data": {
+    "message": "There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.",
+    "stackTrace": "",
+    "level": 1
+   }
+  },
+  {
+   "t": "12:19:48",
+   "envelope_keys": [
+    "commandName",
+    "data",
+    "driverId",
+    "error",
+    "isNotification",
+    "messageId"
+   ],
+   "commandName": "logNotification",
+   "data": {
+    "message": "There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.",
+    "stackTrace": "",
+    "level": 1
+   }
+  },
+  {
+   "t": "12:19:48",
+   "envelope_keys": [
+    "commandName",
+    "data",
+    "driverId",
+    "error",
+    "isNotification",
+    "messageId"
+   ],
+   "commandName": "logNotification",
+   "data": {
+    "message": "There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.",
+    "stackTrace": "",
+    "level": 1
+   }
+  },
+  {
+   "t": "12:19:48",
+   "envelope_keys": [
+    "commandName",
+    "data",
+    "driverId",
+    "error",
+    "isNotification",
+    "messageId"
+   ],
+   "commandName": "logNotification",
+   "data": {
+    "message": "There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.",
+    "stackTrace": "",
+    "level": 1
+   }
+  },
+  {
+   "t": "12:19:48",
+   "envelope_keys": [
+    "commandName",
+    "data",
+    "driverId",
+    "error",
+    "isNotification",
+    "messageId"
+   ],
+   "commandName": "logNotification",
+   "data": {
+    "message": "There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.",
+    "stackTrace": "",
+    "level": 1
+   }
+  }
+ ],
+ "exc": {
+  "by_type": {
+   "NullReferenceException": 1
+  },
+  "total": 1,
+  "first_stacks": {
+   "NullReferenceException": [
+    "NullReferenceException: Object reference not set to an instance of an object",
+    "  at FallCatcher.OnTriggerEnter (UnityEngine.Collider other) [0x0001e] in C:\\Games\\ChopChop\\UOP1_Project\\Assets\\Scripts\\SceneManagement\\FallCatcher.cs:14 ",
+    "",
+    "(Filename: Assets/Scripts/SceneManagement/FallCatcher.cs Line: 14)",
+    "",
+    "  \"commandName\": \"setObjectComponentProperty\",",
+    "  \"messageId\": \"467742\","
+   ]
+  }
+ }
+}

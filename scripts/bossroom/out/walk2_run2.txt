@@ -1,0 +1,241 @@
+21:18:42     0s navmesh: 802 triangles
+21:18:42     1s start: max hp {'PlayerAvatar0': 1000, 'PlayerAvatar1': 800}
+21:18:43     1s portal (43,-20) active
+21:18:43     1s portal (43,-20) wiring not readable: AttributeError 'list' object has no attribute 'get'
+21:18:43     1s go to crystal (36,-23), path 54 m
+21:18:43     1s walk to crystal | hp rogue 1000 mage 800
+21:18:44     2s scenes loaded: ['BossRoom', 'DungeonEntrance'] | heroes {'PlayerAvatar0': '(-0,1)', 'PlayerAvatar1': '(-2,4)'}
+21:18:51     9s fight (4 near) | hp rogue 970 mage 800
+21:18:52    10s walk to crystal | hp rogue 940 mage 800
+21:19:04    22s STUCK: Rogue has not moved for 12 s at (14, -22) | goal crystal (35.784, -23.008)
+21:19:05    23s go to crystal (36,-23), path 25 m
+21:19:10    28s crystal | hp rogue 730 mage 800
+21:19:11    29s fight (4 near) | hp rogue 715 mage 800
+21:19:12    30s crystal | hp rogue 700 mage 800
+21:19:13    31s fight (4 near) | hp rogue 655 mage 800
+21:19:15    33s fight (5 near) | hp rogue 595 mage 800
+21:19:16    35s fight (4 near) | hp rogue 800 mage 800
+21:19:18    36s crystal | hp rogue 770 mage 800
+21:19:19    38s crystal broken ('BreakableCrystal (2)', 36, -23)
+21:19:20    38s go to crystal (42,-17), path 23 m
+21:19:20    38s walk to crystal | hp rogue 710 mage 800
+21:19:35    53s STUCK: Rogue has not moved for 12 s at (42, -24) | goal crystal (41.738, -16.973999)
+21:19:36    54s fight (3 near) | hp rogue 660 mage 800
+21:19:38    56s fight (2 near) | hp rogue 630 mage 800
+21:19:39    57s fight (1 near) | hp rogue 865 mage 800
+21:19:42    60s go to crystal (42,-17), path 15 m
+21:19:42    60s walk to crystal | hp rogue 835 mage 800
+21:19:44    62s crystal | hp rogue 835 mage 800
+21:19:44    62s scenes loaded: ['BossRoom', 'DungeonEntrance', 'DungeonTransition'] | heroes {'PlayerAvatar0': '(42,-17)', 'PlayerAvatar1': '(41,-23)'}
+21:19:45    63s crystal broken ('BreakableCrystal (1)', 42, -17)
+21:19:45    63s go to explore (43,-2), path 20 m
+21:19:45    64s walk to explore | hp rogue 835 mage 800
+21:19:46    64s portal (43,-20) BROKEN
+21:19:48    66s fight (2 near) | hp rogue 820 mage 800
+21:19:49    67s fight (1 near) | hp rogue 820 mage 800
+21:19:50    68s fight (2 near) | hp rogue 820 mage 800
+21:19:53    71s fight (3 near) | hp rogue 820 mage 800
+21:19:58    76s fight (2 near) | hp rogue 700 mage 800
+21:20:00    78s fight (1 near) | hp rogue 670 mage 800
+21:20:02    80s walk to explore | hp rogue 655 mage 800
+21:20:04    82s go to explore (35,10), path 17 m
+21:20:05    83s fight (1 near) | hp rogue 655 mage 800
+21:20:06    84s door at (34, 13) closed: Mage to switch (42,4), Rogue to far switch (38,35)
+21:20:13    91s door: Rogue on far switch True
+21:20:20    98s door: Mage crossed True
+21:20:20    98s boss seen at (113,36): its zone of 15 m is now off limits
+21:20:20    98s portal (96,-20) active
+21:20:20    98s portal (138,22) active
+21:20:20    98s portal (88,96) active
+21:20:20    98s portal (138,61) active
+21:20:20    98s portal (96,-20) wiring not readable: AttributeError 'list' object has no attribute 'get'
+21:20:21    99s portal (138,22) wiring not readable: AttributeError 'list' object has no attribute 'get'
+21:20:21    99s portal (88,96) wiring not readable: AttributeError 'list' object has no attribute 'get'
+21:20:21    99s portal (138,61) wiring not readable: AttributeError 'list' object has no attribute 'get'
+21:20:22   100s fight (7 near) | hp rogue 525 mage 800
+21:20:24   102s fight (6 near) | hp rogue 655 mage 800
+21:20:27   105s fight (5 near) | hp rogue 505 mage 800
+21:20:29   107s fight (4 near) | hp rogue 695 mage 800
+21:20:32   110s scenes loaded: ['BossRoom', 'DungeonEntrance', 'DungeonTransition', 'DungeonBossRoom'] | heroes {'PlayerAvatar0': '(39,34)', 'PlayerAvatar1': '(38,32)'}
+21:20:33   111s fight (3 near) | hp rogue 795 mage 800
+21:20:35   113s fight (2 near) | hp rogue 765 mage 800
+21:20:36   114s fight (1 near) | hp rogue 735 mage 800
+21:20:39   117s go to crystal (87,93), path 93 m
+21:20:39   117s walk to crystal | hp rogue 720 mage 800
+21:20:51   129s fight (4 near) | hp rogue 895 mage 785
+21:20:52   130s scenes loaded: ['BossRoom', 'DungeonTransition', 'DungeonBossRoom'] | heroes {'PlayerAvatar0': '(71,48)', 'PlayerAvatar1': '(62,38)'}
+21:20:54   132s walk to crystal | hp rogue 805 mage 785
+21:20:59   137s fight (4 near) | hp rogue 745 mage 785
+21:21:00   138s fight (5 near) | hp rogue 670 mage 785
+21:21:02   140s fight (4 near) | hp rogue 610 mage 785
+21:21:03   141s walk to crystal | hp rogue 565 mage 785
+21:21:16   154s scenes loaded: ['BossRoom', 'DungeonBossRoom'] | heroes {'PlayerAvatar0': '(89,78)', 'PlayerAvatar1': '(89,76)'}
+21:21:30   168s STUCK: Rogue has not moved for 12 s at (89, 78) | goal crystal (86.87268, 93.3417053)
+21:21:31   169s go to crystal (87,93), path 16 m
+21:21:34   172s crystal | hp rogue 710 mage 755
+21:21:36   174s crystal broken ('BreakableCrystal', 87, 93)
+21:21:36   174s go to crystal (95,93), path 12 m
+21:21:36   174s walk to crystal | hp rogue 710 mage 755
+21:21:39   177s crystal | hp rogue 710 mage 725
+21:21:42   181s portal (88,96) BROKEN
+21:21:43   181s crystal broken ('BreakableCrystal', 95, 93)
+21:21:43   181s go to crystal (135,62), path 63 m
+21:21:43   181s walk to crystal | hp rogue 665 mage 680
+21:22:02   201s crystal | hp rogue 650 mage 545
+21:22:05   203s crystal broken ('BreakableCrystal', 135, 62)
+21:22:05   203s go to crystal (135,53), path 12 m
+21:22:06   204s walk to crystal | hp rogue 650 mage 545
+21:22:08   206s crystal | hp rogue 885 mage 545
+21:22:11   209s portal (138,61) BROKEN
+21:22:12   210s crystal broken ('BreakableCrystal', 135, 53)
+21:22:12   210s go to crystal (135,23), path 33 m
+21:22:12   210s walk to crystal | hp rogue 810 mage 545
+21:22:23   221s crystal | hp rogue 735 mage 545
+21:22:25   223s crystal broken ('BreakableCrystal', 135, 23)
+21:22:25   224s go to crystal (135,14), path 9 m
+21:22:26   224s walk to crystal | hp rogue 705 mage 545
+21:22:29   227s crystal | hp rogue 895 mage 545
+21:22:31   229s fight (4 near) | hp rogue 850 mage 545
+21:22:34   232s crystal | hp rogue 745 mage 545
+21:22:34   232s portal (138,22) BROKEN
+21:22:35   233s crystal broken ('BreakableCrystal', 135, 14)
+21:22:35   233s go to crystal (97,-17), path 58 m
+21:22:35   233s walk to crystal | hp rogue 700 mage 545
+21:22:53   251s crystal | hp rogue 655 mage 545
+21:22:56   254s crystal broken ('BreakableCrystal', 97, -17)
+21:22:56   254s go to crystal (89,-17), path 11 m
+21:22:57   255s walk to crystal | hp rogue 655 mage 545
+21:22:59   257s crystal | hp rogue 640 mage 530
+21:23:02   260s portal (96,-20) BROKEN
+21:23:02   260s crystal broken ('BreakableCrystal', 89, -17)
+21:23:03   261s fight (4 near) | hp rogue 830 mage 530
+21:23:05   263s go to explore (74,-19), path 20 m
+21:23:05   263s walk to explore | hp rogue 740 mage 530
+21:23:06   264s scenes loaded: ['BossRoom', 'DungeonBossRoom', 'DungeonTransition'] | heroes {'PlayerAvatar0': '(87,-17)', 'PlayerAvatar1': '(91,-16)'}
+21:23:07   265s fight (2 near) | hp rogue 740 mage 530
+21:23:10   268s fight (1 near) | hp rogue 710 mage 530
+21:23:10   268s portal (96,-20) ACTIVE AGAIN
+21:23:10   268s portal (138,22) ACTIVE AGAIN
+21:23:10   268s portal (88,96) ACTIVE AGAIN
+21:23:10   268s portal (138,61) ACTIVE AGAIN
+21:23:10   269s CRYSTAL RESTORED ('BreakableCrystal', 97, -17) 14 s after it broke | heroes {'PlayerAvatar0': '(87,-17)', 'PlayerAvatar1': '(91,-16)'} | object id 33952
+21:23:11   269s CRYSTAL RESTORED ('BreakableCrystal', 89, -17) 8 s after it broke | heroes {'PlayerAvatar0': '(87,-17)', 'PlayerAvatar1': '(91,-16)'} | object id 34112
+21:23:11   269s CRYSTAL RESTORED ('BreakableCrystal', 135, 23) 45 s after it broke | heroes {'PlayerAvatar0': '(87,-17)', 'PlayerAvatar1': '(91,-16)'} | object id 34098
+21:23:11   269s CRYSTAL RESTORED ('BreakableCrystal', 135, 14) 36 s after it broke | heroes {'PlayerAvatar0': '(87,-17)', 'PlayerAvatar1': '(91,-16)'} | object id 34102
+21:23:11   269s CRYSTAL RESTORED ('BreakableCrystal', 87, 93) 95 s after it broke | heroes {'PlayerAvatar0': '(87,-17)', 'PlayerAvatar1': '(91,-16)'} | object id 34122
+21:23:11   269s CRYSTAL RESTORED ('BreakableCrystal', 95, 93) 88 s after it broke | heroes {'PlayerAvatar0': '(87,-17)', 'PlayerAvatar1': '(91,-16)'} | object id 34130
+21:23:11   269s CRYSTAL RESTORED ('BreakableCrystal', 135, 62) 66 s after it broke | heroes {'PlayerAvatar0': '(87,-17)', 'PlayerAvatar1': '(91,-16)'} | object id 34132
+21:23:11   269s CRYSTAL RESTORED ('BreakableCrystal', 135, 53) 59 s after it broke | heroes {'PlayerAvatar0': '(87,-17)', 'PlayerAvatar1': '(91,-16)'} | object id 34116
+21:23:12   270s crystal | hp rogue 710 mage 515
+21:23:14   272s scenes loaded: ['BossRoom', 'DungeonBossRoom'] | heroes {'PlayerAvatar0': '(87,-17)', 'PlayerAvatar1': '(91,-16)'}
+21:23:14   272s crystal broken ('BreakableCrystal', 89, -17)
+21:23:15   273s fight (2 near) | hp rogue 710 mage 690
+21:23:18   276s fight (3 near) | hp rogue 680 mage 645
+21:23:20   278s fight (2 near) | hp rogue 650 mage 645
+21:23:23   281s crystal | hp rogue 840 mage 645
+21:23:28   286s portal (96,-20) BROKEN
+21:23:28   286s crystal broken ('BreakableCrystal', 97, -17)
+21:23:28   286s go to crystal (135,14), path 58 m
+21:23:29   287s walk to crystal | hp rogue 825 mage 645
+21:23:48   306s STUCK: Rogue has not moved for 12 s at (105, -14) | goal crystal (135.4096, 14.06554)
+21:23:49   307s fight (1 near) | hp rogue 790 mage 630
+21:23:51   310s go to crystal (135,14), path 46 m
+21:23:52   310s walk to crystal | hp rogue 775 mage 630
+21:23:58   316s fight (4 near) | hp rogue 775 mage 585
+21:24:00   319s walk to crystal | hp rogue 775 mage 540
+21:24:14   332s fight (4 near) | hp rogue 715 mage 595
+21:24:15   333s walk to crystal | hp rogue 655 mage 595
+21:24:17   335s fight (4 near) | hp rogue 625 mage 595
+21:24:18   336s fight (5 near) | hp rogue 860 mage 595
+21:24:20   338s fight (4 near) | hp rogue 785 mage 595
+21:24:21   339s walk to crystal | hp rogue 740 mage 595
+21:24:23   341s fight (4 near) | hp rogue 740 mage 595
+21:24:24   342s walk to crystal | hp rogue 740 mage 595
+21:24:29   347s crystal | hp rogue 680 mage 595
+21:24:32   350s crystal broken ('BreakableCrystal', 135, 14)
+21:24:32   350s go to crystal (135,23), path 11 m
+21:24:32   351s walk to crystal | hp rogue 620 mage 595
+21:24:34   352s fight (5 near) | hp rogue 870 mage 565
+21:24:37   355s crystal | hp rogue 765 mage 565
+21:24:42   360s fight (5 near) | hp rogue 615 mage 565
+21:24:44   362s fight (4 near) | hp rogue 805 mage 565
+21:24:45   363s crystal | hp rogue 760 mage 565
+21:24:47   366s portal (138,22) BROKEN
+21:24:48   366s crystal broken ('BreakableCrystal', 135, 23)
+21:24:48   366s go to crystal (135,53), path 33 m
+21:24:49   367s walk to crystal | hp rogue 655 mage 565
+21:24:51   369s fight (4 near) | hp rogue 595 mage 565
+21:24:55   373s walk to crystal | hp rogue 430 mage 565
+21:24:56   374s fight (5 near) | hp rogue 650 mage 550
+21:24:58   376s fight (4 near) | hp rogue 575 mage 550
+21:25:00   378s walk to crystal | hp rogue 780 mage 550
+21:25:04   382s crystal | hp rogue 765 mage 550
+21:25:07   386s crystal broken ('BreakableCrystal', 135, 53)
+21:25:08   386s fight (5 near) | hp rogue 645 mage 550
+21:25:10   388s fight (4 near) | hp rogue 835 mage 550
+21:25:11   389s go to crystal (135,62), path 11 m
+21:25:11   389s walk to crystal | hp rogue 790 mage 550
+21:25:15   393s fight (4 near) | hp rogue 775 mage 535
+21:25:18   396s crystal | hp rogue 700 mage 505
+21:25:21   399s portal (138,61) BROKEN
+21:25:21   399s crystal broken ('BreakableCrystal', 135, 62)
+21:25:21   399s go to crystal (95,93), path 62 m
+21:25:22   400s walk to crystal | hp rogue 625 mage 740
+21:25:24   403s fight (4 near) | hp rogue 875 mage 710
+21:25:27   405s walk to crystal | hp rogue 845 mage 695
+21:25:32   410s fight (4 near) | hp rogue 740 mage 695
+21:25:33   411s walk to crystal | hp rogue 710 mage 695
+21:25:43   422s fight (4 near) | hp rogue 750 mage 695
+21:25:45   423s walk to crystal | hp rogue 705 mage 695
+21:25:54   432s STUCK: Rogue has not moved for 12 s at (106, 74) | goal crystal (95.49222, 93.3417053)
+21:25:55   433s go to crystal (95,93), path 24 m
+21:26:02   440s crystal | hp rogue 760 mage 695
+21:26:05   443s crystal broken ('BreakableCrystal', 95, 93)
+21:26:05   443s go to crystal (87,93), path 11 m
+21:26:05   443s walk to crystal | hp rogue 715 mage 680
+21:26:08   446s crystal | hp rogue 715 mage 680
+21:26:09   448s portal (88,96) BROKEN
+21:26:10   448s crystal broken ('BreakableCrystal', 87, 93)
+21:26:10   448s go to explore (72,92), path 14 m
+21:26:10   448s walk to explore | hp rogue 625 mage 680
+21:26:12   450s fight (3 near) | hp rogue 580 mage 680
+21:26:13   451s fight (2 near) | hp rogue 800 mage 680
+21:26:16   454s fight (1 near) | hp rogue 770 mage 680
+21:26:17   455s walk to explore | hp rogue 755 mage 680
+21:26:21   459s go to explore (72,77), path 15 m
+21:26:26   464s go to explore (106,53), path 45 m
+21:26:28   466s portal (96,-20) ACTIVE AGAIN
+21:26:28   466s scenes loaded: ['BossRoom', 'DungeonBossRoom', 'DungeonTransition'] | heroes {'PlayerAvatar0': '(80,71)', 'PlayerAvatar1': '(74,76)'}
+21:26:28   466s CRYSTAL RESTORED ('BreakableCrystal', 97, -17) 180 s after it broke | heroes {'PlayerAvatar0': '(81,70)', 'PlayerAvatar1': '(75,75)'} | object id 33952
+21:26:28   466s CRYSTAL RESTORED ('BreakableCrystal', 89, -17) 194 s after it broke | heroes {'PlayerAvatar0': '(82,70)', 'PlayerAvatar1': '(75,75)'} | object id 34112
+21:26:28   466s go to crystal (89,-17), path 89 m
+21:26:29   467s walk to crystal | hp rogue 755 mage 680
+21:26:38   476s fight (4 near) | hp rogue 755 mage 680
+21:26:41   479s walk to crystal | hp rogue 665 mage 680
+21:26:44   482s fight (4 near) | hp rogue 650 mage 650
+21:26:46   484s walk to crystal | hp rogue 825 mage 650
+21:26:48   486s scenes loaded: ['BossRoom', 'DungeonBossRoom'] | heroes {'PlayerAvatar0': '(87,14)', 'PlayerAvatar1': '(86,25)'}
+21:26:49   487s fight (5 near) | hp rogue 795 mage 650
+21:26:50   488s fight (4 near) | hp rogue 780 mage 650
+21:26:51   489s walk to crystal | hp rogue 750 mage 650
+21:27:05   503s fight (4 near) | hp rogue 715 mage 650
+21:27:06   504s walk to crystal | hp rogue 670 mage 650
+21:27:48   546s portal (138,22) ACTIVE AGAIN
+21:27:48   546s CRYSTAL RESTORED ('BreakableCrystal', 135, 23) 180 s after it broke | heroes {'PlayerAvatar0': '(89,1)', 'PlayerAvatar1': '(89,1)'} | object id 34098
+21:27:48   546s CRYSTAL RESTORED ('BreakableCrystal', 135, 14) 196 s after it broke | heroes {'PlayerAvatar0': '(89,1)', 'PlayerAvatar1': '(89,1)'} | object id 34102
+21:27:48   546s STUCK: Rogue has not moved for 12 s at (89, 1) | goal crystal (88.50781, -17.34171)
+21:27:49   547s fight (1 near) | hp rogue 650 mage 530
+21:27:50   548s fight (2 near) | hp rogue 650 mage 515
+21:27:52   550s fight (1 near) | hp rogue 650 mage 735
+21:27:56   554s fight (2 near) | hp rogue 635 mage 705
+21:27:58   556s fight (3 near) | hp rogue 885 mage 675
+21:28:00   558s fight (2 near) | hp rogue 870 mage 675
+21:28:02   560s fight (1 near) | hp rogue 825 mage 675
+21:28:05   563s fight (2 near) | hp rogue 810 mage 675
+21:28:06   564s fight (1 near) | hp rogue 795 mage 675
+21:28:07   565s go to crystal (89,-17), path 18 m
+21:28:07   565s walk to crystal | hp rogue 780 mage 675
+21:28:11   569s crystal | hp rogue 780 mage 675
+21:28:14   572s crystal broken ('BreakableCrystal', 89, -17)
+21:28:14   572s go to crystal (97,-17), path 11 m
+21:28:14   572s walk to crystal | hp rogue 720 mage 675

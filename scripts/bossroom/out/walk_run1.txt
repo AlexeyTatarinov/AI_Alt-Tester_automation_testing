@@ -1,0 +1,68 @@
+    0s start: max hp {'PlayerAvatar0': 1000, 'PlayerAvatar1': 800} | bolt 6 heal 7 revive 22
+    2s portal EnemySpawnerRoom1(43,-20) ACTIVE
+    4s waypoint 0 (4.9, -0.9) | hp rogue 1000 mage 800
+    6s waypoint 1 (3.2, -5.7) | hp rogue 1000 mage 800
+   10s waypoint 2 (4.6, -11.1) | hp rogue 1000 mage 800
+PlayerAvatar0 skill action ids: {1: 8, 2: 9, 3: 10}
+PlayerAvatar0 uses skill 3
+   11s waypoint 3 (1.9, -14.7) | hp rogue 985 mage 800
+PlayerAvatar0 uses skill 2
+PlayerAvatar0 uses skill 2
+   26s waypoint 4 (-0.2, -19.1) | hp rogue 865 mage 800
+   28s waypoint 5 (-2.8, -24.1) | hp rogue 850 mage 800
+PlayerAvatar0 uses skill 3
+PlayerAvatar0 uses skill 2
+   32s seen ('InteractiveBossDoor', 34, 13)
+   32s seen ('InteractiveFloorSwitch', 38, 35)
+   32s seen ('InteractiveFloorSwitch', 42, 4)
+   41s waypoint 6 (4.3, -23.7) | hp rogue 700 mage 800
+PlayerAvatar0 uses skill 3
+PlayerAvatar0 uses skill 2
+PlayerAvatar0 uses skill 2
+PlayerAvatar0 uses skill 3
+PlayerAvatar0 uses skill 2
+PlayerAvatar0 uses skill 2
+PlayerAvatar0 uses skill 3
+   78s crystal broken ('BreakableCrystal (1)', 42, -17)
+PlayerAvatar0 uses skill 2
+PlayerAvatar0 uses skill 3
+PlayerAvatar0 uses skill 2
+   93s crystal broken ('BreakableCrystal (2)', 36, -23)
+   93s portal EnemySpawnerRoom1(43,-20) broken
+   98s waypoint 7 (11.9, -23.9) | hp rogue 815 mage 740
+  102s waypoint 8 (17.9, -25.1) | hp rogue 815 mage 740
+  104s waypoint 9 (23.9, -24.2) | hp rogue 815 mage 740
+  106s waypoint 10 (28.3, -21.8) | hp rogue 815 mage 740
+  110s waypoint 11 (35.5, -23.2) | hp rogue 815 mage 740
+  112s waypoint 12 (38.9, -19.9) | hp rogue 815 mage 740
+  115s waypoint 13 (36.3, -14.5) | hp rogue 815 mage 740
+PlayerAvatar0 uses skill 3
+  117s waypoint 14 (35.0, -9.5) | hp rogue 815 mage 740
+PlayerAvatar0 uses skill 2
+PlayerAvatar0 uses skill 2
+PlayerAvatar0 uses skill 3
+PlayerAvatar0 uses skill 2
+  158s stuck at (45, 0) -> skip waypoint 15 (32.6, -5.1)
+PlayerAvatar0 uses skill 3
+  165s waypoint 16 (36.0, 2.9) | hp rogue 715 mage 655
+  166s door: Mage to near switch, Rogue to far switch
+PlayerAvatar0 uses skill 2
+PlayerAvatar0 uses skill 3
+PlayerAvatar0 uses skill 2
+PlayerAvatar0 uses skill 2
+  189s door: Rogue on far switch: True | switches/door ([True, True], [True])
+  193s door: Mage through: True
+  194s waypoint 18 (37.4, 34.4) | hp rogue 670 mage 605
+  194s portal EnemySpawner(96,-20) ACTIVE
+  194s portal EnemySpawner(138,22) ACTIVE
+  194s portal EnemySpawner(88,96) ACTIVE
+  194s portal EnemySpawner(138,61) ACTIVE
+PlayerAvatar0 uses skill 3
+PlayerAvatar0 uses skill 2
+  223s waypoint 19 (54.1, 35.8) | hp rogue 875 mage 675
+PlayerAvatar0 uses skill 3
+  227s waypoint 20 (70.1, 35.3) | hp rogue 875 mage 675
+PlayerAvatar0 uses skill 2
+PlayerAvatar0 uses skill 2
+  238s BOSS seen at (113, 36), 17.5 m from Rogue: stop here
+  238s RESULT boss | time 238 s | hp rogue 770 mage 645 | faints {'PlayerAvatar0': 0, 'PlayerAvatar1': 0} | revives 0 | heals 11 | crystals broken 2 | portals {'EnemySpawnerRoom1(43,-20)': True, 'EnemySpawner(96,-20)': False, 'EnemySpawner(138,22)': False, 'EnemySpawner(88,96)': False, 'EnemySpawner(138,61)': False}

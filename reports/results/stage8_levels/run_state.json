@@ -1,0 +1,38 @@
+{
+ "window_restores": 1,
+ "preflight": {
+  "time": "02:31:52",
+  "label": "goto_Beach",
+  "port_13000": true,
+  "window": {
+   "pid": 4492,
+   "cpu_delta_1_5s": 3.125,
+   "foreground": false,
+   "title": "UOP1_Project - Mountain_Path - Windows, Mac, Linux - Unity 6.3 LTS (6000.3.28f1) <DX11>",
+   "responding": true,
+   "found": true,
+   "shot": "Test_Ai\\Reports_2026-11-21\\results\\stage8_levels\\shots\\preflight_goto_Beach.png",
+   "iconic": false
+  },
+  "consoleFlags": 7683,
+  "consoleFlags_note": "прочиталось (assembly UnityEditor.CoreModule)",
+  "error_pause": false,
+  "play": [
+   true,
+   "isPlaying прочитан"
+  ],
+  "log_offset": 1605935453,
+  "log_last_lines": [
+   "NLog.Logger:Debug (string)",
+   "AltTester.AltTesterUnitySDK.Commands.CommandHandler:Send (string)",
+   "AltTester.AltTesterUnitySDK.Commands.CommandHandler/<>c__DisplayClass30_0:<OnMessage>b__0 ()",
+   "AltTester.AltTesterSDK.Driver.AltResponseQueue:Cycle ()",
+   "AltTester.AltTesterUnitySDK.Commands.AltRunner:Update ()"
+  ],
+  "alive": true,
+  "alive_detail": "frameCount 117963 -> 118108",
+  "game_pause_menu": false
+ },
+ "guard_offset": 1605935453,
+ "unpause_attempts": 0
+}
