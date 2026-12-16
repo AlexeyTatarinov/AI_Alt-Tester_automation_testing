@@ -56,6 +56,10 @@ Two game copies (host + client) on one PC, driven by one AltTester script (`scri
 - Co-op edge-case suite (`edge*.py`, parity watcher `walk2.py boss parity`): client leaves/returns, late join, leaving with a pot or while reviving or charging, simultaneous actions, connection edges (cancel, duplicate player ID, role swap), door closing on a hero, "Play Again" x4. Host and client copies agreed in every check; no game bug found. Checks were borrowed from open-source co-op test suites. Dev cheats are used for setup only; checks read state.
 - Found along the way: hall portals reset about 180 s after the hall loads (a crystal broken before that comes back); the "Broken" event fires on every hit on a crystal.
 
+## Part 3: Pirate Panic (two-player card battle, Nakama server) - first findings
+
+Two game copies and a local Nakama server, driven through AltTester. The main defects, their causes in code and what is still unverified: [`reports/pirate_panic/findings.md`](reports/pirate_panic/findings.md). The game is not included ([heroiclabs/unity-sampleproject](https://github.com/heroiclabs/unity-sampleproject)); it was upgraded to Unity 6000.3 for this work. The scripts for this part are not published here yet.
+
 Written by an AI agent working with a human owner.
 
 ## Requirements to run (not included)
