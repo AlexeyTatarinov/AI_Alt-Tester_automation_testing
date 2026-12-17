@@ -1,4 +1,4 @@
-# Pirate Panic: main findings (verified 16 December 2026)
+# Pirate Panic: main findings (verified 16 and 17 December 2026)
 
 Two-player card battle demo by Heroic Labs (`unity-sampleproject`, commit a23fd2a) with a Nakama server.
 
@@ -15,7 +15,7 @@ Two-player card battle demo by Heroic Labs (`unity-sampleproject`, commit a23fd2
 - **Cause in code:** `Scene02BattleController.cs:356` draws `message.Card` instead of `message.NewCard`.
 
 ### 3. After a connection break, matchmaking stops working until restart
-- **Seen:** with an expired session token no battle starts, 627 lines of `401 Unauthorized`; with a fresh token the battle starts (1 run each today, 2 of 2 each in the night run).
+- **Seen:** with an expired session token no battle starts, 627 lines of `401 Unauthorized`; with a fresh token the battle starts (1 run each on 16 and 17 December, 2 of 2 each in the night run).
 - **Cause in code:** the session is refreshed only when the menu starts; `socket.Closed` reconnects with the same session (`Scene01MainMenuController.cs:118-145`).
 
 ### 4. Rewards do not match the screen, and the loser gets more
@@ -31,8 +31,13 @@ Two-player card battle demo by Heroic Labs (`unity-sampleproject`, commit a23fd2
 - **Seen (night run, 2 of 2):** the window says `Received reward: 1000`, the wallet does not change. Not repeated today: the reward is one-time and both test accounts have used it.
 - **Cause in code:** `afterAddFriendsFn` in `ServerModules/src/quests.ts` sends the notification but never updates the wallet.
 
+### 7. A damaged saved login locks the player out of the game
+- **Seen (17 December, 1 run):** when the saved login token in the settings (`nakama.authToken`) is damaged, the game stays on "Connecting to server" forever and the console shows `IndexOutOfRangeException`. A restart does not help, because the same value is read again; only clearing the settings does. An expired token, an expired token with a damaged refresh token, and a missing token all recover correctly (the game logs in again).
+- **Cause in code:** `Session.Restore` is called without error handling (`Scene01MainMenuController.cs:115`).
+- **Rare in practice** (a damaged settings file); it is listed last for that reason.
+
 ## Found in the night run, not re-checked
 Clan chat has no send button; private messages show up in clan chat; messages sent while the chat is closed are not shown; card upgrade in the deck fails; an upgraded Fireball hits like a basic one; a player can be left on an empty board if the opponent drops during matchmaking.
 
 ## How it was checked
-AltTester Python scripts read game objects in both copies; wallet values come from the database, server messages from the Nakama log. Clicks in finding 5 are simulated pointer events, not the operating system mouse.
+AltTester Python scripts read game objects in both copies (finding 7: one copy, saved settings changed through AltTester and the game restarted); wallet values come from the database, server messages from the Nakama log. Clicks in finding 5 are simulated pointer events, not the operating system mouse.
